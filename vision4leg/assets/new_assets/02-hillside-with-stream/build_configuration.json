@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 201,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "mujoco",
+      "pybullet"
+    ],
+    "task_description": "A hill for a vision-guided quadruped. Rolling grass and earth slopes rise from a valley to a summit, with creased rock outcrops on the upper slopes and fine rubble texture under foot everywhere. The natural route from the valley floor to the summit is walkable for a quadruped; the steep rock faces sit beside the route as scenery and as an optional harder path, not across it. A shallow stream crosses the route low on the hill, with a wet stony bed the robot must wade through. Boulders are bedded into the slopes, and smaller loose rocks lie on the flatter ground as free bodies. A timber field gate on sunk posts blocks the route partway up and must be pushed open. The robot should be able to spawn in the valley, cross the stream, open the gate, pick its way up the hill and reach the summit."
+  },
+  "triangle_count": 489296
+}

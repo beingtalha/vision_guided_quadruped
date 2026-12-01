@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 102,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "pybullet",
+      "mujoco"
+    ],
+    "task_description": "A compact locomotion curriculum tile for a vision-guided quadruped: four quadrants of ground meeting at a level central pad where the robot starts. One quadrant is a plain incline, one a steeper incline with rubble texture, one a flight of stairs rising to a landing and descending again, one a tight wave field. Surfaces are dry earth and stone. The robot should be able to leave the central pad into any quadrant, traverse it fully and return to the pad."
+  },
+  "triangle_count": 280548
+}

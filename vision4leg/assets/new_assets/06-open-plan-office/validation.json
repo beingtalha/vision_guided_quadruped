@@ -1,0 +1,2325 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 212,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "checks": {
+    "contact_geometry_resolved": "passed",
+    "final_glb_solid_materials": "passed",
+    "finite_geometry": "passed",
+    "isaac_sim_runtime": "not_run",
+    "mechanism_audit": "passed",
+    "mechanism_push_test": "passed",
+    "mechanism_task_success": "not_run",
+    "mesh_count_matches": "passed",
+    "movable_bodies_exported": "passed",
+    "robot_control": "not_run",
+    "route_usability": "not_run",
+    "terrain_contact_test": "not_applicable",
+    "units_and_axes": "passed",
+    "usd_reopens": "passed",
+    "visual_quality": "not_run"
+  },
+  "collider_count": 211,
+  "contact_geometry": {
+    "auto_pieces": 967,
+    "details": {
+      "bench_row1_pod1_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod1_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod1_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod1_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod2_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod2_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod2_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod2_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod3_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod3_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod3_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row1_pod3_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod1_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod1_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod1_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod1_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod2_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod2_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod2_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod2_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod3_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod3_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod3_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row2_pod3_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod1_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod1_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod1_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod1_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod2_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod2_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod2_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod2_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod3_cabling": {
+        "components": 13,
+        "decomposed": 9,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 38,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod3_frame": {
+        "components": 22,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 17,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod3_screen": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "bench_row3_pod3_tops": {
+        "components": 12,
+        "decomposed": 8,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "desk_bin_1": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 24,
+        "source": "auto_convex_pieces"
+      },
+      "desk_bin_2": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 24,
+        "source": "auto_convex_pieces"
+      },
+      "desk_bin_3": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 24,
+        "source": "auto_convex_pieces"
+      },
+      "desk_mug_1": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 14,
+        "source": "auto_convex_pieces"
+      },
+      "desk_mug_2": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 14,
+        "source": "auto_convex_pieces"
+      },
+      "dropped_laptop_bag": {
+        "components": 5,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "entrance_door_left": {
+        "components": 16,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "entrance_door_right": {
+        "components": 16,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "freezer_door": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "fridge_door": {
+        "components": 13,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row1_pod1": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row1_pod2": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row1_pod3": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row2_pod1": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row2_pod2": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row2_pod3": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row3_pod1": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row3_pod2": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "keyboards_row3_pod3": {
+        "components": 28,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 20,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_base_door_1": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_base_door_2": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_base_door_3": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_base_door_4": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_bin_body": {
+        "components": 7,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 9,
+        "pieces": 30,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_bin_lid": {
+        "components": 3,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_drawer_1": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 9,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_drawer_2": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 7,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_mug": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 14,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_sink_bowl": {
+        "components": 8,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_table": {
+        "components": 3,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_tap": {
+        "components": 3,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_wall_door_1": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_wall_door_2": {
+        "components": 14,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 30,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "kitchen_worktop": {
+        "components": 2,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "lobby_planter_foliage": {
+        "components": 26,
+        "decomposed": 26,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 149,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "lobby_planter_pot": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_a_door": {
+        "components": 16,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_a_planter_foliage": {
+        "components": 24,
+        "decomposed": 24,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 134,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_a_planter_pot": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_a_table": {
+        "components": 10,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_a_whiteboard": {
+        "components": 9,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_b_door": {
+        "components": 16,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_b_table": {
+        "components": 10,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_b_whiteboard": {
+        "components": 9,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_mid_frame": {
+        "components": 37,
+        "decomposed": 13,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 25,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_mid_glass": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_south_frame": {
+        "components": 37,
+        "decomposed": 13,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 25,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_south_glass": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_west_frame": {
+        "components": 57,
+        "decomposed": 15,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 49,
+        "pieces": 19,
+        "source": "auto_convex_pieces"
+      },
+      "meeting_partition_west_glass": {
+        "components": 8,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row1_pod1": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row1_pod2": {
+        "components": 4,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 12,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row1_pod3": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row2_pod1": {
+        "components": 4,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 12,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row2_pod2": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row2_pod3": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row3_pod1": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row3_pod2": {
+        "components": 6,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitor_cables_row3_pod3": {
+        "components": 4,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 12,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row1_pod1": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row1_pod2": {
+        "components": 20,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 8,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row1_pod3": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row2_pod1": {
+        "components": 20,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 8,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row2_pod2": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row2_pod3": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row3_pod1": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row3_pod2": {
+        "components": 30,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 24,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "monitors_row3_pod3": {
+        "components": 20,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 8,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "openplan_coat_stand": {
+        "components": 35,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 52,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "openplan_planter_foliage": {
+        "components": 36,
+        "decomposed": 36,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 198,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "openplan_planter_pot": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a1_drawer_1": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 7,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a1_drawer_2": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a1_drawer_3": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a2_drawer_1": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 7,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a2_drawer_2": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_a2_drawer_3": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b1_drawer_1": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 7,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b1_drawer_2": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b1_drawer_3": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b2_drawer_1": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 7,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b2_drawer_2": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "ped_b2_drawer_3": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "printer_recycling_bin": {
+        "components": 2,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 24,
+        "source": "auto_convex_pieces"
+      },
+      "reception_coat": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "reception_coat_stand": {
+        "components": 35,
+        "decomposed": 6,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 52,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "reception_cupboard_door": {
+        "components": 12,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 29,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "reception_mat": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "reception_planter_foliage": {
+        "components": 32,
+        "decomposed": 32,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 178,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "reception_planter_pot": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "rolled_up_mat": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 13,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row1_pod1": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row1_pod2": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row1_pod3": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row2_pod1": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row2_pod2": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row2_pod3": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row3_pod1": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row3_pod2": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 6,
+        "source": "auto_convex_pieces"
+      },
+      "screens_row3_pod3": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "skirting": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "socket_east_1": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "socket_east_2": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "socket_kitchen": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "socket_west_1": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "socket_west_2": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "supplies_cupboard_door": {
+        "components": 12,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 33,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "switch_entrance": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "switch_meeting": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "window_east_1_frame": {
+        "components": 7,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "window_east_1_glazing": {
+        "components": 3,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "window_east_2_frame": {
+        "components": 7,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "window_east_2_glazing": {
+        "components": 3,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "window_south_1_frame": {
+        "components": 9,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "window_south_1_glazing": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "window_south_2_frame": {
+        "components": 7,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "window_south_3_frame": {
+        "components": 8,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 8,
+        "source": "auto_convex_pieces"
+      },
+      "window_south_3_glazing": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      }
+    },
+    "objects_decomposed": 154
+  },
+  "joint_count": 30,
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "entrance_door_left",
+        "outcome": "opens_to_stop",
+        "pushed": 1.5502276380211202,
+        "pybullet_pushed": 1.5500000000000005,
+        "range": [
+          0.0,
+          1.55
+        ],
+        "rest": 0.0016032843482209924,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "entrance_door_right",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5502276380210875,
+        "pybullet_pushed": -1.5500000000000005,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": -0.24370527757046856,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 17.0,
+        "kind": "hinge",
+        "name": "reception_cupboard_door",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5507101496877234,
+        "pybullet_pushed": -1.5500000000000005,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 57.0,
+        "kind": "slide",
+        "name": "ped_a1_drawer_1",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40025938072530653,
+        "pybullet_pushed": 0.3839139914936527,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_a1_drawer_2",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.4000000000000504,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_a1_drawer_3",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000082949572047,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 57.0,
+        "kind": "slide",
+        "name": "ped_a2_drawer_1",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40025938072530653,
+        "pybullet_pushed": 0.400000467909852,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_a2_drawer_2",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000000000000013,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_a2_drawer_3",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000082949572047,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 57.0,
+        "kind": "slide",
+        "name": "ped_b1_drawer_1",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40025938072530653,
+        "pybullet_pushed": 0.4000004679098468,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_b1_drawer_2",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000000000000013,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_b1_drawer_3",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000082949572047,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 57.0,
+        "kind": "slide",
+        "name": "ped_b2_drawer_1",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40025938072530653,
+        "pybullet_pushed": 0.40000046790984684,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_b2_drawer_2",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000000000000013,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "ped_b2_drawer_3",
+        "outcome": "opens_to_stop",
+        "pushed": 0.40034439796071647,
+        "pybullet_pushed": 0.40000082949572047,
+        "range": [
+          0.0,
+          0.4
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "meeting_a_door",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5502423982521751,
+        "pybullet_pushed": -1.5500000000000005,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "meeting_b_door",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5502423982521751,
+        "pybullet_pushed": -1.5500000000000005,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 19.0,
+        "kind": "hinge",
+        "name": "kitchen_base_door_1",
+        "outcome": "opens_to_stop",
+        "pushed": 1.594787808289112,
+        "pybullet_pushed": 1.5028704363063845,
+        "range": [
+          0.0,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 19.0,
+        "kind": "hinge",
+        "name": "kitchen_base_door_2",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5948550149353158,
+        "pybullet_pushed": -1.537631636825108,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 19.0,
+        "kind": "hinge",
+        "name": "kitchen_base_door_3",
+        "outcome": "opens_to_stop",
+        "pushed": 1.5947878082892675,
+        "pybullet_pushed": 1.5022429862163649,
+        "range": [
+          0.0,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 19.0,
+        "kind": "hinge",
+        "name": "kitchen_base_door_4",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5948550149354574,
+        "pybullet_pushed": -1.5382603902153864,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 16.25,
+        "kind": "hinge",
+        "name": "kitchen_wall_door_1",
+        "outcome": "opens_to_stop",
+        "pushed": 1.5947880897002165,
+        "pybullet_pushed": 1.5002543596606628,
+        "range": [
+          0.0,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 16.25,
+        "kind": "hinge",
+        "name": "kitchen_wall_door_2",
+        "outcome": "opens_to_stop",
+        "pushed": -1.5948552106752685,
+        "pybullet_pushed": -1.540252982342696,
+        "range": [
+          -1.55,
+          0.0
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 52.5,
+        "kind": "slide",
+        "name": "kitchen_drawer_1",
+        "outcome": "opens_to_stop",
+        "pushed": 0.3602821303544388,
+        "pybullet_pushed": 0.36000255999999997,
+        "range": [
+          0.0,
+          0.36
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 45.0,
+        "kind": "slide",
+        "name": "kitchen_drawer_2",
+        "outcome": "opens_to_stop",
+        "pushed": 0.360344397960692,
+        "pybullet_pushed": 0.3600028416,
+        "range": [
+          0.0,
+          0.36
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 41.0,
+        "kind": "hinge",
+        "name": "freezer_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.600536579365188,
+        "pybullet_pushed": 1.6000000116651034,
+        "range": [
+          0.0,
+          1.6
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "fridge_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.600516457220509,
+        "pybullet_pushed": 1.6000000000000005,
+        "range": [
+          0.0,
+          1.6
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 7.5,
+        "kind": "hinge",
+        "name": "kitchen_bin_lid",
+        "outcome": "opens_to_stop",
+        "pushed": -1.9038454322538814,
+        "pybullet_pushed": -1.943759934593988,
+        "range": [
+          -1.9,
+          0.0
+        ],
+        "rest": 0.0007692819560704857,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 49.5,
+        "kind": "slide",
+        "name": "printer_paper_drawer",
+        "outcome": "opens_to_stop",
+        "pushed": 0.3803022330140998,
+        "pybullet_pushed": 0.3800000000000001,
+        "range": [
+          0.0,
+          0.38
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 34.75,
+        "kind": "hinge",
+        "name": "supplies_cupboard_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.5505477504295009,
+        "pybullet_pushed": 1.5500000000000005,
+        "range": [
+          0.0,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "reception_chair",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_4",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_5",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_6",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_7",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_8",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_9",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_10",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "task_chair_in_route",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "desk_mug_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "desk_mug_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "desk_bin_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "desk_bin_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "desk_bin_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_4",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_5",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "meeting_chair_6",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "kitchen_chair_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "kitchen_chair_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "kitchen_mug",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "paper_box_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "paper_box_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "paper_box_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "printer_recycling_bin",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.004,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.004,
+        "name": "dropped_laptop_bag",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.18,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.081,
+        "name": "fallen_task_chair",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "rolled_up_mat",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "paper_box_aisle",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "floor_cable_entrance",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "floor_cable_pod_gap",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "floor_cable_spine",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 37,
+      "jammed": 0,
+      "mechanisms": 30,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 30,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 37,
+    "hinges": 15,
+    "movable_bodies": 67,
+    "sliders": 15,
+    "static_objects": 145,
+    "warnings": []
+  },
+  "mesh_count": 212,
+  "rigid_body_count": 67,
+  "robot_included": false,
+  "schema_version": "nova.robotics-validation/v1",
+  "scope": "environment_export",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2701,
+  "status": "passed",
+  "terrain_test": {
+    "engines": [],
+    "fields": [],
+    "overlaps": [],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "not_applicable",
+    "tolerance_m": 0.01,
+    "water": []
+  }
+}

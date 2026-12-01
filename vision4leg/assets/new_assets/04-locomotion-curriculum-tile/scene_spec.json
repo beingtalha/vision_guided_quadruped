@@ -1,0 +1,5402 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 102,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "configuration": {
+    "limits": {
+      "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+      "max_objects": 2000,
+      "max_triangles": 2000000
+    },
+    "object_count": 102,
+    "requested": {
+      "complexity": "auto",
+      "controller": null,
+      "fixed_base": null,
+      "friction": null,
+      "gravity_m_s2": null,
+      "mode": "environment",
+      "restitution": null,
+      "robot_path": null,
+      "robot_upload_id": null,
+      "seed": 0,
+      "targets": [
+        "pybullet",
+        "mujoco"
+      ],
+      "task_description": "A compact locomotion curriculum tile for a vision-guided quadruped: four quadrants of ground meeting at a level central pad where the robot starts. One quadrant is a plain incline, one a steeper incline with rubble texture, one a flight of stairs rising to a landing and descending again, one a tight wave field. Surfaces are dry earth and stone. The robot should be able to leave the central pad into any quadrant, traverse it fully and return to the pad."
+    },
+    "triangle_count": 280548
+  },
+  "description": "Compact 18 x 18 m locomotion curriculum tile for a vision-guided quadruped. A level 3.2 x 3.2 m stone pad at the origin is the spawn; four bays of ground meet it on its four edges in a pinwheel, each entered through a 2.84 m clear throat. North: a plain 14 % earth incline, 0.80 m of rise over 5.7 m, with a level crest to turn on. East: a 30 % stone incline carrying ridged structure, foot-scale broken ground and 18 bedded boulders, rising 1.65 m to a level terrace. South: a cast concrete staircase with nosed treads, seven 0.155/0.290 risers up to a 1.40 m landing and seven down to grade, raked cheek parapets and bolted steel handrails. West: a tight wave field, three superposed sinusoids with a 0.65 m primary washboard across the line of travel. Retaining walls stand on the four pinwheel arms and around the site, covering every height difference between adjacent bays and keeping the robot on the tile. One hinged steel service gate and seven loose boulders are the only movable bodies. LIMITATIONS: ground is a rigid heightfield with a friction coefficient, NOT a soil model - there is no sinkage, compaction or granular flow, and the bedded boulders are fixed obstacles. The gate latch is geometry only; the adapter exposes no latch, closer or spring, so the gate rests unlatched. All friction values are labelled assumptions, not measurements. No robot, controller or locomotion result is included: traversability is stated from measured slopes, step heights and clearances against an ASSUMED mid-size quadruped envelope (0.55 m hip height, 0.20 m foot clearance, 25 deg slope capability), and is not a demonstration that any robot can walk it.",
+  "exports": {
+    "mujoco": {
+      "collision": "convex_pieces",
+      "dynamic_bodies": 7,
+      "entrypoint": "environment.xml",
+      "environment_dofs": 37,
+      "format": "mjcf",
+      "heightfields": 5,
+      "model_load": "passed",
+      "mujoco_version": "3.13.0",
+      "objects": [
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "heightfield",
+          "friction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "heightfield": {
+            "nodes": [
+              54,
+              54
+            ],
+            "relief_m": 0.0,
+            "size_m": [
+              3.2,
+              3.2
+            ]
+          },
+          "name": "central_pad"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "heightfield",
+          "friction": [
+            0.95,
+            0.0,
+            0.0
+          ],
+          "heightfield": {
+            "nodes": [
+              146,
+              199
+            ],
+            "relief_m": 1.096,
+            "size_m": [
+              11.9,
+              8.700000000000001
+            ]
+          },
+          "name": "north_bay_incline"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "heightfield",
+          "friction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "heightfield": {
+            "nodes": [
+              199,
+              146
+            ],
+            "relief_m": 1.9124,
+            "size_m": [
+              8.700000000000001,
+              11.9
+            ]
+          },
+          "name": "east_bay_rubble_incline"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "heightfield",
+          "friction": [
+            0.95,
+            0.0,
+            0.0
+          ],
+          "heightfield": {
+            "nodes": [
+              146,
+              199
+            ],
+            "relief_m": 0.4195,
+            "size_m": [
+              11.9,
+              8.700000000000001
+            ]
+          },
+          "name": "south_bay_stair_ground"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "heightfield",
+          "friction": [
+            0.92,
+            0.0,
+            0.0
+          ],
+          "heightfield": {
+            "nodes": [
+              199,
+              146
+            ],
+            "relief_m": 0.4989,
+            "size_m": [
+              8.700000000000001,
+              11.9
+            ]
+          },
+          "name": "west_bay_wave_field"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_wall_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 7,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_capping_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_wall_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_capping_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_wall_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_capping_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_wall_south_left"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_capping_south_left"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_wall_south_right"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_capping_south_right"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_pilaster_sw"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_pilaster_nw"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_pilaster_se"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_pilaster_ne"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "calibration_target_backing"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "calibration_target_dark"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "calibration_target_light"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "throat_pilaster_ne"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_ne_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_ne_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_ne_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_ne_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "throat_pilaster_se"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_se_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_se_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_se_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_se_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "throat_pilaster_sw"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_sw_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_sw_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_sw_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_sw_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "throat_pilaster_nw"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_nw_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_nw_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "bay_sign_nw_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.55,
+            0,
+            0
+          ],
+          "name": "bay_sign_frame_nw_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 32,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "stair_flight"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "stair_cheek_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "stair_cheek_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "stair_cheek_capping_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "name": "stair_cheek_capping_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "stair_handrail_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "stair_handrail_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "stair_nosing_stripes"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_plinth_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_plinth_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_plinth_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_plinth_south_left"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.9,
+            0.0,
+            0.0
+          ],
+          "name": "perimeter_plinth_south_right"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "service_gate_post_hinge"
+        },
+        {
+          "body": null,
+          "collision_pieces": 5,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "service_gate_post_latch"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              0.7239999999999998,
+              -0.006000000000000227,
+              0.65
+            ],
+            "damping": 1.1,
+            "diagonal_inertia": [
+              5.0276,
+              12.635199999999998,
+              7.627599999999998
+            ],
+            "frictionloss": 0.8,
+            "limits": [
+              0.0,
+              1.6
+            ],
+            "mass": 48.0,
+            "motion": "hinge",
+            "origin": [
+              2.486,
+              -8.734,
+              0.0
+            ],
+            "provenance": "welded steel field gate, 1.38 x 1.12 m, 50x50x3 SHS frame with 11 no. 16 mm bars; mass 48 kg estimated from member volume at 7850 kg/m3; inertia is a uniform-plate approximation about COM"
+          },
+          "collision_pieces": 16,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "service_gate"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "pad_start_box"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "pad_arrow_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "pad_arrow_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "pad_arrow_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "pad_arrow_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "bay_entry_chevrons_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "bay_entry_chevrons_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "bay_entry_chevrons_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "bay_entry_chevrons_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_north_east_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_north_east_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_east_south_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_east_south_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_south_west_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_south_west_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_west_north_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "arm_line_west_north_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "distance_ladder_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "distance_ladder_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "distance_ladder_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.9,
+            0,
+            0
+          ],
+          "name": "distance_ladder_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_00"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_01"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_02"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_03"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_04"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_05"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_06"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_07"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_08"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_09"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_10"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_11"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_12"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_13"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_14"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_15"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_boulder_16"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.7649258309065169,
+              0.5506543545280184,
+              1.0181149619334426
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 40.01876892167474,
+            "motion": "free",
+            "origin": [
+              8.088511399088537,
+              5.259675973150514,
+              1.6715770165860047
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0154 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_loose_rock_0"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.7929528118512653,
+              0.4646185394609091,
+              0.8562289840863805
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 38.379210776888854,
+            "motion": "free",
+            "origin": [
+              8.239238547680758,
+              2.894478965894212,
+              1.6840115157069608
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0148 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_loose_rock_1"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.8735898474058504,
+              1.0056632012373123,
+              1.1493964882399474
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 46.29307870607961,
+            "motion": "free",
+            "origin": [
+              8.005885555008371,
+              4.236987220007899,
+              1.731030806606568
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0178 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "east_loose_rock_2"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              2.6265160238080254,
+              2.226027134711848,
+              3.117879264436455
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 85.82985517559366,
+            "motion": "free",
+            "origin": [
+              3.6704955408366473,
+              -4.5714360487234735,
+              0.1596536340214112
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0330 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "south_loose_rock_0"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              2.8198970173822864,
+              1.769067391276273,
+              3.264811908361127
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 81.42789192863873,
+            "motion": "free",
+            "origin": [
+              3.661991482694024,
+              -3.8075873763893346,
+              0.15517754271136588
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0313 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "south_loose_rock_1"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              5.965513654893981,
+              7.4327428631538615,
+              8.125921800560928
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 146.60860449894986,
+            "motion": "free",
+            "origin": [
+              4.900808782162867,
+              -3.526145793613785,
+              0.23602100840099527
+            ],
+            "provenance": "loose boulder; mass = own mesh volume 0.0564 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+          },
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.98,
+            0.02,
+            0.05
+          ],
+          "name": "south_loose_rock_2"
+        }
+      ],
+      "restitution": "not_mapped",
+      "robot_included": false,
+      "runtime_check": {
+        "engine": "mujoco",
+        "mode": "environment_export_only",
+        "native_load_check": "passed",
+        "reason": "Environment-only mode: physics assets exported; no simulation requested",
+        "robot_included": false,
+        "status": "not_run",
+        "training": "not_run"
+      },
+      "simulator_runtime": "not_run",
+      "timestep_s": 0.002,
+      "xml_reopens": true
+    },
+    "pybullet": {
+      "body_files": [
+        "meshes/object_0057.urdf",
+        "meshes/object_0096.urdf",
+        "meshes/object_0097.urdf",
+        "meshes/object_0098.urdf",
+        "meshes/object_0099.urdf",
+        "meshes/object_0100.urdf",
+        "meshes/object_0101.urdf"
+      ],
+      "entrypoint": "run_pybullet.py",
+      "format": "urdf_bodies+launcher",
+      "movable_bodies": 7,
+      "passive_joints": 1,
+      "robot_included": false,
+      "runtime_check": {
+        "engine": "pybullet",
+        "mode": "environment_export_only",
+        "native_load_check": "not_run",
+        "reason": "Environment-only mode: physics assets exported; no simulation requested",
+        "robot_included": false,
+        "status": "not_run",
+        "training": "not_run"
+      },
+      "simulator_runtime": "not_run"
+    },
+    "warnings": [
+      "USD/SDF static collision geometry reuses the visual mesh; collision simplification is not performed.",
+      "Contact is convex where a target requires it (MuJoCo everywhere, movable bodies everywhere): the author's collision_meshes, else the host's automatic convex decomposition of each concave part, else a single hull for convex parts.",
+      "Environment mechanisms are passive world-attached hinges/sliders and free bodies: no latches, closers, springs, driven joints or nested assemblies.",
+      "MuJoCo contact response uses its native solver defaults; restitution is not mapped.",
+      "Gazebo ODE mu/mu2 are both mapped from the requested friction. They are directional coefficients, not separate static/dynamic friction.",
+      "Terrain collides as a native MuJoCo heightfield: exact per-cell contact, not a convex approximation. Between nodes the surface is the two triangles of that cell, so the authored grid IS the contact surface.",
+      "Rigid-body approximations, not a calibrated real-world replica. See body provenance.",
+      "Native soft contacts/limits apply; restitution is not mapped to a bounce coefficient.",
+      "Each collision mesh uses a convex hull; use explicit convex pieces for concavities.",
+      "Visuals use solid colors in native MJCF. No fluid, soil, breaking, thermal or sensor simulation."
+    ]
+  },
+  "goal_position": [
+    0.0,
+    8.1,
+    0.1185058514265201
+  ],
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "service_gate",
+        "outcome": "opens_to_stop",
+        "pushed": 1.6000809006101089,
+        "pybullet_pushed": 1.6000000000000005,
+        "range": [
+          0.0,
+          1.6
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.025,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.019,
+        "name": "east_loose_rock_0",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.032,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.019,
+        "name": "east_loose_rock_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.116,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.04,
+        "name": "east_loose_rock_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.014,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.003,
+        "name": "south_loose_rock_0",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.037,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.009,
+        "name": "south_loose_rock_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.1,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.032,
+        "name": "south_loose_rock_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 6,
+      "jammed": 0,
+      "mechanisms": 1,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 1,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 6,
+    "hinges": 1,
+    "movable_bodies": 7,
+    "sliders": 0,
+    "static_objects": 95,
+    "warnings": []
+  },
+  "mode": "environment",
+  "objects": [
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.6,
+          -1.6,
+          -0.6
+        ],
+        [
+          1.6,
+          1.6,
+          0.0
+        ]
+      ],
+      "collision": "heightfield_triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 1.0,
+      "friction": 1.0,
+      "id": "object_0000",
+      "mujoco_collision": "heightfield",
+      "name": "central_pad",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "terrain",
+      "static": true,
+      "static_friction": 1.0,
+      "terrain": {
+        "cell_m": [
+          0.0604,
+          0.0604
+        ],
+        "center_m": [
+          0.0,
+          0.0
+        ],
+        "highest_z_m": 0.0,
+        "lowest_z_m": 0.0,
+        "max_node_step_m": 0.0,
+        "max_slope_deg": 0.0,
+        "mean_slope_deg": 0.0,
+        "nodes": [
+          54,
+          54
+        ],
+        "relief_m": 0.0,
+        "size_m": [
+          3.2,
+          3.2
+        ],
+        "skirt_m": 0.6
+      },
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -10.3,
+          1.5999999999999996,
+          -1.04
+        ],
+        [
+          1.5999999999999996,
+          10.3,
+          0.756
+        ]
+      ],
+      "collision": "heightfield_triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.95,
+      "friction": 0.95,
+      "id": "object_0001",
+      "mujoco_collision": "heightfield",
+      "name": "north_bay_incline",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "terrain",
+      "static": true,
+      "static_friction": 0.95,
+      "terrain": {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          -4.35,
+          5.95
+        ],
+        "highest_z_m": 0.756,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0426,
+        "max_slope_deg": 38.94,
+        "mean_slope_deg": 8.85,
+        "nodes": [
+          146,
+          199
+        ],
+        "relief_m": 1.096,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.5999999999999996,
+          -1.5999999999999996,
+          -1.04
+        ],
+        [
+          10.3,
+          10.3,
+          1.572421242557757
+        ]
+      ],
+      "collision": "heightfield_triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 1.0,
+      "friction": 1.0,
+      "id": "object_0002",
+      "mujoco_collision": "heightfield",
+      "name": "east_bay_rubble_incline",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "terrain",
+      "static": true,
+      "static_friction": 1.0,
+      "terrain": {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          5.95,
+          4.35
+        ],
+        "highest_z_m": 1.5724,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0801,
+        "max_slope_deg": 53.58,
+        "mean_slope_deg": 14.61,
+        "nodes": [
+          199,
+          146
+        ],
+        "relief_m": 1.9124,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      },
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.5999999999999996,
+          -10.3,
+          -1.077578172776592
+        ],
+        [
+          10.3,
+          -1.5999999999999996,
+          0.041877426152056564
+        ]
+      ],
+      "collision": "heightfield_triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.95,
+      "friction": 0.95,
+      "id": "object_0003",
+      "mujoco_collision": "heightfield",
+      "name": "south_bay_stair_ground",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "terrain",
+      "static": true,
+      "static_friction": 0.95,
+      "terrain": {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          4.35,
+          -5.95
+        ],
+        "highest_z_m": 0.0419,
+        "lowest_z_m": -0.3776,
+        "max_node_step_m": 0.0312,
+        "max_slope_deg": 27.38,
+        "mean_slope_deg": 4.26,
+        "nodes": [
+          146,
+          199
+        ],
+        "relief_m": 0.4195,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -10.3,
+          -10.3,
+          -1.098409130613989
+        ],
+        [
+          -1.5999999999999996,
+          1.5999999999999996,
+          0.10054015722364544
+        ]
+      ],
+      "collision": "heightfield_triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.92,
+      "friction": 0.92,
+      "id": "object_0004",
+      "mujoco_collision": "heightfield",
+      "name": "west_bay_wave_field",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "terrain",
+      "static": true,
+      "static_friction": 0.92,
+      "terrain": {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          -5.95,
+          -4.35
+        ],
+        "highest_z_m": 0.1005,
+        "lowest_z_m": -0.3984,
+        "max_node_step_m": 0.0427,
+        "max_slope_deg": 39.01,
+        "mean_slope_deg": 11.9,
+        "nodes": [
+          199,
+          146
+        ],
+        "relief_m": 0.4989,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      },
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          8.585,
+          -0.35
+        ],
+        [
+          8.440000000000001,
+          9.015,
+          2.4099999999999997
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0005",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_wall_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          8.55,
+          0.8401
+        ],
+        [
+          8.440000000000001,
+          9.05,
+          2.4899999999999998
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 7,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0006",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_capping_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -9.015,
+          -8.440000000000001,
+          -0.35002566101970384
+        ],
+        [
+          -8.585,
+          8.440000000000001,
+          1.6059999999999999
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0007",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_wall_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -9.05,
+          -8.440000000000001,
+          0.8400743389802962
+        ],
+        [
+          -8.55,
+          8.440000000000001,
+          1.686
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0008",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_capping_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.585,
+          -8.440000000000001,
+          -0.35
+        ],
+        [
+          9.015,
+          8.440000000000001,
+          2.4099999999999997
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0009",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_wall_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.55,
+          -8.440000000000001,
+          0.8401
+        ],
+        [
+          9.05,
+          8.440000000000001,
+          2.4899999999999998
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0010",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_capping_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          -9.015,
+          -0.38719119819712766
+        ],
+        [
+          2.32,
+          -8.585,
+          0.9354453084600225
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0011",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_wall_south_left",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          -9.05,
+          0.8029088018028723
+        ],
+        [
+          2.32,
+          -8.55,
+          1.0154453084600226
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0012",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_capping_south_left",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.06,
+          -9.015,
+          -0.3598482731899724
+        ],
+        [
+          8.440000000000001,
+          -8.585,
+          0.8632902205486834
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0013",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_wall_south_right",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.06,
+          -9.05,
+          0.8302517268100275
+        ],
+        [
+          8.440000000000001,
+          -8.55,
+          0.9432902205486834
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0014",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_capping_south_right",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -9.04,
+          -9.04,
+          -0.3500000000000001
+        ],
+        [
+          -8.400000000000002,
+          -8.400000000000002,
+          2.9199999999999995
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0015",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_pilaster_sw",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -9.04,
+          8.400000000000002,
+          0.40600000000000014
+        ],
+        [
+          -8.400000000000002,
+          9.04,
+          2.9199999999999995
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0016",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_pilaster_nw",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.400000000000002,
+          -9.04,
+          -0.34528997416909846
+        ],
+        [
+          9.04,
+          -8.400000000000002,
+          2.9199999999999995
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0017",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_pilaster_se",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.400000000000002,
+          8.400000000000002,
+          1.2099999999999997
+        ],
+        [
+          9.04,
+          9.04,
+          2.9199999999999995
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0018",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_pilaster_ne",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.345,
+          8.571000000000002,
+          0.82850585142652
+        ],
+        [
+          0.345,
+          8.600000000000001,
+          1.30850585142652
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0019",
+      "mujoco_collision": "none",
+      "name": "calibration_target_backing",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.315,
+          8.574000000000002,
+          0.85850585142652
+        ],
+        [
+          0.315,
+          8.578,
+          1.27850585142652
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0020",
+      "mujoco_collision": "none",
+      "name": "calibration_target_dark",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.315,
+          8.574000000000002,
+          0.85850585142652
+        ],
+        [
+          0.315,
+          8.578,
+          1.27850585142652
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0021",
+      "mujoco_collision": "none",
+      "name": "calibration_target_light",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.6949999999999998,
+          1.6949999999999998,
+          -0.30000000000000004
+        ],
+        [
+          2.065,
+          2.065,
+          1.1900000000000004
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0022",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "throat_pilaster_ne",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.7119999999999997,
+          1.73,
+          0.67
+        ],
+        [
+          1.718,
+          2.03,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0023",
+      "mujoco_collision": "none",
+      "name": "bay_sign_ne_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.706,
+          1.71,
+          0.65
+        ],
+        [
+          1.73,
+          2.05,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0024",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_ne_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.73,
+          1.7119999999999997,
+          0.67
+        ],
+        [
+          2.03,
+          1.718,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0025",
+      "mujoco_collision": "none",
+      "name": "bay_sign_ne_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.71,
+          1.706,
+          0.65
+        ],
+        [
+          2.05,
+          1.73,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0026",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_ne_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.6949999999999998,
+          -2.065,
+          -0.30000000000000004
+        ],
+        [
+          2.065,
+          -1.6949999999999998,
+          1.1900000000000004
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0027",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "throat_pilaster_se",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.73,
+          -1.718,
+          0.67
+        ],
+        [
+          2.03,
+          -1.7119999999999997,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0028",
+      "mujoco_collision": "none",
+      "name": "bay_sign_se_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.71,
+          -1.73,
+          0.65
+        ],
+        [
+          2.05,
+          -1.706,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0029",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_se_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.7119999999999997,
+          -2.03,
+          0.67
+        ],
+        [
+          1.718,
+          -1.73,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0030",
+      "mujoco_collision": "none",
+      "name": "bay_sign_se_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.706,
+          -2.05,
+          0.65
+        ],
+        [
+          1.73,
+          -1.71,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0031",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_se_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.065,
+          -2.065,
+          -0.30000000000000004
+        ],
+        [
+          -1.6949999999999998,
+          -1.6949999999999998,
+          1.1900000000000004
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0032",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "throat_pilaster_sw",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.718,
+          -2.03,
+          0.67
+        ],
+        [
+          -1.7119999999999997,
+          -1.73,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0033",
+      "mujoco_collision": "none",
+      "name": "bay_sign_sw_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.73,
+          -2.05,
+          0.65
+        ],
+        [
+          -1.706,
+          -1.71,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0034",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_sw_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.03,
+          -1.718,
+          0.67
+        ],
+        [
+          -1.73,
+          -1.7119999999999997,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0035",
+      "mujoco_collision": "none",
+      "name": "bay_sign_sw_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.05,
+          -1.73,
+          0.65
+        ],
+        [
+          -1.71,
+          -1.706,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0036",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_sw_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.065,
+          1.6949999999999998,
+          -0.30000000000000004
+        ],
+        [
+          -1.6949999999999998,
+          2.065,
+          1.1900000000000004
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0037",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "throat_pilaster_nw",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.03,
+          1.7119999999999997,
+          0.67
+        ],
+        [
+          -1.73,
+          1.718,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0038",
+      "mujoco_collision": "none",
+      "name": "bay_sign_nw_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.05,
+          1.706,
+          0.65
+        ],
+        [
+          -1.71,
+          1.73,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0039",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_nw_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.718,
+          1.73,
+          0.67
+        ],
+        [
+          -1.7119999999999997,
+          2.03,
+          0.89
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0040",
+      "mujoco_collision": "none",
+      "name": "bay_sign_nw_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.73,
+          1.71,
+          0.65
+        ],
+        [
+          -1.706,
+          2.05,
+          0.91
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0041",
+      "mujoco_collision": "none",
+      "name": "bay_sign_frame_nw_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "label",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.92,
+          -7.509999999999999,
+          -0.24
+        ],
+        [
+          0.92,
+          -2.2399999999999993,
+          1.085
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 32,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0042",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "stair_flight",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "stair_step",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.1,
+          -7.509999999999999,
+          -0.24
+        ],
+        [
+          -0.9,
+          -2.2399999999999998,
+          1.425
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0043",
+      "mujoco_collision": "convex_hull",
+      "name": "stair_cheek_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.9,
+          -7.509999999999999,
+          -0.24
+        ],
+        [
+          1.1,
+          -2.2399999999999998,
+          1.425
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0044",
+      "mujoco_collision": "convex_hull",
+      "name": "stair_cheek_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.122,
+          -7.509999999999999,
+          0.4736206896551724
+        ],
+        [
+          -0.878,
+          -2.2399999999999998,
+          1.48
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0045",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "stair_cheek_capping_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.878,
+          -7.509999999999999,
+          0.4736206896551724
+        ],
+        [
+          1.122,
+          -2.2399999999999998,
+          1.48
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.85,
+      "friction": 0.85,
+      "id": "object_0046",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "stair_cheek_capping_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.85,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.05,
+          -7.749999999999999,
+          0.5124137931034483
+        ],
+        [
+          -0.95,
+          -1.9999999999999998,
+          2.006
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0047",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "stair_handrail_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "handrail",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.95,
+          -7.749999999999999,
+          0.5124137931034483
+        ],
+        [
+          1.05,
+          -1.9999999999999998,
+          2.006
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0048",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "stair_handrail_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "handrail",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.9,
+          -7.469999999999999,
+          0.157
+        ],
+        [
+          0.9,
+          -2.28,
+          1.091
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0049",
+      "mujoco_collision": "none",
+      "name": "stair_nosing_stripes",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "stair_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          8.545000000000002,
+          -0.12
+        ],
+        [
+          8.440000000000001,
+          8.600000000000001,
+          1.69
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0050",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_plinth_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.600000000000001,
+          -8.440000000000001,
+          -0.12
+        ],
+        [
+          -8.545000000000002,
+          8.440000000000001,
+          0.886
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0051",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_plinth_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.545000000000002,
+          -8.440000000000001,
+          -0.12
+        ],
+        [
+          8.600000000000001,
+          8.440000000000001,
+          1.69
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0052",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_plinth_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.440000000000001,
+          -8.600000000000001,
+          -0.1541795414322939
+        ],
+        [
+          2.32,
+          -8.545000000000002,
+          0.21544530846002258
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0053",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_plinth_south_left",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.06,
+          -8.600000000000001,
+          -0.12996057667709018
+        ],
+        [
+          8.440000000000001,
+          -8.545000000000002,
+          0.14329476893877952
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0054",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "perimeter_plinth_south_right",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          2.23,
+          -8.95,
+          -0.34999999999999987
+        ],
+        [
+          2.53,
+          -8.650000000000002,
+          1.46
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0055",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "service_gate_post_hinge",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "gate_post",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.8500000000000005,
+          -8.95,
+          -0.34999999999999987
+        ],
+        [
+          4.1499999999999995,
+          -8.650000000000002,
+          1.46
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 5,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0056",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "service_gate_post_latch",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "gate_post",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          0.7239999999999998,
+          -0.006000000000000227,
+          0.65
+        ],
+        "damping": 1.1,
+        "diagonal_inertia": [
+          5.0276,
+          12.635199999999998,
+          7.627599999999998
+        ],
+        "frictionloss": 0.8,
+        "limits": [
+          0.0,
+          1.6
+        ],
+        "mass": 48.0,
+        "motion": "hinge",
+        "origin": [
+          2.486,
+          -8.734,
+          0.0
+        ],
+        "provenance": "welded steel field gate, 1.38 x 1.12 m, 50x50x3 SHS frame with 11 no. 16 mm bars; mass 48 kg estimated from member volume at 7850 kg/m3; inertia is a uniform-plate approximation about COM"
+      },
+      "bounds_m": [
+        [
+          2.4700000286102295,
+          -8.765,
+          0.09
+        ],
+        [
+          3.925,
+          -8.64,
+          1.21
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 16,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0057",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "service_gate",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "gate",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.15,
+          -1.15,
+          0.004
+        ],
+        [
+          1.15,
+          1.15,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0058",
+      "mujoco_collision": "none",
+      "name": "pad_start_box",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.155,
+          0.52,
+          0.004
+        ],
+        [
+          0.155,
+          1.32,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0059",
+      "mujoco_collision": "none",
+      "name": "pad_arrow_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.155,
+          -1.32,
+          0.004
+        ],
+        [
+          0.155,
+          -0.52,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0060",
+      "mujoco_collision": "none",
+      "name": "pad_arrow_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.52,
+          -0.155,
+          0.004
+        ],
+        [
+          1.32,
+          0.155,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0061",
+      "mujoco_collision": "none",
+      "name": "pad_arrow_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.32,
+          -0.155,
+          0.004
+        ],
+        [
+          -0.52,
+          0.155,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0062",
+      "mujoco_collision": "none",
+      "name": "pad_arrow_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.46,
+          1.8900000000000003,
+          0.004
+        ],
+        [
+          0.46,
+          2.7450000000000006,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0063",
+      "mujoco_collision": "none",
+      "name": "bay_entry_chevrons_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.46,
+          -2.7450000000000006,
+          0.004
+        ],
+        [
+          0.46,
+          -1.8900000000000003,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0064",
+      "mujoco_collision": "none",
+      "name": "bay_entry_chevrons_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.8900000000000003,
+          -0.46,
+          0.004
+        ],
+        [
+          2.7450000000000006,
+          0.46,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0065",
+      "mujoco_collision": "none",
+      "name": "bay_entry_chevrons_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.7450000000000006,
+          -0.46,
+          0.004
+        ],
+        [
+          -1.8900000000000003,
+          0.46,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0066",
+      "mujoco_collision": "none",
+      "name": "bay_entry_chevrons_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.4899999999999998,
+          1.7400000000000002,
+          0.004
+        ],
+        [
+          1.6,
+          8.930000000000001,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0067",
+      "mujoco_collision": "none",
+      "name": "arm_line_north_east_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.6,
+          1.7400000000000002,
+          0.004
+        ],
+        [
+          1.7100000000000004,
+          8.930000000000001,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0068",
+      "mujoco_collision": "none",
+      "name": "arm_line_north_east_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.7400000000000002,
+          -1.7100000000000004,
+          0.004
+        ],
+        [
+          8.930000000000001,
+          -1.6,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0069",
+      "mujoco_collision": "none",
+      "name": "arm_line_east_south_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.7400000000000002,
+          -1.6,
+          0.004
+        ],
+        [
+          8.930000000000001,
+          -1.4899999999999998,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0070",
+      "mujoco_collision": "none",
+      "name": "arm_line_east_south_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.7100000000000004,
+          -8.86,
+          0.004
+        ],
+        [
+          -1.6,
+          -1.669999999999999,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0071",
+      "mujoco_collision": "none",
+      "name": "arm_line_south_west_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.6,
+          -8.86,
+          0.004
+        ],
+        [
+          -1.4899999999999998,
+          -1.669999999999999,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0072",
+      "mujoco_collision": "none",
+      "name": "arm_line_south_west_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.86,
+          1.4899999999999998,
+          0.004
+        ],
+        [
+          -1.669999999999999,
+          1.6,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0073",
+      "mujoco_collision": "none",
+      "name": "arm_line_west_north_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -8.86,
+          1.6,
+          0.004
+        ],
+        [
+          -1.669999999999999,
+          1.7100000000000004,
+          0.008
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0074",
+      "mujoco_collision": "none",
+      "name": "arm_line_west_north_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.36,
+          2.555,
+          0.022212958791961675
+        ],
+        [
+          0.36,
+          7.645,
+          0.35971588236771124
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0075",
+      "mujoco_collision": "none",
+      "name": "distance_ladder_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          2.409325720374308,
+          0.14285307978053974,
+          0.011554437203443934
+        ],
+        [
+          7.361075637296519,
+          2.5364824783385846,
+          1.5400480173819402
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0076",
+      "mujoco_collision": "none",
+      "name": "distance_ladder_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.36,
+          -7.645,
+          0.006
+        ],
+        [
+          0.36,
+          -2.555,
+          0.01
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0077",
+      "mujoco_collision": "none",
+      "name": "distance_ladder_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -7.645,
+          -0.36,
+          -0.01568124319711338
+        ],
+        [
+          -2.555,
+          0.36,
+          0.0622454391217136
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.9,
+      "friction": 0.9,
+      "id": "object_0078",
+      "mujoco_collision": "none",
+      "name": "distance_ladder_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.9,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.2610973142314106,
+          3.751111552195854,
+          0.3003476669391194
+        ],
+        [
+          4.04033741817742,
+          4.310179192912699,
+          0.6867280021365021
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0079",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_00",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.1332405481118535,
+          5.475365611444804,
+          1.1959793160590333
+        ],
+        [
+          6.4414372495005665,
+          5.816162500658416,
+          1.3974376085734186
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0080",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_01",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.2168078033731002,
+          0.922066959500391,
+          0.17088070605753714
+        ],
+        [
+          3.643269716639279,
+          1.3484574991257594,
+          0.4907645690377388
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0081",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_02",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.815510928614666,
+          2.70111769569067,
+          0.7491243991531256
+        ],
+        [
+          5.173830232061752,
+          3.1760967020691715,
+          0.9942360703395767
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0082",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_03",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.285791084165558,
+          3.9810433688721227,
+          1.1103451363474037
+        ],
+        [
+          6.658451681550098,
+          4.606773019986087,
+          1.4949792552566548
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0083",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_04",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          5.082467065657706,
+          0.9785961388393595,
+          0.7549839338042232
+        ],
+        [
+          5.424656984931916,
+          1.3093261669635736,
+          0.9517854405623574
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0084",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_05",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.807975682183274,
+          3.8716836179258802,
+          0.7963390587802124
+        ],
+        [
+          5.416606181818299,
+          4.3632329129683765,
+          1.090423941221407
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0085",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_06",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.822474087225398,
+          -0.4910893534183669,
+          -0.1412877742740889
+        ],
+        [
+          5.284386182186003,
+          -0.09959521244655023,
+          0.2056349752693591
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0086",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_07",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.538560457576406,
+          -0.8073857634912313,
+          -0.13757912975859
+        ],
+        [
+          4.036087690789747,
+          -0.2437374177896684,
+          0.1899902268094814
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0087",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_08",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.965116188309763,
+          5.580059847180582,
+          0.7895154394215069
+        ],
+        [
+          5.366580675045884,
+          6.036505140843852,
+          1.0861121512471346
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0088",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_09",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.370146207228516,
+          2.567202830169318,
+          1.206751544921747
+        ],
+        [
+          6.8041699872432995,
+          3.144515883015006,
+          1.4067734840283235
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0089",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_10",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.202443346402472,
+          -0.2673808295635207,
+          -0.055599016935539244
+        ],
+        [
+          6.484676758493286,
+          0.06422308416932485,
+          0.18301310650839875
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0090",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_11",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.082949353602547,
+          6.9935828760153615,
+          1.1495747584220144
+        ],
+        [
+          6.474187880742086,
+          7.438581994731152,
+          1.410816057735527
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0091",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_12",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.493500263874156,
+          2.7074102727013676,
+          0.2925691083662236
+        ],
+        [
+          3.8160961544970218,
+          3.027317971127366,
+          0.5199416640059926
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0092",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_13",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.5324662909986597,
+          5.2841414913124725,
+          0.37204839711648685
+        ],
+        [
+          4.027747547518472,
+          5.790564032282272,
+          0.6878450473381864
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0093",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_14",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.743126758676608,
+          7.180893708038517,
+          0.7558804606854027
+        ],
+        [
+          5.383275635368692,
+          7.659602474698365,
+          1.1139408399961823
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0094",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_15",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.083085054225811,
+          6.947611120684014,
+          0.345089298197067
+        ],
+        [
+          3.5411030202767027,
+          7.355136659000259,
+          0.5462375586717072
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0095",
+      "mujoco_collision": "convex_hull",
+      "name": "east_boulder_16",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "terrain_feature",
+      "static": true,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.7649258309065169,
+          0.5506543545280184,
+          1.0181149619334426
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 40.01876892167474,
+        "motion": "free",
+        "origin": [
+          8.088511399088537,
+          5.259675973150514,
+          1.6715770165860047
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0154 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          7.92405476871846,
+          5.046939007125699,
+          1.5599999999999998
+        ],
+        [
+          8.27121463403318,
+          5.476789291307213,
+          1.7711844139939135
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0096",
+      "mujoco_collision": "convex_hull",
+      "name": "east_loose_rock_0",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.7929528118512653,
+          0.4646185394609091,
+          0.8562289840863805
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 38.379210776888854,
+        "motion": "free",
+        "origin": [
+          8.239238547680758,
+          2.894478965894212,
+          1.6840115157069608
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0148 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          8.120088020977711,
+          2.677820047941074,
+          1.5599999999999998
+        ],
+        [
+          8.407365288319657,
+          3.1081551117728816,
+          1.8104869526507141
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0097",
+      "mujoco_collision": "convex_hull",
+      "name": "east_loose_rock_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.8735898474058504,
+          1.0056632012373123,
+          1.1493964882399474
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 46.29307870607961,
+        "motion": "free",
+        "origin": [
+          8.005885555008371,
+          4.236987220007899,
+          1.731030806606568
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0178 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          7.8222674500432205,
+          4.036696514037304,
+          1.5599999999999998
+        ],
+        [
+          8.229808901654401,
+          4.399813908391248,
+          1.8675646023916517
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0098",
+      "mujoco_collision": "convex_hull",
+      "name": "east_loose_rock_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          2.6265160238080254,
+          2.226027134711848,
+          3.117879264436455
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 85.82985517559366,
+        "motion": "free",
+        "origin": [
+          3.6704955408366473,
+          -4.5714360487234735,
+          0.1596536340214112
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0330 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          3.4335115113405683,
+          -4.833556959657802,
+          0.0
+        ],
+        [
+          3.869356896329573,
+          -4.3376193141661865,
+          0.3482283338000036
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0099",
+      "mujoco_collision": "convex_hull",
+      "name": "south_loose_rock_0",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          2.8198970173822864,
+          1.769067391276273,
+          3.264811908361127
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 81.42789192863873,
+        "motion": "free",
+        "origin": [
+          3.661991482694024,
+          -3.8075873763893346,
+          0.15517754271136588
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0313 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          3.473425580641372,
+          -4.089387179244645,
+          0.0
+        ],
+        [
+          3.877327670165017,
+          -3.525474692252866,
+          0.3123618827518878
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0100",
+      "mujoco_collision": "convex_hull",
+      "name": "south_loose_rock_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          5.965513654893981,
+          7.4327428631538615,
+          8.125921800560928
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 146.60860449894986,
+        "motion": "free",
+        "origin": [
+          4.900808782162867,
+          -3.526145793613785,
+          0.23602100840099527
+        ],
+        "provenance": "loose boulder; mass = own mesh volume 0.0564 m3 x assumed dry granite density 2600 kg/m3; inertia is a uniform bounding-box approximation about COM"
+      },
+      "bounds_m": [
+        [
+          4.5847708382049115,
+          -3.7775152427334495,
+          0.0
+        ],
+        [
+          5.211350848725673,
+          -3.2554913534313297,
+          0.46451247526303363
+        ]
+      ],
+      "collision": "convex_hull",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.98,
+      "friction": 0.98,
+      "id": "object_0101",
+      "mujoco_collision": "convex_hull",
+      "name": "south_loose_rock_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.0,
+      "rolling_friction": 0.05,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.98,
+      "terrain": null,
+      "torsional_friction": 0.02
+    }
+  ],
+  "physics": {
+    "bodies": "mixed_rigid",
+    "collision": "convex_pieces",
+    "contact_geometry": {
+      "auto_pieces": 122,
+      "objects_decomposed": 31,
+      "objects_resolved": 56,
+      "policy": "explicit pieces, else automatic convex decomposition of every concave part (MuJoCo: all objects; other targets: movable bodies), else one hull for convex parts; static objects keep exact triangle meshes in USD/SDF/PyBullet"
+    },
+    "gravity_direction": [
+      0,
+      0,
+      -1
+    ],
+    "gravity_m_s2": 9.81,
+    "mechanisms": "passive world-attached hinges/sliders and free bodies on every target; no latches, closers, springs or driven joints",
+    "real_world_calibrated": false,
+    "runtime_tested": false,
+    "terrain": {
+      "contact": "elevation grid: a native heightfield in MuJoCo and PyBullet, the same grid triangulated for USD/Isaac Sim and SDF/Gazebo, which collide static triangle meshes exactly. Never convex-decomposed, never hulled.",
+      "fields": 5
+    },
+    "units": "metres",
+    "unsupported": [
+      "fluid_dynamics",
+      "deformable_soil",
+      "fracture",
+      "thermal",
+      "sensor_simulation"
+    ],
+    "up_axis": "Z",
+    "water": {
+      "model": "visible non-colliding surface, collidable bed, and buoyancy plus drag applied by the packaged nova_water.py hook. No fluid solver: no waves, currents, splash, added mass or wetting.",
+      "volumes": []
+    }
+  },
+  "robot": null,
+  "scene": "environment.usda",
+  "schema_version": "nova.robotics-scene/v1",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2026,
+  "spawn_position": [
+    0.0,
+    0.0,
+    0.55
+  ],
+  "terrain_test": {
+    "engines": [
+      {
+        "contact": "native heightfield geom",
+        "engine": "MuJoCo 3.13.0",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      },
+      {
+        "contact": "native GEOM_HEIGHTFIELD",
+        "engine": "PyBullet 202010061",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      }
+    ],
+    "fields": [
+      {
+        "cell_m": [
+          0.0604,
+          0.0604
+        ],
+        "center_m": [
+          0.0,
+          0.0
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0,
+            "contact_z_m": -0.0001,
+            "max_error_m": 0.0001,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -1.479,
+              -1.479
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.0,
+            "contact_z_m": -0.0,
+            "max_error_m": 0.0,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -1.479,
+              -1.479
+            ]
+          }
+        },
+        "friction": 1.0,
+        "highest_z_m": 0.0,
+        "lowest_z_m": 0.0,
+        "max_node_step_m": 0.0,
+        "max_slope_deg": 0.0,
+        "mean_slope_deg": 0.0,
+        "name": "central_pad",
+        "nodes": [
+          54,
+          54
+        ],
+        "outcome": "exact",
+        "relief_m": 0.0,
+        "size_m": [
+          3.2,
+          3.2
+        ],
+        "skirt_m": 0.6
+      },
+      {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          -4.35,
+          5.95
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0081,
+            "contact_z_m": 0.0078,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -10.18,
+              4.54
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.4242,
+            "contact_z_m": 0.4243,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -10.18,
+              10.18
+            ]
+          }
+        },
+        "friction": 0.95,
+        "highest_z_m": 0.756,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0426,
+        "max_slope_deg": 38.94,
+        "mean_slope_deg": 8.85,
+        "name": "north_bay_incline",
+        "nodes": [
+          146,
+          199
+        ],
+        "outcome": "exact",
+        "relief_m": 1.096,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          5.95,
+          4.35
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.3476,
+            "contact_z_m": 0.3471,
+            "max_error_m": 0.0005,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              4.54,
+              10.18
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.6566,
+            "contact_z_m": 0.6556,
+            "max_error_m": 0.001,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              4.54,
+              6.273
+            ]
+          }
+        },
+        "friction": 1.0,
+        "highest_z_m": 1.5724,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0801,
+        "max_slope_deg": 53.58,
+        "mean_slope_deg": 14.61,
+        "name": "east_bay_rubble_incline",
+        "nodes": [
+          199,
+          146
+        ],
+        "outcome": "exact",
+        "relief_m": 1.9124,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          4.35,
+          -5.95
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": -0.3007,
+            "contact_z_m": -0.3009,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              10.18,
+              -7.36
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": -0.3257,
+            "contact_z_m": -0.3255,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              10.18,
+              -10.18
+            ]
+          }
+        },
+        "friction": 0.95,
+        "highest_z_m": 0.0419,
+        "lowest_z_m": -0.3776,
+        "max_node_step_m": 0.0312,
+        "max_slope_deg": 27.38,
+        "mean_slope_deg": 4.26,
+        "name": "south_bay_stair_ground",
+        "nodes": [
+          146,
+          199
+        ],
+        "outcome": "exact",
+        "relief_m": 0.4195,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          -5.95,
+          -4.35
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0145,
+            "contact_z_m": 0.0143,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -4.54,
+              -2.427
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": -0.0022,
+            "contact_z_m": -0.0019,
+            "max_error_m": 0.0003,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -7.36,
+              -6.333
+            ]
+          }
+        },
+        "friction": 0.92,
+        "highest_z_m": 0.1005,
+        "lowest_z_m": -0.3984,
+        "max_node_step_m": 0.0427,
+        "max_slope_deg": 39.01,
+        "mean_slope_deg": 11.9,
+        "name": "west_bay_wave_field",
+        "nodes": [
+          199,
+          146
+        ],
+        "outcome": "exact",
+        "relief_m": 0.4989,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      }
+    ],
+    "max_error_m": 0.001,
+    "overlaps": [
+      {
+        "fields": [
+          "central_pad",
+          "north_bay_incline"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          1.6,
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "east_bay_rubble_incline"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          1.6,
+          -1.6,
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "south_bay_stair_ground"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          -1.6,
+          1.6,
+          -1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "west_bay_wave_field"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          -1.6,
+          -1.6,
+          1.6
+        ]
+      }
+    ],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "passed",
+    "tolerance_m": 0.01,
+    "water": []
+  },
+  "units": "metres",
+  "up_axis": "Z"
+}

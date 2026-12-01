@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nova movable environment body for the bundled PyBullet launcher. SI metres/kg/radians. Loaded at its body origin; hinge/slider bodies use a fixed world_anchor base with one passive joint. Inertia is about COM. -->
+<robot name="nova_environment_object_0187">
+  <link name="body">
+    <inertial>
+      <origin xyz="0.00413031854 0.0250454168 0.143270719" rpy="0 0 0" />
+      <mass value="4.59497932" />
+      <inertia ixx="0.238822747" iyy="0.234243697" izz="0.0849196459" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0187.obj" />
+      </geometry>
+      <material name="surface">
+        <color rgba="0.93 0.295 0.06 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0187_collision_00.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0187_collision_01.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

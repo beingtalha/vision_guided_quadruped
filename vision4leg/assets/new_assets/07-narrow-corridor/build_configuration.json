@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 124,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "pybullet",
+      "mujoco"
+    ],
+    "task_description": "An indoor corridor course for a vision-guided quadruped: a long, narrow service corridor with two blind corners, real stud walls with skirting, a ceiling with light fittings and a concrete floor. Along it the robot meets things it must thread past, step over or push through, never a complete block: doors left ajar at different angles that swing on real hinges, a fire extinguisher cabinet and hose reel protruding from the wall, low pipes across the floor, a single step up and a step down, cardboard boxes, a mop bucket and a fallen chair as free bodies. Every gap left for the robot is narrow enough to demand care but wide enough to pass. The robot should be able to walk the full corridor from one end to the other, opening or pushing aside whatever it cannot go around."
+  },
+  "triangle_count": 57548
+}

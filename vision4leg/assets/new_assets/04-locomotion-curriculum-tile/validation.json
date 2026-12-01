@@ -1,0 +1,793 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 102,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "checks": {
+    "contact_geometry_resolved": "passed",
+    "final_glb_solid_materials": "passed",
+    "finite_geometry": "passed",
+    "isaac_sim_runtime": "not_run",
+    "mechanism_audit": "passed",
+    "mechanism_push_test": "passed",
+    "mechanism_task_success": "not_run",
+    "mesh_count_matches": "passed",
+    "movable_bodies_exported": "passed",
+    "robot_control": "not_run",
+    "route_usability": "not_run",
+    "terrain_contact_test": "passed",
+    "units_and_axes": "passed",
+    "usd_reopens": "passed",
+    "visual_quality": "not_run"
+  },
+  "collider_count": 61,
+  "contact_geometry": {
+    "auto_pieces": 122,
+    "details": {
+      "perimeter_capping_east": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 6,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_capping_north": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 7,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_capping_south_left": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_capping_south_right": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_capping_west": {
+        "components": 3,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_pilaster_ne": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_pilaster_nw": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_pilaster_se": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_pilaster_sw": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_plinth_east": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_plinth_north": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_plinth_south_left": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_plinth_south_right": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_plinth_west": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_wall_east": {
+        "components": 16,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_wall_north": {
+        "components": 16,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_wall_south_left": {
+        "components": 9,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 8,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_wall_south_right": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 1,
+        "source": "auto_convex_pieces"
+      },
+      "perimeter_wall_west": {
+        "components": 16,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "service_gate": {
+        "components": 24,
+        "decomposed": 2,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 22,
+        "pieces": 16,
+        "source": "auto_convex_pieces"
+      },
+      "service_gate_post_hinge": {
+        "components": 7,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "service_gate_post_latch": {
+        "components": 9,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 5,
+        "source": "auto_convex_pieces"
+      },
+      "stair_cheek_capping_east": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "stair_cheek_capping_west": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "stair_flight": {
+        "components": 31,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 18,
+        "pieces": 32,
+        "source": "auto_convex_pieces"
+      },
+      "stair_handrail_east": {
+        "components": 37,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 36,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "stair_handrail_west": {
+        "components": 37,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 36,
+        "pieces": 3,
+        "source": "auto_convex_pieces"
+      },
+      "throat_pilaster_ne": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "throat_pilaster_nw": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "throat_pilaster_se": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      },
+      "throat_pilaster_sw": {
+        "components": 2,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      }
+    },
+    "objects_decomposed": 31
+  },
+  "joint_count": 1,
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "service_gate",
+        "outcome": "opens_to_stop",
+        "pushed": 1.6000809006101089,
+        "pybullet_pushed": 1.6000000000000005,
+        "range": [
+          0.0,
+          1.6
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.025,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.019,
+        "name": "east_loose_rock_0",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.032,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.019,
+        "name": "east_loose_rock_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.116,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.04,
+        "name": "east_loose_rock_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.014,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.003,
+        "name": "south_loose_rock_0",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.037,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.009,
+        "name": "south_loose_rock_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.1,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.032,
+        "name": "south_loose_rock_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 6,
+      "jammed": 0,
+      "mechanisms": 1,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 1,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 6,
+    "hinges": 1,
+    "movable_bodies": 7,
+    "sliders": 0,
+    "static_objects": 95,
+    "warnings": []
+  },
+  "mesh_count": 102,
+  "rigid_body_count": 7,
+  "robot_included": false,
+  "schema_version": "nova.robotics-validation/v1",
+  "scope": "environment_export",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2026,
+  "status": "passed",
+  "terrain_test": {
+    "engines": [
+      {
+        "contact": "native heightfield geom",
+        "engine": "MuJoCo 3.13.0",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      },
+      {
+        "contact": "native GEOM_HEIGHTFIELD",
+        "engine": "PyBullet 202010061",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      }
+    ],
+    "fields": [
+      {
+        "cell_m": [
+          0.0604,
+          0.0604
+        ],
+        "center_m": [
+          0.0,
+          0.0
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0,
+            "contact_z_m": -0.0001,
+            "max_error_m": 0.0001,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -1.479,
+              -1.479
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.0,
+            "contact_z_m": -0.0,
+            "max_error_m": 0.0,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -1.479,
+              -1.479
+            ]
+          }
+        },
+        "friction": 1.0,
+        "highest_z_m": 0.0,
+        "lowest_z_m": 0.0,
+        "max_node_step_m": 0.0,
+        "max_slope_deg": 0.0,
+        "mean_slope_deg": 0.0,
+        "name": "central_pad",
+        "nodes": [
+          54,
+          54
+        ],
+        "outcome": "exact",
+        "relief_m": 0.0,
+        "size_m": [
+          3.2,
+          3.2
+        ],
+        "skirt_m": 0.6
+      },
+      {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          -4.35,
+          5.95
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0081,
+            "contact_z_m": 0.0078,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -10.18,
+              4.54
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.4242,
+            "contact_z_m": 0.4243,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -10.18,
+              10.18
+            ]
+          }
+        },
+        "friction": 0.95,
+        "highest_z_m": 0.756,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0426,
+        "max_slope_deg": 38.94,
+        "mean_slope_deg": 8.85,
+        "name": "north_bay_incline",
+        "nodes": [
+          146,
+          199
+        ],
+        "outcome": "exact",
+        "relief_m": 1.096,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          5.95,
+          4.35
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.3476,
+            "contact_z_m": 0.3471,
+            "max_error_m": 0.0005,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              4.54,
+              10.18
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.6566,
+            "contact_z_m": 0.6556,
+            "max_error_m": 0.001,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              4.54,
+              6.273
+            ]
+          }
+        },
+        "friction": 1.0,
+        "highest_z_m": 1.5724,
+        "lowest_z_m": -0.34,
+        "max_node_step_m": 0.0801,
+        "max_slope_deg": 53.58,
+        "mean_slope_deg": 14.61,
+        "name": "east_bay_rubble_incline",
+        "nodes": [
+          199,
+          146
+        ],
+        "outcome": "exact",
+        "relief_m": 1.9124,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.0601,
+          0.06
+        ],
+        "center_m": [
+          4.35,
+          -5.95
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": -0.3007,
+            "contact_z_m": -0.3009,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              10.18,
+              -7.36
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": -0.3257,
+            "contact_z_m": -0.3255,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              10.18,
+              -10.18
+            ]
+          }
+        },
+        "friction": 0.95,
+        "highest_z_m": 0.0419,
+        "lowest_z_m": -0.3776,
+        "max_node_step_m": 0.0312,
+        "max_slope_deg": 27.38,
+        "mean_slope_deg": 4.26,
+        "name": "south_bay_stair_ground",
+        "nodes": [
+          146,
+          199
+        ],
+        "outcome": "exact",
+        "relief_m": 0.4195,
+        "size_m": [
+          11.9,
+          8.7
+        ],
+        "skirt_m": 0.7
+      },
+      {
+        "cell_m": [
+          0.06,
+          0.0601
+        ],
+        "center_m": [
+          -5.95,
+          -4.35
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": 0.0145,
+            "contact_z_m": 0.0143,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -4.54,
+              -2.427
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": -0.0022,
+            "contact_z_m": -0.0019,
+            "max_error_m": 0.0003,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -7.36,
+              -6.333
+            ]
+          }
+        },
+        "friction": 0.92,
+        "highest_z_m": 0.1005,
+        "lowest_z_m": -0.3984,
+        "max_node_step_m": 0.0427,
+        "max_slope_deg": 39.01,
+        "mean_slope_deg": 11.9,
+        "name": "west_bay_wave_field",
+        "nodes": [
+          199,
+          146
+        ],
+        "outcome": "exact",
+        "relief_m": 0.4989,
+        "size_m": [
+          8.7,
+          11.9
+        ],
+        "skirt_m": 0.7
+      }
+    ],
+    "max_error_m": 0.001,
+    "overlaps": [
+      {
+        "fields": [
+          "central_pad",
+          "north_bay_incline"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          1.6,
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "east_bay_rubble_incline"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          1.6,
+          -1.6,
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "south_bay_stair_ground"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          -1.6,
+          1.6,
+          -1.6
+        ]
+      },
+      {
+        "fields": [
+          "central_pad",
+          "west_bay_wave_field"
+        ],
+        "max_height_gap_m": 0.0,
+        "outcome": "agree",
+        "region_m": [
+          -1.6,
+          -1.6,
+          -1.6,
+          1.6
+        ]
+      }
+    ],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "passed",
+    "tolerance_m": 0.01,
+    "water": []
+  }
+}

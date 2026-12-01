@@ -1,0 +1,1019 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 246,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "checks": {
+    "contact_geometry_resolved": "passed",
+    "final_glb_solid_materials": "passed",
+    "finite_geometry": "passed",
+    "isaac_sim_runtime": "not_run",
+    "mechanism_audit": "passed",
+    "mechanism_push_test": "not_applicable",
+    "mechanism_task_success": "not_run",
+    "mesh_count_matches": "passed",
+    "movable_bodies_exported": "passed",
+    "robot_control": "not_run",
+    "route_usability": "not_run",
+    "terrain_contact_test": "passed",
+    "units_and_axes": "passed",
+    "usd_reopens": "passed",
+    "visual_quality": "not_run"
+  },
+  "collider_count": 243,
+  "contact_geometry": {
+    "auto_pieces": 880,
+    "details": {
+      "bollard_r1_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_02_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_03_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_04_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_05_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_07_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_08_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_09_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_10_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_11_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_12_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_13_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_14_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_15_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_16_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_17_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_18_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r1_19_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_04_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_05_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_08_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r2_09_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r3_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r3_02_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r3_08_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r3_12_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r4_04_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r4_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_02_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_03_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_04_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_05_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_07_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_08_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_09_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_10_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_11_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_12_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_13_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_14_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_15_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_16_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r5_17_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_05_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_10_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_11_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r6_13_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_01_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_02_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_03_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_04_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_05_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_06_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_07_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_08_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_09_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_10_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_11_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_12_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_13_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_14_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_15_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_16_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_r7_17_band": {
+        "components": 1,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 12,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r2_02_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r2_03_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r2_07_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r2_10_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r4_01_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r4_02_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "jersey_barrier_r4_05_delineator": {
+        "components": 6,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      }
+    },
+    "objects_decomposed": 78
+  },
+  "joint_count": 0,
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [],
+    "props": [
+      {
+        "drift_m": 0.147,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.0,
+        "name": "cone_01",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.141,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.006,
+        "name": "cone_02",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.141,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.005,
+        "name": "cone_03",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.143,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.004,
+        "name": "cone_04",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.138,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.009,
+        "name": "cone_05",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.142,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.006,
+        "name": "cone_06",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.139,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.009,
+        "name": "cone_07",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.142,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.004,
+        "name": "cone_08",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.135,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.011,
+        "name": "cone_09",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.144,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.003,
+        "name": "cone_10",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.126,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.006,
+        "name": "crate_01",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.127,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.004,
+        "name": "crate_02",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.11,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.046,
+        "name": "crate_03",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.125,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.008,
+        "name": "crate_04",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.132,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "crate_05",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.136,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.029,
+        "name": "crate_06",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.113,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.018,
+        "name": "crate_07",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.201,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.012,
+        "name": "fallen_sign_round",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.161,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.047,
+        "name": "fallen_sign_warning",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 19,
+      "jammed": 0,
+      "mechanisms": 0,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 0,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 19,
+    "hinges": 0,
+    "movable_bodies": 19,
+    "sliders": 0,
+    "static_objects": 227,
+    "warnings": []
+  },
+  "mesh_count": 246,
+  "rigid_body_count": 19,
+  "robot_included": false,
+  "schema_version": "nova.robotics-validation/v1",
+  "scope": "environment_export",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2865,
+  "status": "passed",
+  "terrain_test": {
+    "engines": [
+      {
+        "contact": "native heightfield geom",
+        "engine": "MuJoCo 3.13.0",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      },
+      {
+        "contact": "native GEOM_HEIGHTFIELD",
+        "engine": "PyBullet 202010061",
+        "error": null,
+        "finite": true,
+        "warnings": 0
+      }
+    ],
+    "fields": [
+      {
+        "cell_m": [
+          0.0599,
+          0.06
+        ],
+        "center_m": [
+          0.0,
+          0.0
+        ],
+        "engines": {
+          "MuJoCo 3.13.0": {
+            "authored_z_m": -0.0871,
+            "contact_z_m": -0.0874,
+            "max_error_m": 0.0003,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -2.847,
+              -12.68
+            ]
+          },
+          "PyBullet 202010061": {
+            "authored_z_m": 0.0659,
+            "contact_z_m": 0.0661,
+            "max_error_m": 0.0002,
+            "mean_error_m": 0.0001,
+            "outcome": "exact",
+            "probes": 16,
+            "worst_point_m": [
+              -2.847,
+              12.68
+            ]
+          }
+        },
+        "friction": 0.95,
+        "highest_z_m": 0.0993,
+        "lowest_z_m": -0.1203,
+        "max_node_step_m": 0.0266,
+        "max_slope_deg": 23.02,
+        "mean_slope_deg": 8.87,
+        "name": "training_pad_ground",
+        "nodes": [
+          428,
+          288
+        ],
+        "outcome": "exact",
+        "relief_m": 0.2196,
+        "size_m": [
+          17.2,
+          25.6
+        ],
+        "skirt_m": 0.6
+      }
+    ],
+    "max_error_m": 0.0003,
+    "overlaps": [],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "passed",
+    "tolerance_m": 0.01,
+    "water": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 484,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "pybullet",
+      "mujoco"
+    ],
+    "task_description": "A small-parts warehouse bay for a vision-guided quadruped. Real pallet racking with uprights, bracing, beams and decking, loaded with shrink-wrapped pallets on the ground level; painted floor markings; dock levellers and a roller-shutter door on one wall; a mezzanine reached by stairs with a hinged gate at the top. The aisles are partly obstructed the way a working warehouse is: pallet jacks, stacks of empty pallets, wheeled cages, floor-standing signs and bollards at the aisle ends, and a spilled load of loose cartons across one aisle as free bodies. The robot should be able to enter at the dock door, navigate the aisles by sight, push through or around the spilled cartons, climb the mezzanine stairs and open the gate at the top."
+  },
+  "triangle_count": 305116
+}

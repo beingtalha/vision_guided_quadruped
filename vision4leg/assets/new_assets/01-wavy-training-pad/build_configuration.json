@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 246,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "pybullet",
+      "mujoco"
+    ],
+    "task_description": "An open outdoor training pad for a vision-guided quadruped. The ground is packed earth with a gentle, regular wave running across the walking direction and fine rubble texture everywhere, with one level spot where the robot starts. Across the pad stand rows of static obstacles a robot must steer between rather than climb \u2014 concrete bollards, jersey barriers, pallets lying flat \u2014 staggered so there is always a way through but never a straight line. Loose objects lie in the gaps: traffic cones, plastic crates, a fallen sign, all as free bodies the robot can nudge or knock over. The robot should be able to walk from the start to the far side without leaving the pad, choosing gaps by sight and stepping over the waves without tripping."
+  },
+  "triangle_count": 577042
+}

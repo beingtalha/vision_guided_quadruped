@@ -1,0 +1,829 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 484,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "checks": {
+    "contact_geometry_resolved": "passed",
+    "final_glb_solid_materials": "passed",
+    "finite_geometry": "passed",
+    "isaac_sim_runtime": "not_run",
+    "mechanism_audit": "passed",
+    "mechanism_push_test": "passed",
+    "mechanism_task_success": "not_run",
+    "mesh_count_matches": "passed",
+    "movable_bodies_exported": "passed",
+    "robot_control": "not_run",
+    "route_usability": "not_run",
+    "terrain_contact_test": "not_applicable",
+    "units_and_axes": "passed",
+    "usd_reopens": "passed",
+    "visual_quality": "not_run"
+  },
+  "collider_count": 476,
+  "contact_geometry": {
+    "auto_pieces": 118,
+    "details": {
+      "bollard_aisle1_east_north": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle1_east_south": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle1_west_north": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle1_west_south": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle2_east_north": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle2_east_south": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle2_west_north": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_aisle2_west_south": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_dock_entry_east": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 15,
+        "pieces": 9,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_dock_entry_west": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_mezz_column_south": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "bollard_mezz_column_west": {
+        "components": 15,
+        "decomposed": 1,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 13,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "dock_shutter_control_panel_housing": {
+        "components": 5,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 3,
+        "pieces": 2,
+        "source": "auto_convex_pieces"
+      }
+    },
+    "objects_decomposed": 13
+  },
+  "joint_count": 6,
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "dock_leveller_1_deck",
+        "outcome": "opens_to_stop",
+        "pushed": 0.13037600590834122,
+        "pybullet_pushed": 0.13000000000000006,
+        "range": [
+          -0.28,
+          0.13
+        ],
+        "rest": 0.010451036514460338,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "dock_leveller_2_deck",
+        "outcome": "opens_to_stop",
+        "pushed": 0.13037600590834122,
+        "pybullet_pushed": 0.13000000000000006,
+        "range": [
+          -0.28,
+          0.13
+        ],
+        "rest": 0.010451036514460338,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 120.0,
+        "kind": "slide",
+        "name": "dock_roller_shutter_curtain",
+        "outcome": "opens_to_stop",
+        "pushed": 0.6004407662042169,
+        "pybullet_pushed": 0.6000000000000002,
+        "range": [
+          -0.05,
+          0.6
+        ],
+        "rest": 0.010264766447744251,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "dock_bay_1_safety_gate",
+        "outcome": "opens_to_stop",
+        "pushed": 1.550053385044538,
+        "pybullet_pushed": 1.5500000000000005,
+        "range": [
+          -0.02,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "dock_bay_2_safety_gate",
+        "outcome": "opens_to_stop",
+        "pushed": 1.550053385044538,
+        "pybullet_pushed": 1.5500000000000005,
+        "range": [
+          -0.02,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 58.5,
+        "kind": "hinge",
+        "name": "mezzanine_stair_gate",
+        "outcome": "opens_to_stop",
+        "pushed": 1.550227303868872,
+        "pybullet_pushed": 1.5500000000000005,
+        "range": [
+          -0.02,
+          1.55
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_sign_aisle1_mouth",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_sign_aisle2_mouth",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_sign_spill_warning",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_sign_north_cross_aisle",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "pallet_truck_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "pallet_truck_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "roll_cage_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "roll_cage_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "roll_cage_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "loose_empty_pallet_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "loose_empty_pallet_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_01",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_02",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_03",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_04",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_05",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_06",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_07",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_08",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_09",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_10",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_11",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_12",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_13",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.004,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.004,
+        "name": "spilled_carton_14",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_15",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_16",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_17",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.249,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_18",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.008,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_19",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_carton_burst",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.27,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_4",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_5",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "spilled_small_part_6",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_tote_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_tote_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_tote_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "floor_tote_4",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "mezzanine_tote_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "mezzanine_tote_2",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "mezzanine_tote_3",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.002,
+        "name": "mezzanine_carton_1",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 45,
+      "jammed": 0,
+      "mechanisms": 6,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 6,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 45,
+    "hinges": 5,
+    "movable_bodies": 51,
+    "sliders": 1,
+    "static_objects": 433,
+    "warnings": []
+  },
+  "mesh_count": 484,
+  "rigid_body_count": 51,
+  "robot_included": false,
+  "schema_version": "nova.robotics-validation/v1",
+  "scope": "environment_export",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2774,
+  "status": "passed",
+  "terrain_test": {
+    "engines": [],
+    "fields": [],
+    "overlaps": [],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "not_applicable",
+    "tolerance_m": 0.01,
+    "water": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "limits": {
+    "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+    "max_objects": 2000,
+    "max_triangles": 2000000
+  },
+  "object_count": 212,
+  "requested": {
+    "complexity": "auto",
+    "controller": null,
+    "fixed_base": null,
+    "friction": null,
+    "gravity_m_s2": null,
+    "mode": "environment",
+    "restitution": null,
+    "robot_path": null,
+    "robot_upload_id": null,
+    "seed": 0,
+    "targets": [
+      "pybullet",
+      "mujoco"
+    ],
+    "task_description": "An open-plan office floor for a vision-guided quadruped, the way it looks mid-workday. Rows of desks with monitors, keyboards and cables, office chairs on casters that roll when pushed, pedestal drawers that slide out, a printer station, a kitchenette with cabinet doors and a fridge, meeting rooms behind glass partitions with hinged doors, a reception counter, potted plants, coat stands and waste bins. Clutter on the floor as free bodies: a dropped laptop bag, boxes of paper, a fallen chair, a rolled-up mat, loose cables the robot has to step over. Carpet in the open area, hard floor in the kitchenette. The robot should be able to enter at reception, cross the floor between the desks without knocking the screens, push a chair out of its way, open a meeting-room door, go in and come back out."
+  },
+  "triangle_count": 129192
+}

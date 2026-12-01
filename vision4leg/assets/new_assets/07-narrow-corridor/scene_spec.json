@@ -1,0 +1,6595 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 124,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "configuration": {
+    "limits": {
+      "guidance": "Default to a medium-complexity, fully developed environment at the requested dimensions. Prioritize precise structure, materials and working interactions; not a small scene, rough blockout or maximum object count.",
+      "max_objects": 2000,
+      "max_triangles": 2000000
+    },
+    "object_count": 124,
+    "requested": {
+      "complexity": "auto",
+      "controller": null,
+      "fixed_base": null,
+      "friction": null,
+      "gravity_m_s2": null,
+      "mode": "environment",
+      "restitution": null,
+      "robot_path": null,
+      "robot_upload_id": null,
+      "seed": 0,
+      "targets": [
+        "pybullet",
+        "mujoco"
+      ],
+      "task_description": "An indoor corridor course for a vision-guided quadruped: a long, narrow service corridor with two blind corners, real stud walls with skirting, a ceiling with light fittings and a concrete floor. Along it the robot meets things it must thread past, step over or push through, never a complete block: doors left ajar at different angles that swing on real hinges, a fire extinguisher cabinet and hose reel protruding from the wall, low pipes across the floor, a single step up and a step down, cardboard boxes, a mop bucket and a fallen chair as free bodies. Every gap left for the robot is narrow enough to demand care but wide enough to pass. The robot should be able to walk the full corridor from one end to the other, opening or pushing aside whatever it cannot go around."
+    },
+    "triangle_count": 57548
+  },
+  "description": "Indoor service-corridor obstacle course for a vision-guided quadruped. A 1.40 m wide dog-leg corridor with two blind right-angle corners runs 30.9 m from an entry vestibule to an exit hall. Real stud walls (sole plate, 45 mm studs at 400 mm centres, double head plate, 12.5 mm board skins) carry painted skirting; a concrete slab floor sits under a soffit at 2.60 m with 14 batten luminaires, emergency bulkheads, convex corner mirrors and cable tray. Along the route the robot meets five doors standing ajar at 0.44, 0.70, 1.05, 1.08 and 1.48 rad on modelled butt hinges, a fire extinguisher cabinet with its own hinged glazed-style leaf, a hose reel whose drum turns on a real axle, three low pipe runs to step over (crowns 0.114-0.144 m), a single 0.14 m step up and step down with steel nosings, seven cardboard cartons, a mop bucket, a mop, a loose extinguisher and a fallen stacking chair. Every gap on the route is at least 0.55 m; nothing blocks it completely. Soft goods are not simulated and no robot is included: this is an environment-only package.",
+  "exports": {
+    "mujoco": {
+      "collision": "convex_pieces",
+      "dynamic_bodies": 18,
+      "entrypoint": "environment.xml",
+      "environment_dofs": 73,
+      "format": "mjcf",
+      "heightfields": 0,
+      "model_load": "passed",
+      "mujoco_version": "3.13.0",
+      "objects": [
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.75,
+            0,
+            0
+          ],
+          "name": "floor_slab"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.6,
+            0,
+            0
+          ],
+          "name": "ceiling_slab"
+        },
+        {
+          "body": null,
+          "collision_pieces": 6,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_west_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_east_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_a_south_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "partition_fire"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "partition_fire_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_b_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_b_south_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_b_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_b_north_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_c_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_c_west_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_c_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_c_east_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "partition_end"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "partition_end_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_spine"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_spine_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_west_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_south_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_hall_east_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_west_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_south_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "wall_vestibule_east_skirting"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_plant_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_plant_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_plant_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_riser_west"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_riser_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_riser_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_store_east"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_store_north"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "name": "wall_store_south"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "entrance_opening_lining"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "entry_opening_lining"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "exit_opening_lining"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "entrance_bollard_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "entrance_bollard_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.5,
+            0,
+            0
+          ],
+          "name": "entrance_sign"
+        },
+        {
+          "body": null,
+          "collision_pieces": 4,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "plant_room_screen_frame"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "visual_mesh_convex_hull",
+          "friction": [
+            0.3,
+            0,
+            0
+          ],
+          "name": "plant_room_screen_glass"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "plant_room_door_frame"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              0.24311663921063176,
+              0.33520635396562426,
+              0.0
+            ],
+            "damping": 0.2,
+            "diagonal_inertia": [
+              9.123047446000747,
+              8.891776553999248,
+              1.3684239999999999
+            ],
+            "frictionloss": 0.06,
+            "limits": [
+              -1.05,
+              0.6799999999999999
+            ],
+            "mass": 24.0,
+            "motion": "hinge",
+            "origin": [
+              -0.7,
+              3.0,
+              1.03
+            ],
+            "provenance": "plant_room_door: mass 24.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+          },
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "plant_room_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "fire_door_frame"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              0.29009912353653017,
+              -0.46858030104064063,
+              0.0
+            ],
+            "damping": 0.3,
+            "diagonal_inertia": [
+              17.862060209442355,
+              15.514345790557643,
+              4.2452060000000005
+            ],
+            "frictionloss": 0.1,
+            "limits": [
+              -0.54,
+              1.06
+            ],
+            "mass": 42.0,
+            "motion": "hinge",
+            "origin": [
+              -0.55,
+              7.2,
+              1.03
+            ],
+            "provenance": "fire_door: mass 42.0 kg calculated from a 54 mm FD60 flush leaf with a particle core at 720 kg/m3 plus lippings and ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+          },
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "fire_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "riser_door_frame"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              -0.0673238062398891,
+              0.40857864006011546,
+              0.0
+            ],
+            "damping": 0.2,
+            "diagonal_inertia": [
+              8.870184933820425,
+              7.643403732846239,
+              1.2543886666666666
+            ],
+            "frictionloss": 0.06,
+            "limits": [
+              -1.2200000000000002,
+              1.46
+            ],
+            "mass": 22.0,
+            "motion": "hinge",
+            "origin": [
+              1.95,
+              10.0,
+              1.03
+            ],
+            "provenance": "riser_door: mass 22.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+          },
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "riser_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "store_door_frame"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              -0.14877044917565918,
+              -0.3864406208618245,
+              0.0
+            ],
+            "damping": 0.2,
+            "diagonal_inertia": [
+              8.260779983263554,
+              7.502191016736445,
+              1.197371
+            ],
+            "frictionloss": 0.06,
+            "limits": [
+              -1.26,
+              0.42
+            ],
+            "mass": 21.0,
+            "motion": "hinge",
+            "origin": [
+              8.8,
+              7.43,
+              1.03
+            ],
+            "provenance": "store_door: mass 21.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+          },
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "store_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 3,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "end_door_frame"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              0.30402388923624013,
+              -0.45966778740049885,
+              0.0
+            ],
+            "damping": 0.3,
+            "diagonal_inertia": [
+              16.90917942554136,
+              14.877873907791978,
+              4.043053333333334
+            ],
+            "frictionloss": 0.1,
+            "limits": [
+              -0.5700000000000001,
+              1.03
+            ],
+            "mass": 40.0,
+            "motion": "hinge",
+            "origin": [
+              7.55,
+              2.4,
+              1.03
+            ],
+            "provenance": "end_door: mass 40.0 kg calculated from a 54 mm FD60 flush leaf with a particle core at 720 kg/m3 plus lippings and ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+          },
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "end_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.75,
+            0.0,
+            0.0
+          ],
+          "name": "step_platform"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.75,
+            0,
+            0
+          ],
+          "name": "step_hazard_stripe_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.75,
+            0,
+            0
+          ],
+          "name": "step_hazard_stripe_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "pipe_run_leg_a"
+        },
+        {
+          "body": null,
+          "collision_pieces": 2,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "pipe_run_leg_b"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.55,
+            0.0,
+            0.0
+          ],
+          "name": "pipe_run_leg_c"
+        },
+        {
+          "body": null,
+          "collision_pieces": 6,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "name": "fire_cabinet"
+        },
+        {
+          "body": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "center_of_mass": [
+              -0.11312889548191796,
+              -0.09995425457198515,
+              0.0
+            ],
+            "damping": 0.025,
+            "diagonal_inertia": [
+              0.14766620818250878,
+              0.15687099181749115,
+              0.0270972
+            ],
+            "frictionloss": 0.012,
+            "limits": [
+              -0.79,
+              0.94
+            ],
+            "mass": 3.6,
+            "motion": "hinge",
+            "origin": [
+              0.45649999999999996,
+              5.2615,
+              0.7
+            ],
+            "provenance": "fire_cabinet_door: mass 3.6 kg calculated from a 1.2 mm folded steel leaf plus stiffener and handle; inertia from the rectangular leaf about its COM rotated into world axes, off-diagonal term dropped"
+          },
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "name": "fire_cabinet_door"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.5,
+            0,
+            0
+          ],
+          "name": "fire_cabinet_sign"
+        },
+        {
+          "body": null,
+          "collision_pieces": 8,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "hose_reel_bracket"
+        },
+        {
+          "body": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "center_of_mass": [
+              2.771130809442468e-05,
+              0.0008999703192564823,
+              -0.0005661078606000736
+            ],
+            "damping": 0.45,
+            "diagonal_inertia": [
+              1.0096970000000003,
+              0.5674651666666668,
+              0.5674651666666668
+            ],
+            "frictionloss": 0.6,
+            "limits": [
+              -3.1,
+              3.1
+            ],
+            "mass": 26.0,
+            "motion": "hinge",
+            "origin": [
+              7.685,
+              9.4,
+              0.8
+            ],
+            "provenance": "hose_reel_drum: mass 26 kg estimated as a steel drum plus 30 m of 19 mm rubber hose; inertia calculated as a thick annular cylinder about the modelled axle, which is the rotation axis of the joint"
+          },
+          "collision_pieces": 5,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "name": "hose_reel_drum"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_3"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_3"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_4"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_4"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_5"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_5"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_6"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_6"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_7"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_7"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_8"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_8"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_9"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_9"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_10"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_10"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_11"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_11"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_12"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_12"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_13"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_13"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "light_fitting_14"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "light_diffuser_14"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "name": "emergency_light_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.5,
+            0,
+            0
+          ],
+          "name": "emergency_legend_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "name": "emergency_light_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 0,
+          "collision_source": "none",
+          "friction": [
+            0.5,
+            0,
+            0
+          ],
+          "name": "emergency_legend_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "corner_mirror_1"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.35,
+            0.0,
+            0.0
+          ],
+          "name": "corner_mirror_2"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "cable_tray_leg_a"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "cable_tray_leg_b"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "cable_tray_leg_c"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "distribution_board"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "plant_room_pump_set"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "riser_pipework"
+        },
+        {
+          "body": null,
+          "collision_pieces": 1,
+          "collision_source": "explicit_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.0
+          ],
+          "name": "store_shelving"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.16737747404091233,
+              0.18838248485465228,
+              0.1764587579671538
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 4.6,
+            "motion": "free",
+            "origin": [
+              0.4437339265186213,
+              4.384254216832038,
+              0.1729396561374549
+            ],
+            "provenance": "carton_leg_a_lower: mass 4.60 kg estimated: 4 mm double-wall corrugated shell plus closed carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_a_lower"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.03419556705836616,
+              0.03862063242243792,
+              0.029698040254382573
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 1.5,
+            "motion": "free",
+            "origin": [
+              0.4483356896644293,
+              4.373769933236856,
+              0.4814168322370247
+            ],
+            "provenance": "carton_leg_a_upper: mass 1.50 kg estimated: 4 mm double-wall corrugated shell plus part-emptied carton resting on the carton below; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_a_upper"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.21807001320037733,
+              0.23684978495533143,
+              0.19320036675375632
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 3.1,
+            "motion": "free",
+            "origin": [
+              -0.36345919288455697,
+              9.907699770386317,
+              0.23201994784990684
+            ],
+            "provenance": "carton_leg_a_west: mass 3.10 kg estimated: 4 mm double-wall corrugated shell plus open carton of light packaging; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_a_west"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.18170359719236065,
+              0.2420643213003454,
+              0.22874373045819768
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 5.2,
+            "motion": "free",
+            "origin": [
+              2.9499048766356855,
+              11.166084910810968,
+              0.1690223782216049
+            ],
+            "provenance": "carton_leg_b: mass 5.20 kg estimated: 4 mm double-wall corrugated shell plus taped carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_b"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.23938866628301872,
+              0.2570272548809425,
+              0.2706663895730191
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 5.0,
+            "motion": "free",
+            "origin": [
+              7.6914654090497585,
+              5.567803680277549,
+              0.1828674378973561
+            ],
+            "provenance": "carton_leg_c_lower: mass 5.00 kg estimated: 4 mm double-wall corrugated shell plus closed carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_c_lower"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.05720111515818738,
+              0.06134338834386192,
+              0.04800853557101953
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 1.8,
+            "motion": "free",
+            "origin": [
+              7.6910404284559375,
+              5.5728569099369025,
+              0.524021626320884
+            ],
+            "provenance": "carton_leg_c_upper: mass 1.80 kg estimated: 4 mm double-wall corrugated shell plus open carton resting on the carton below; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_c_upper"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.12097077939491203,
+              0.13193066567968015,
+              0.12178506323158736
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 2.4,
+            "motion": "free",
+            "origin": [
+              7.941337605385895,
+              4.207709015134221,
+              0.1813033447502679
+            ],
+            "provenance": "carton_leg_c_mid_floor: mass 2.40 kg estimated: 4 mm double-wall corrugated shell plus open carton left in the middle of the route; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 10,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.6,
+            0.002,
+            0.004
+          ],
+          "name": "carton_leg_c_mid_floor"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.1109103851936897,
+              0.09297842363232833,
+              0.08400220729029158
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 3.6,
+            "motion": "free",
+            "origin": [
+              -0.470309678462788,
+              5.66025045804927,
+              0.21922770452379664
+            ],
+            "provenance": "mop_bucket: mass 3.60 kg estimated: polypropylene tub, steel chassis, wringer and four casters, empty of water; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 27,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.4,
+            0.0,
+            0.0
+          ],
+          "name": "mop_bucket"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.12127942028316864,
+              0.0018270834534755175,
+              0.12054534091509561
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 0.9,
+            "motion": "free",
+            "origin": [
+              -0.6140000000000002,
+              4.2169403546276465,
+              0.09850000000000014
+            ],
+            "provenance": "floor_mop: mass 0.90 kg estimated: aluminium handle and a rigid solid standing in for the yarn head; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 4,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.45,
+            0.0,
+            0.006
+          ],
+          "name": "floor_mop"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.3297276087116335,
+              0.179288777826755,
+              0.30341198251089446
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 5.4,
+            "motion": "free",
+            "origin": [
+              -0.06354800030632468,
+              8.844113203181776,
+              0.21924582708478646
+            ],
+            "provenance": "fallen_chair: mass 5.40 kg estimated: 23 mm steel tube frame with a moulded seat and back; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 24,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.42,
+            0.0,
+            0.0
+          ],
+          "name": "fallen_chair"
+        },
+        {
+          "body": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center_of_mass": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "damping": 0.0,
+            "diagonal_inertia": [
+              0.1887390735936385,
+              0.18960952396620584,
+              0.02901883267707062
+            ],
+            "frictionloss": 0.0,
+            "limits": null,
+            "mass": 9.4,
+            "motion": "free",
+            "origin": [
+              0.5554255141663597,
+              5.4420344683045485,
+              0.2233379331785877
+            ],
+            "provenance": "loose_fire_extinguisher: mass 9.40 kg estimated: 9 litre water extinguisher, filled; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+          },
+          "collision_pieces": 32,
+          "collision_source": "auto_convex_pieces",
+          "friction": [
+            0.5,
+            0.0,
+            0.01
+          ],
+          "name": "loose_fire_extinguisher"
+        }
+      ],
+      "restitution": "not_mapped",
+      "robot_included": false,
+      "runtime_check": {
+        "engine": "mujoco",
+        "mode": "environment_export_only",
+        "native_load_check": "passed",
+        "reason": "Environment-only mode: physics assets exported; no simulation requested",
+        "robot_included": false,
+        "status": "not_run",
+        "training": "not_run"
+      },
+      "simulator_runtime": "not_run",
+      "timestep_s": 0.002,
+      "xml_reopens": true
+    },
+    "pybullet": {
+      "body_files": [
+        "meshes/object_0052.urdf",
+        "meshes/object_0054.urdf",
+        "meshes/object_0056.urdf",
+        "meshes/object_0058.urdf",
+        "meshes/object_0060.urdf",
+        "meshes/object_0068.urdf",
+        "meshes/object_0071.urdf",
+        "meshes/object_0113.urdf",
+        "meshes/object_0114.urdf",
+        "meshes/object_0115.urdf",
+        "meshes/object_0116.urdf",
+        "meshes/object_0117.urdf",
+        "meshes/object_0118.urdf",
+        "meshes/object_0119.urdf",
+        "meshes/object_0120.urdf",
+        "meshes/object_0121.urdf",
+        "meshes/object_0122.urdf",
+        "meshes/object_0123.urdf"
+      ],
+      "entrypoint": "run_pybullet.py",
+      "format": "urdf_bodies+launcher",
+      "movable_bodies": 18,
+      "passive_joints": 7,
+      "robot_included": false,
+      "runtime_check": {
+        "engine": "pybullet",
+        "mode": "environment_export_only",
+        "native_load_check": "not_run",
+        "reason": "Environment-only mode: physics assets exported; no simulation requested",
+        "robot_included": false,
+        "status": "not_run",
+        "training": "not_run"
+      },
+      "simulator_runtime": "not_run"
+    },
+    "warnings": [
+      "USD/SDF static collision geometry reuses the visual mesh; collision simplification is not performed.",
+      "Contact is convex where a target requires it (MuJoCo everywhere, movable bodies everywhere): the author's collision_meshes, else the host's automatic convex decomposition of each concave part, else a single hull for convex parts.",
+      "Environment mechanisms are passive world-attached hinges/sliders and free bodies: no latches, closers, springs, driven joints or nested assemblies.",
+      "MuJoCo contact response uses its native solver defaults; restitution is not mapped.",
+      "Gazebo ODE mu/mu2 are both mapped from the requested friction. They are directional coefficients, not separate static/dynamic friction.",
+      "Terrain collides as a native MuJoCo heightfield: exact per-cell contact, not a convex approximation. Between nodes the surface is the two triangles of that cell, so the authored grid IS the contact surface.",
+      "Rigid-body approximations, not a calibrated real-world replica. See body provenance.",
+      "Native soft contacts/limits apply; restitution is not mapped to a bounce coefficient.",
+      "Each collision mesh uses a convex hull; use explicit convex pieces for concavities.",
+      "Visuals use solid colors in native MJCF. No fluid, soil, breaking, thermal or sensor simulation."
+    ]
+  },
+  "goal_position": [
+    7.95,
+    -0.7,
+    0.0
+  ],
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "plant_room_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.6803968387074288,
+        "pybullet_pushed": 0.6800000000000003,
+        "range": [
+          -1.05,
+          0.68
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "fire_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.060152816088107,
+        "pybullet_pushed": 1.0600000000000005,
+        "range": [
+          -0.54,
+          1.06
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "riser_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.4604209621938,
+        "pybullet_pushed": 1.4600000000000004,
+        "range": [
+          -1.22,
+          1.46
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 58.5,
+        "kind": "hinge",
+        "name": "store_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.42042688909669085,
+        "pybullet_pushed": 0.4200000000000001,
+        "range": [
+          -1.26,
+          0.42
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "end_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.0301600074970987,
+        "pybullet_pushed": 1.0300000000000005,
+        "range": [
+          -0.57,
+          1.03
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 15.0,
+        "kind": "hinge",
+        "name": "fire_cabinet_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.9427488235118457,
+        "pybullet_pushed": 0.9400000000000002,
+        "range": [
+          -0.79,
+          0.94
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "hose_reel_drum",
+        "outcome": "opens_to_stop",
+        "pushed": 3.1011928682425665,
+        "pybullet_pushed": 3.100000000000001,
+        "range": [
+          -3.1,
+          3.1
+        ],
+        "rest": -0.0002377815605083808,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_lower",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_upper",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_west",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_b",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_lower",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_upper",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_mid_floor",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.063,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.063,
+        "name": "mop_bucket",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.015,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.014,
+        "name": "floor_mop",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.014,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.014,
+        "name": "fallen_chair",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "loose_fire_extinguisher",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 11,
+      "jammed": 0,
+      "mechanisms": 7,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 7,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 11,
+    "hinges": 7,
+    "movable_bodies": 18,
+    "sliders": 0,
+    "static_objects": 106,
+    "warnings": []
+  },
+  "mode": "environment",
+  "objects": [
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.4000000000000004,
+          -5.199999999999999,
+          -0.2
+        ],
+        [
+          9.85,
+          11.55,
+          0.0
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.75,
+      "friction": 0.75,
+      "id": "object_0000",
+      "mujoco_collision": "convex_hull",
+      "name": "floor_slab",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor",
+      "static": true,
+      "static_friction": 0.75,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.4000000000000004,
+          -3.1500000000000004,
+          2.5999999999999996
+        ],
+        [
+          9.85,
+          11.55,
+          2.75
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0001",
+      "mujoco_collision": "convex_hull",
+      "name": "ceiling_slab",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "ceiling",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.825,
+          -0.6624999999999996,
+          0.0
+        ],
+        [
+          -0.6999999999999992,
+          11.4625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 6,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0002",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.7,
+          -0.6624999999999996,
+          0.0
+        ],
+        [
+          -0.6819999999999993,
+          11.4625,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0003",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_west_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.7,
+          -0.6625,
+          0.0
+        ],
+        [
+          0.8250000000000006,
+          10.000000000000002,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0004",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.6819999999999999,
+          -0.6625,
+          0.0
+        ],
+        [
+          0.7000000000000006,
+          10.0,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0005",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_east_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.9625,
+          -0.725,
+          0.0
+        ],
+        [
+          1.9625,
+          -0.6,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0006",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.9625,
+          -0.743,
+          0.0
+        ],
+        [
+          1.9625,
+          -0.582,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0007",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_a_south_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.825,
+          7.2,
+          0.0
+        ],
+        [
+          0.825,
+          7.325,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0008",
+      "mujoco_collision": "convex_pieces",
+      "name": "partition_fire",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.825,
+          7.182,
+          0.0
+        ],
+        [
+          0.825,
+          7.343,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0009",
+      "mujoco_collision": "convex_pieces",
+      "name": "partition_fire_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.7,
+          9.875,
+          0.0
+        ],
+        [
+          7.4,
+          10.0,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0010",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_b_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.7,
+          10.0,
+          0.0
+        ],
+        [
+          7.4,
+          10.018,
+          0.24000000000000002
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0011",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_b_south_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.8249999999999993,
+          11.4,
+          0.0
+        ],
+        [
+          8.8625,
+          11.525000000000002,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0012",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_b_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.8249999999999993,
+          11.382,
+          0.0
+        ],
+        [
+          8.8625,
+          11.400000000000002,
+          0.24000000000000002
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0013",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_b_north_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.275,
+          0.5374999999999979,
+          0.0
+        ],
+        [
+          7.400000000000001,
+          10.0,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0014",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_c_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.4,
+          0.5374999999999996,
+          0.0
+        ],
+        [
+          7.418000000000001,
+          10.0,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0015",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_c_west_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.8,
+          0.5375,
+          0.0
+        ],
+        [
+          8.925,
+          11.4625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0016",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_c_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.782,
+          0.5375,
+          0.0
+        ],
+        [
+          8.8,
+          11.4625,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0017",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_c_east_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.3375,
+          2.4,
+          0.0
+        ],
+        [
+          8.8625,
+          2.525,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0018",
+      "mujoco_collision": "convex_pieces",
+      "name": "partition_end",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.3375,
+          2.382,
+          0.0
+        ],
+        [
+          8.8625,
+          2.5429999999999997,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0019",
+      "mujoco_collision": "convex_pieces",
+      "name": "partition_end_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.825,
+          0.475,
+          0.0
+        ],
+        [
+          9.7625,
+          0.6,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0020",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_spine",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.825,
+          0.45699999999999996,
+          0.0
+        ],
+        [
+          9.7625,
+          0.618,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0021",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_spine_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.075,
+          -1.8249999999999997,
+          0.0
+        ],
+        [
+          6.2,
+          0.5375,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0022",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.2,
+          -1.8249999999999997,
+          0.0
+        ],
+        [
+          6.218,
+          0.5375,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0023",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_west_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.1375,
+          -1.8875,
+          0.0
+        ],
+        [
+          9.7625,
+          -1.7625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0024",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.1375,
+          -1.7625,
+          0.0
+        ],
+        [
+          9.7625,
+          -1.7445,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0025",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_south_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          9.7,
+          -1.825,
+          0.0
+        ],
+        [
+          9.825,
+          0.5374999999999999,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0026",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          9.681999999999999,
+          -1.825,
+          0.0
+        ],
+        [
+          9.7,
+          0.5374999999999999,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0027",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_hall_east_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.025,
+          -3.0625,
+          0.0
+        ],
+        [
+          -1.8999999999999997,
+          -0.6625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0028",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.9,
+          -3.0625,
+          0.0
+        ],
+        [
+          -1.8819999999999997,
+          -0.6625,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0029",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_west_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.9625,
+          -3.125,
+          0.0
+        ],
+        [
+          1.9625,
+          -3.0,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0030",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.9625,
+          -3.0,
+          0.0
+        ],
+        [
+          1.9625,
+          -2.982,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0031",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_south_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.9,
+          -3.0625,
+          0.0
+        ],
+        [
+          2.025,
+          -0.6625000000000001,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0032",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.882,
+          -3.0625,
+          0.0
+        ],
+        [
+          1.9000000000000001,
+          -0.6625000000000001,
+          0.1
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0033",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_vestibule_east_skirting",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "trim",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.375,
+          2.0375,
+          0.0
+        ],
+        [
+          -2.25,
+          4.2625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0034",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_plant_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.375,
+          4.2,
+          0.0
+        ],
+        [
+          -0.825,
+          4.325,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0035",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_plant_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.375,
+          1.975,
+          0.0
+        ],
+        [
+          -0.825,
+          2.1,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0036",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_plant_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.875,
+          8.7875,
+          0.0
+        ],
+        [
+          1.0,
+          9.875,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0037",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_riser_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.9375,
+          8.725,
+          0.0
+        ],
+        [
+          2.2625,
+          8.85,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0038",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_riser_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          2.2,
+          8.7875,
+          0.0
+        ],
+        [
+          2.325,
+          9.875,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0039",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_riser_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          9.7,
+          6.4375,
+          0.0
+        ],
+        [
+          9.825,
+          7.6625,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0040",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_store_east",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.8625,
+          7.6,
+          0.0
+        ],
+        [
+          9.825,
+          7.725,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0041",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_store_north",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.8625,
+          6.375,
+          0.0
+        ],
+        [
+          9.825,
+          6.5,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0042",
+      "mujoco_collision": "convex_pieces",
+      "name": "wall_store_south",
+      "physics_source": "generator_configuration",
+      "restitution": 0.03,
+      "rolling_friction": 0.0,
+      "semantic_class": "wall",
+      "static": true,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.6910000000000001,
+          -3.0845,
+          -4.286263797015737e-18
+        ],
+        [
+          0.6910000000000002,
+          -2.9155,
+          2.195
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0043",
+      "mujoco_collision": "convex_pieces",
+      "name": "entrance_opening_lining",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "opening_lining",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.6910000000000001,
+          -0.6845,
+          -4.286263797015737e-18
+        ],
+        [
+          0.6910000000000002,
+          -0.5155,
+          2.195
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0044",
+      "mujoco_collision": "convex_pieces",
+      "name": "entry_opening_lining",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "opening_lining",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.409000000000002,
+          0.5155,
+          -4.286263797015737e-18
+        ],
+        [
+          8.791000000000002,
+          0.6845,
+          2.195
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0045",
+      "mujoco_collision": "convex_pieces",
+      "name": "exit_opening_lining",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "opening_lining",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -1.252,
+          -4.0520000000000005,
+          0.0
+        ],
+        [
+          -1.0479999999999998,
+          -3.8480000000000003,
+          0.95
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0046",
+      "mujoco_collision": "convex_pieces",
+      "name": "entrance_bollard_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.0479999999999998,
+          -4.0520000000000005,
+          0.0
+        ],
+        [
+          1.252,
+          -3.8480000000000003,
+          0.95
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0047",
+      "mujoco_collision": "convex_pieces",
+      "name": "entrance_bollard_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.26,
+          -3.1275999999999997,
+          2.195
+        ],
+        [
+          0.26,
+          -3.126,
+          2.3649999999999998
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0048",
+      "mujoco_collision": "none",
+      "name": "entrance_sign",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "sign",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.845,
+          2.1470000000000002,
+          1.022
+        ],
+        [
+          -0.696,
+          2.753,
+          1.9780000000000002
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0049",
+      "mujoco_collision": "convex_pieces",
+      "name": "plant_room_screen_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "window_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.7655,
+          2.177,
+          1.052
+        ],
+        [
+          -0.7595,
+          2.7230000000000003,
+          1.948
+        ]
+      ],
+      "collision": "triangle_mesh",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.3,
+      "friction": 0.3,
+      "id": "object_0050",
+      "mujoco_collision": "convex_hull",
+      "name": "plant_room_screen_glass",
+      "physics_source": "generator_configuration",
+      "restitution": 0.15,
+      "rolling_friction": 0.0,
+      "semantic_class": "glazing",
+      "static": true,
+      "static_friction": 0.3,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.847,
+          2.887,
+          -4.286263797015737e-18
+        ],
+        [
+          -0.6779999999999999,
+          3.939,
+          2.163
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0051",
+      "mujoco_collision": "convex_pieces",
+      "name": "plant_room_door_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          0.24311663921063176,
+          0.33520635396562426,
+          0.0
+        ],
+        "damping": 0.2,
+        "diagonal_inertia": [
+          9.123047446000747,
+          8.891776553999248,
+          1.3684239999999999
+        ],
+        "frictionloss": 0.06,
+        "limits": [
+          -1.05,
+          0.6799999999999999
+        ],
+        "mass": 24.0,
+        "motion": "hinge",
+        "origin": [
+          -0.7,
+          3.0,
+          1.03
+        ],
+        "provenance": "plant_room_door: mass 24.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+      },
+      "bounds_m": [
+        [
+          -0.7397717937387933,
+          2.9955875656203825,
+          0.009999999999999787
+        ],
+        [
+          -0.1676185032667722,
+          3.6707186448061626,
+          2.05
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0052",
+      "mujoco_collision": "convex_pieces",
+      "name": "plant_room_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.663,
+          7.178,
+          -4.286263797015737e-18
+        ],
+        [
+          0.663,
+          7.347,
+          2.163
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0053",
+      "mujoco_collision": "convex_pieces",
+      "name": "fire_door_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          0.29009912353653017,
+          -0.46858030104064063,
+          0.0
+        ],
+        "damping": 0.3,
+        "diagonal_inertia": [
+          17.862060209442355,
+          15.514345790557643,
+          4.2452060000000005
+        ],
+        "frictionloss": 0.1,
+        "limits": [
+          -0.54,
+          1.06
+        ],
+        "mass": 42.0,
+        "motion": "hinge",
+        "origin": [
+          -0.55,
+          7.2,
+          1.03
+        ],
+        "provenance": "fire_door: mass 42.0 kg calculated from a 54 mm FD60 flush leaf with a particle core at 720 kg/m3 plus lippings and ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+      },
+      "bounds_m": [
+        [
+          -0.5544253486360909,
+          6.231487106751724,
+          0.009999999999999787
+        ],
+        [
+          0.025976989384304927,
+          7.229222358578772,
+          2.05
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0054",
+      "mujoco_collision": "convex_pieces",
+      "name": "fire_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.0109999999999997,
+          9.853,
+          -4.286263797015737e-18
+        ],
+        [
+          2.063,
+          10.022,
+          2.163
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0055",
+      "mujoco_collision": "convex_pieces",
+      "name": "riser_door_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          -0.0673238062398891,
+          0.40857864006011546,
+          0.0
+        ],
+        "damping": 0.2,
+        "diagonal_inertia": [
+          8.870184933820425,
+          7.643403732846239,
+          1.2543886666666666
+        ],
+        "frictionloss": 0.06,
+        "limits": [
+          -1.2200000000000002,
+          1.46
+        ],
+        "mass": 22.0,
+        "motion": "hinge",
+        "origin": [
+          1.95,
+          10.0,
+          1.03
+        ],
+        "provenance": "riser_door: mass 22.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+      },
+      "bounds_m": [
+        [
+          1.7968469624192298,
+          9.995285075527855,
+          0.009999999999999787
+        ],
+        [
+          1.99457723344127,
+          10.832236774810987,
+          2.05
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0056",
+      "mujoco_collision": "convex_pieces",
+      "name": "riser_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.778,
+          6.491,
+          -4.286263797015737e-18
+        ],
+        [
+          8.947000000000001,
+          7.543,
+          2.163
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0057",
+      "mujoco_collision": "convex_pieces",
+      "name": "store_door_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          -0.14877044917565918,
+          -0.3864406208618245,
+          0.0
+        ],
+        "damping": 0.2,
+        "diagonal_inertia": [
+          8.260779983263554,
+          7.502191016736445,
+          1.197371
+        ],
+        "frictionloss": 0.06,
+        "limits": [
+          -1.26,
+          0.42
+        ],
+        "mass": 21.0,
+        "motion": "hinge",
+        "origin": [
+          8.8,
+          7.43,
+          1.03
+        ],
+        "provenance": "store_door: mass 21.0 kg calculated from a 44 mm two-panel softwood leaf at 620 kg/m3 plus ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+      },
+      "bounds_m": [
+        [
+          8.44800362606946,
+          6.65523290345064,
+          0.009999999999999787
+        ],
+        [
+          8.84704708648744,
+          7.434499825802681,
+          2.05
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0058",
+      "mujoco_collision": "convex_pieces",
+      "name": "store_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.436999999999999,
+          2.378,
+          -4.286263797015737e-18
+        ],
+        [
+          8.763,
+          2.5469999999999997,
+          2.163
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 3,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0059",
+      "mujoco_collision": "convex_pieces",
+      "name": "end_door_frame",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door_frame",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          0.30402388923624013,
+          -0.45966778740049885,
+          0.0
+        ],
+        "damping": 0.3,
+        "diagonal_inertia": [
+          16.90917942554136,
+          14.877873907791978,
+          4.043053333333334
+        ],
+        "frictionloss": 0.1,
+        "limits": [
+          -0.5700000000000001,
+          1.03
+        ],
+        "mass": 40.0,
+        "motion": "hinge",
+        "origin": [
+          7.55,
+          2.4,
+          1.03
+        ],
+        "provenance": "end_door: mass 40.0 kg calculated from a 54 mm FD60 flush leaf with a particle core at 720 kg/m3 plus lippings and ironmongery; inertia calculated as a rectangular leaf about its COM, rotated into world-aligned axes, off-diagonal Ixy dropped (API exposes a diagonal tensor); hinge origin lies on the modelled pin axis"
+      },
+      "bounds_m": [
+        [
+          7.545552158327957,
+          1.4479753377958022,
+          0.009999999999999787
+        ],
+        [
+          8.153909690763667,
+          2.430849404969287,
+          2.05
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0060",
+      "mujoco_collision": "convex_pieces",
+      "name": "end_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.5999999999999996,
+          9.989999999999998,
+          0.0
+        ],
+        [
+          5.9,
+          11.41,
+          0.14900000000000002
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.75,
+      "friction": 0.75,
+      "id": "object_0061",
+      "mujoco_collision": "convex_pieces",
+      "name": "step_platform",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.0,
+      "semantic_class": "step",
+      "static": true,
+      "static_friction": 0.75,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          3.625,
+          10.02,
+          0.14150000000000001
+        ],
+        [
+          3.745,
+          11.379999999999999,
+          0.14300000000000002
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.75,
+      "friction": 0.75,
+      "id": "object_0062",
+      "mujoco_collision": "none",
+      "name": "step_hazard_stripe_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.75,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          5.755000000000001,
+          10.02,
+          0.14150000000000001
+        ],
+        [
+          5.875,
+          11.379999999999999,
+          0.14300000000000002
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.75,
+      "friction": 0.75,
+      "id": "object_0063",
+      "mujoco_collision": "none",
+      "name": "step_hazard_stripe_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.0,
+      "semantic_class": "floor_marking",
+      "static": true,
+      "static_friction": 0.75,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.83,
+          1.5541740043249859,
+          0.0
+        ],
+        [
+          0.83,
+          1.725825995675014,
+          0.26130000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0064",
+      "mujoco_collision": "convex_pieces",
+      "name": "pipe_run_leg_a",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "pipe",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.63745,
+          9.93,
+          0.0
+        ],
+        [
+          6.89255,
+          11.47,
+          0.11610000000000001
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 2,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0065",
+      "mujoco_collision": "convex_pieces",
+      "name": "pipe_run_leg_b",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "pipe",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.33,
+          8.081050000000001,
+          0.0
+        ],
+        [
+          8.87,
+          8.21895,
+          0.14090000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.55,
+      "friction": 0.55,
+      "id": "object_0066",
+      "mujoco_collision": "convex_pieces",
+      "name": "pipe_run_leg_c",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "pipe",
+      "static": true,
+      "static_friction": 0.55,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.45211282439518174,
+          4.949999999999999,
+          0.35
+        ],
+        [
+          0.71,
+          5.266,
+          1.0499999999999998
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 6,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0067",
+      "mujoco_collision": "convex_pieces",
+      "name": "fire_cabinet",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_of_mass": [
+          -0.11312889548191796,
+          -0.09995425457198515,
+          0.0
+        ],
+        "damping": 0.025,
+        "diagonal_inertia": [
+          0.14766620818250878,
+          0.15687099181749115,
+          0.0270972
+        ],
+        "frictionloss": 0.012,
+        "limits": [
+          -0.79,
+          0.94
+        ],
+        "mass": 3.6,
+        "motion": "hinge",
+        "origin": [
+          0.45649999999999996,
+          5.2615,
+          0.7
+        ],
+        "provenance": "fire_cabinet_door: mass 3.6 kg calculated from a 1.2 mm folded steel leaf plus stiffener and handle; inertia from the rectangular leaf about its COM rotated into world axes, off-diagonal term dropped"
+      },
+      "bounds_m": [
+        [
+          0.21533068939828015,
+          5.068145023402437,
+          0.35999999999999993
+        ],
+        [
+          0.47141151963788386,
+          5.265991241293368,
+          1.04
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0068",
+      "mujoco_collision": "convex_pieces",
+      "name": "fire_cabinet_door",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "door",
+      "static": false,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.6983999999999999,
+          4.98,
+          1.105
+        ],
+        [
+          0.7,
+          5.220000000000001,
+          1.2149999999999999
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0069",
+      "mujoco_collision": "none",
+      "name": "fire_cabinet_sign",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "sign",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.4,
+          9.27,
+          0.42700000000000005
+        ],
+        [
+          7.785,
+          9.577297981541092,
+          1.01
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 8,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0070",
+      "mujoco_collision": "convex_pieces",
+      "name": "hose_reel_bracket",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "center_of_mass": [
+          2.771130809442468e-05,
+          0.0008999703192564823,
+          -0.0005661078606000736
+        ],
+        "damping": 0.45,
+        "diagonal_inertia": [
+          1.0096970000000003,
+          0.5674651666666668,
+          0.5674651666666668
+        ],
+        "frictionloss": 0.6,
+        "limits": [
+          -3.1,
+          3.1
+        ],
+        "mass": 26.0,
+        "motion": "hinge",
+        "origin": [
+          7.685,
+          9.4,
+          0.8
+        ],
+        "provenance": "hose_reel_drum: mass 26 kg estimated as a steel drum plus 30 m of 19 mm rubber hose; inertia calculated as a thick annular cylinder about the modelled axle, which is the rotation axis of the joint"
+      },
+      "bounds_m": [
+        [
+          7.539999999999999,
+          9.09,
+          0.47500000000000003
+        ],
+        [
+          7.83,
+          9.71,
+          1.11
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 5,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0071",
+      "mujoco_collision": "convex_pieces",
+      "name": "hose_reel_drum",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": false,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.047500000000000035,
+          0.0,
+          2.5300000000000002
+        ],
+        [
+          0.047500000000000035,
+          1.2,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0072",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.04350000000000003,
+          0.030000000000000027,
+          2.5300000000000002
+        ],
+        [
+          0.04350000000000003,
+          1.17,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0073",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.047500000000000035,
+          2.6,
+          2.5300000000000002
+        ],
+        [
+          0.047500000000000035,
+          3.8000000000000003,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0074",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.04350000000000003,
+          2.6300000000000003,
+          2.5300000000000002
+        ],
+        [
+          0.04350000000000003,
+          3.77,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0075",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.047500000000000035,
+          5.2,
+          2.5300000000000002
+        ],
+        [
+          0.047500000000000035,
+          6.3999999999999995,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0076",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_3",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.04350000000000003,
+          5.2299999999999995,
+          2.5300000000000002
+        ],
+        [
+          0.04350000000000003,
+          6.37,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0077",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_3",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.047500000000000035,
+          7.800000000000001,
+          2.5300000000000002
+        ],
+        [
+          0.047500000000000035,
+          9.0,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0078",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_4",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.04350000000000003,
+          7.83,
+          2.5300000000000002
+        ],
+        [
+          0.04350000000000003,
+          8.97,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0079",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_4",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.30000000000000004,
+          10.6525,
+          2.5300000000000002
+        ],
+        [
+          1.5,
+          10.747499999999999,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0080",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_5",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.33000000000000007,
+          10.6565,
+          2.5300000000000002
+        ],
+        [
+          1.47,
+          10.7435,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0081",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_5",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          2.6,
+          10.6525,
+          2.5300000000000002
+        ],
+        [
+          3.8000000000000003,
+          10.747499999999999,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0082",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_6",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          2.6300000000000003,
+          10.6565,
+          2.5300000000000002
+        ],
+        [
+          3.77,
+          10.7435,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0083",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_6",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.800000000000001,
+          10.6525,
+          2.5300000000000002
+        ],
+        [
+          6.0,
+          10.747499999999999,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0084",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_7",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          4.83,
+          10.6565,
+          2.5300000000000002
+        ],
+        [
+          5.970000000000001,
+          10.7435,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0085",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_7",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.1000000000000005,
+          10.6525,
+          2.5300000000000002
+        ],
+        [
+          8.3,
+          10.747499999999999,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0086",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_8",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.13,
+          10.6565,
+          2.5300000000000002
+        ],
+        [
+          8.27,
+          10.7435,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0087",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_8",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.052500000000002,
+          9.0,
+          2.5300000000000002
+        ],
+        [
+          8.1475,
+          10.2,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0088",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_9",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.056500000000002,
+          9.03,
+          2.5300000000000002
+        ],
+        [
+          8.143500000000001,
+          10.17,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0089",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_9",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.052500000000002,
+          6.6000000000000005,
+          2.5300000000000002
+        ],
+        [
+          8.1475,
+          7.8,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0090",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_10",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.056500000000002,
+          6.63,
+          2.5300000000000002
+        ],
+        [
+          8.143500000000001,
+          7.7700000000000005,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0091",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_10",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.052500000000002,
+          4.2,
+          2.5300000000000002
+        ],
+        [
+          8.1475,
+          5.3999999999999995,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0092",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_11",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.056500000000002,
+          4.2299999999999995,
+          2.5300000000000002
+        ],
+        [
+          8.143500000000001,
+          5.37,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0093",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_11",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.052500000000002,
+          1.4,
+          2.5300000000000002
+        ],
+        [
+          8.1475,
+          2.6,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0094",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_12",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.056500000000002,
+          1.4300000000000002,
+          2.5300000000000002
+        ],
+        [
+          8.143500000000001,
+          2.57,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0095",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_12",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.6,
+          -1.9475,
+          2.5300000000000002
+        ],
+        [
+          0.6,
+          -1.8524999999999998,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0096",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_13",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.57,
+          -1.9435,
+          2.5300000000000002
+        ],
+        [
+          0.57,
+          -1.8564999999999998,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0097",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_13",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.300000000000001,
+          -0.7474999999999999,
+          2.5300000000000002
+        ],
+        [
+          8.5,
+          -0.6525,
+          2.64
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0098",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_fitting_14",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          7.33,
+          -0.7434999999999999,
+          2.5300000000000002
+        ],
+        [
+          8.47,
+          -0.6565,
+          2.5860000000000003
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0099",
+      "mujoco_collision": "convex_pieces",
+      "name": "light_diffuser_14",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.38,
+          10.649999999999999,
+          2.5140000000000002
+        ],
+        [
+          -0.12,
+          10.75,
+          2.6036
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0100",
+      "mujoco_collision": "convex_pieces",
+      "name": "emergency_light_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.36,
+          10.664,
+          2.5158
+        ],
+        [
+          -0.14,
+          10.735999999999999,
+          2.5178000000000003
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0101",
+      "mujoco_collision": "none",
+      "name": "emergency_legend_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "sign",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.219999999999999,
+          10.649999999999999,
+          2.5140000000000002
+        ],
+        [
+          8.48,
+          10.75,
+          2.6036
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0102",
+      "mujoco_collision": "convex_pieces",
+      "name": "emergency_light_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "light_fitting",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.24,
+          10.664,
+          2.5158
+        ],
+        [
+          8.459999999999999,
+          10.735999999999999,
+          2.5178000000000003
+        ]
+      ],
+      "collision": "none",
+      "collision_piece_count": 0,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0103",
+      "mujoco_collision": "none",
+      "name": "emergency_legend_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.05,
+      "rolling_friction": 0.0,
+      "semantic_class": "sign",
+      "static": true,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -0.674,
+          10.906,
+          2.356
+        ],
+        [
+          -0.186,
+          11.394,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0104",
+      "mujoco_collision": "convex_pieces",
+      "name": "corner_mirror_1",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.286,
+          10.906,
+          2.356
+        ],
+        [
+          8.774,
+          11.394,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.35,
+      "friction": 0.35,
+      "id": "object_0105",
+      "mujoco_collision": "convex_pieces",
+      "name": "corner_mirror_2",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.35,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.32699999999999996,
+          -0.32,
+          2.4
+        ],
+        [
+          0.5130000000000007,
+          10.570000000000002,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0106",
+      "mujoco_collision": "convex_pieces",
+      "name": "cable_tray_leg_a",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "cable_tray",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          0.9299999999999999,
+          11.027,
+          2.4
+        ],
+        [
+          8.499999999999998,
+          11.213,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0107",
+      "mujoco_collision": "convex_pieces",
+      "name": "cable_tray_leg_b",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "cable_tray",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.387,
+          1.08,
+          2.4
+        ],
+        [
+          8.573,
+          10.57,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0108",
+      "mujoco_collision": "convex_pieces",
+      "name": "cable_tray_leg_c",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "cable_tray",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          6.7,
+          11.259,
+          1.08
+        ],
+        [
+          7.3,
+          11.41,
+          2.2
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0109",
+      "mujoco_collision": "convex_pieces",
+      "name": "distribution_board",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          -2.18,
+          2.7,
+          0.0
+        ],
+        [
+          -1.2000000000000002,
+          3.2199999999999998,
+          1.56
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0110",
+      "mujoco_collision": "convex_pieces",
+      "name": "plant_room_pump_set",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          1.0075000000000003,
+          8.857500000000002,
+          0.0
+        ],
+        [
+          2.1925,
+          9.57225,
+          2.6
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0111",
+      "mujoco_collision": "convex_pieces",
+      "name": "riser_pipework",
+      "physics_source": "generator_configuration",
+      "restitution": 0.1,
+      "rolling_friction": 0.0,
+      "semantic_class": "pipe",
+      "static": true,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": null,
+      "bounds_m": [
+        [
+          8.96,
+          6.559999999999999,
+          0.0
+        ],
+        [
+          9.7,
+          7.540000000000001,
+          1.9899999999999998
+        ]
+      ],
+      "collision": "convex_pieces",
+      "collision_piece_count": 1,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0112",
+      "mujoco_collision": "convex_pieces",
+      "name": "store_shelving",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.0,
+      "semantic_class": "fixture",
+      "static": true,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.16737747404091233,
+          0.18838248485465228,
+          0.1764587579671538
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 4.6,
+        "motion": "free",
+        "origin": [
+          0.4437339265186213,
+          4.384254216832038,
+          0.1729396561374549
+        ],
+        "provenance": "carton_leg_a_lower: mass 4.60 kg estimated: 4 mm double-wall corrugated shell plus closed carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          0.21120984477112248,
+          4.18,
+          0.0005
+        ],
+        [
+          0.676,
+          4.591079910311006,
+          0.3425
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0113",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_a_lower",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.03419556705836616,
+          0.03862063242243792,
+          0.029698040254382573
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 1.5,
+        "motion": "free",
+        "origin": [
+          0.4483356896644293,
+          4.373769933236856,
+          0.4814168322370247
+        ],
+        "provenance": "carton_leg_a_upper: mass 1.50 kg estimated: 4 mm double-wall corrugated shell plus part-emptied carton resting on the carton below; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          0.27387283222012804,
+          4.22,
+          0.343
+        ],
+        [
+          0.62,
+          4.526879966630974,
+          0.7282010445941041
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0114",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_a_upper",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.21807001320037733,
+          0.23684978495533143,
+          0.19320036675375632
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 3.1,
+        "motion": "free",
+        "origin": [
+          -0.36345919288455697,
+          9.907699770386317,
+          0.23201994784990684
+        ],
+        "provenance": "carton_leg_a_west: mass 3.10 kg estimated: 4 mm double-wall corrugated shell plus open carton of light packaging; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          -0.676,
+          9.62,
+          0.0005
+        ],
+        [
+          -0.05632273886642947,
+          10.196189427885544,
+          0.6516989163356375
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0115",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_a_west",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.18170359719236065,
+          0.2420643213003454,
+          0.22874373045819768
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 5.2,
+        "motion": "free",
+        "origin": [
+          2.9499048766356855,
+          11.166084910810968,
+          0.1690223782216049
+        ],
+        "provenance": "carton_leg_b: mass 5.20 kg estimated: 4 mm double-wall corrugated shell plus taped carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          2.68,
+          10.958732787448147,
+          0.0005
+        ],
+        [
+          3.219500712550944,
+          11.376,
+          0.3337
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0116",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_b",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.23938866628301872,
+          0.2570272548809425,
+          0.2706663895730191
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 5.0,
+        "motion": "free",
+        "origin": [
+          7.6914654090497585,
+          5.567803680277549,
+          0.1828674378973561
+        ],
+        "provenance": "carton_leg_c_lower: mass 5.00 kg estimated: 4 mm double-wall corrugated shell plus closed carton of packed stock; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          7.424,
+          5.32,
+          0.0005
+        ],
+        [
+          7.959161612377129,
+          5.818486131883791,
+          0.3625
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0117",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_c_lower",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.05720111515818738,
+          0.06134338834386192,
+          0.04800853557101953
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 1.8,
+        "motion": "free",
+        "origin": [
+          7.6910404284559375,
+          5.5728569099369025,
+          0.524021626320884
+        ],
+        "provenance": "carton_leg_c_upper: mass 1.80 kg estimated: 4 mm double-wall corrugated shell plus open carton resting on the carton below; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          7.5,
+          5.4,
+          0.363
+        ],
+        [
+          7.883568687479874,
+          5.750235593823711,
+          0.7993752428654801
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0118",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_c_upper",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.12097077939491203,
+          0.13193066567968015,
+          0.12178506323158736
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 2.4,
+        "motion": "free",
+        "origin": [
+          7.941337605385895,
+          4.207709015134221,
+          0.1813033447502679
+        ],
+        "provenance": "carton_leg_c_mid_floor: mass 2.40 kg estimated: 4 mm double-wall corrugated shell plus open carton left in the middle of the route; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          7.66,
+          3.9500000000000006,
+          0.0005
+        ],
+        [
+          8.219012211230424,
+          4.4631137253721125,
+          0.5176420287235117
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 10,
+      "dynamic_friction": 0.6,
+      "friction": 0.6,
+      "id": "object_0119",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "carton_leg_c_mid_floor",
+      "physics_source": "generator_configuration",
+      "restitution": 0.02,
+      "rolling_friction": 0.004,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.6,
+      "terrain": null,
+      "torsional_friction": 0.002
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.1109103851936897,
+          0.09297842363232833,
+          0.08400220729029158
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 3.6,
+        "motion": "free",
+        "origin": [
+          -0.470309678462788,
+          5.66025045804927,
+          0.21922770452379664
+        ],
+        "provenance": "mop_bucket: mass 3.60 kg estimated: polypropylene tub, steel chassis, wringer and four casters, empty of water; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          -0.676,
+          5.4,
+          0.0005000000000000004
+        ],
+        [
+          -0.2690909455915077,
+          5.979651631523204,
+          0.5871420702761494
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 27,
+      "dynamic_friction": 0.4,
+      "friction": 0.4,
+      "id": "object_0120",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "mop_bucket",
+      "physics_source": "generator_configuration",
+      "restitution": 0.18,
+      "rolling_friction": 0.0,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.4,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.12127942028316864,
+          0.0018270834534755175,
+          0.12054534091509561
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 0.9,
+        "motion": "free",
+        "origin": [
+          -0.6140000000000002,
+          4.2169403546276465,
+          0.09850000000000014
+        ],
+        "provenance": "floor_mop: mass 0.90 kg estimated: aluminium handle and a rigid solid standing in for the yarn head; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          -0.676,
+          3.9799999999999995,
+          0.0005000000000000004
+        ],
+        [
+          -0.5519999999999999,
+          5.3,
+          0.19650000000000004
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 4,
+      "dynamic_friction": 0.45,
+      "friction": 0.45,
+      "id": "object_0121",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "floor_mop",
+      "physics_source": "generator_configuration",
+      "restitution": 0.15,
+      "rolling_friction": 0.006,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.45,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.3297276087116335,
+          0.179288777826755,
+          0.30341198251089446
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 5.4,
+        "motion": "free",
+        "origin": [
+          -0.06354800030632468,
+          8.844113203181776,
+          0.21924582708478646
+        ],
+        "provenance": "fallen_chair: mass 5.40 kg estimated: 23 mm steel tube frame with a moulded seat and back; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          -0.5266999553983138,
+          8.3,
+          0.0005000000000000004
+        ],
+        [
+          0.13,
+          9.225522945006574,
+          0.4706148918375701
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 24,
+      "dynamic_friction": 0.42,
+      "friction": 0.42,
+      "id": "object_0122",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "fallen_chair",
+      "physics_source": "generator_configuration",
+      "restitution": 0.15,
+      "rolling_friction": 0.0,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.42,
+      "terrain": null,
+      "torsional_friction": 0.0
+    },
+    {
+      "body": {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center_of_mass": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "damping": 0.0,
+        "diagonal_inertia": [
+          0.1887390735936385,
+          0.18960952396620584,
+          0.02901883267707062
+        ],
+        "frictionloss": 0.0,
+        "limits": null,
+        "mass": 9.4,
+        "motion": "free",
+        "origin": [
+          0.5554255141663597,
+          5.4420344683045485,
+          0.2233379331785877
+        ],
+        "provenance": "loose_fire_extinguisher: mass 9.40 kg estimated: 9 litre water extinguisher, filled; inertia calculated: uniform-density volume integral of the modelled shell (trimesh), diagonal taken in world axes; off-diagonal terms dropped because the API exposes a diagonal tensor"
+      },
+      "bounds_m": [
+        [
+          0.47220000000000006,
+          5.36,
+          0.0005
+        ],
+        [
+          0.66,
+          5.523600000000001,
+          0.5815999999999999
+        ]
+      ],
+      "collision": "auto_convex_pieces",
+      "collision_piece_count": 32,
+      "dynamic_friction": 0.5,
+      "friction": 0.5,
+      "id": "object_0123",
+      "mujoco_collision": "auto_convex_pieces",
+      "name": "loose_fire_extinguisher",
+      "physics_source": "generator_configuration",
+      "restitution": 0.08,
+      "rolling_friction": 0.01,
+      "semantic_class": "movable_prop",
+      "static": false,
+      "static_friction": 0.5,
+      "terrain": null,
+      "torsional_friction": 0.0
+    }
+  ],
+  "physics": {
+    "bodies": "mixed_rigid",
+    "collision": "convex_pieces",
+    "contact_geometry": {
+      "auto_pieces": 157,
+      "objects_decomposed": 11,
+      "objects_resolved": 14,
+      "policy": "explicit pieces, else automatic convex decomposition of every concave part (MuJoCo: all objects; other targets: movable bodies), else one hull for convex parts; static objects keep exact triangle meshes in USD/SDF/PyBullet"
+    },
+    "gravity_direction": [
+      0,
+      0,
+      -1
+    ],
+    "gravity_m_s2": 9.81,
+    "mechanisms": "passive world-attached hinges/sliders and free bodies on every target; no latches, closers, springs or driven joints",
+    "real_world_calibrated": false,
+    "runtime_tested": false,
+    "terrain": {
+      "contact": "elevation grid: a native heightfield in MuJoCo and PyBullet, the same grid triangulated for USD/Isaac Sim and SDF/Gazebo, which collide static triangle meshes exactly. Never convex-decomposed, never hulled.",
+      "fields": 0
+    },
+    "units": "metres",
+    "unsupported": [
+      "fluid_dynamics",
+      "deformable_soil",
+      "fracture",
+      "thermal",
+      "sensor_simulation"
+    ],
+    "up_axis": "Z",
+    "water": {
+      "model": "visible non-colliding surface, collidable bed, and buoyancy plus drag applied by the packaged nova_water.py hook. No fluid solver: no waves, currents, splash, added mass or wetting.",
+      "volumes": []
+    }
+  },
+  "robot": null,
+  "scene": "environment.usda",
+  "schema_version": "nova.robotics-scene/v1",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2938,
+  "spawn_position": [
+    0.0,
+    -4.25,
+    0.5
+  ],
+  "terrain_test": {
+    "engines": [],
+    "fields": [],
+    "overlaps": [],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "not_applicable",
+    "tolerance_m": 0.01,
+    "water": []
+  },
+  "units": "metres",
+  "up_axis": "Z"
+}

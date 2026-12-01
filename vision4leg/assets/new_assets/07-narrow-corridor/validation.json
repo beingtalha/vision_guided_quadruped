@@ -1,0 +1,458 @@
+{
+  "appearance": {
+    "photorealism": "not_validated",
+    "solid_material_objects_checked": 124,
+    "status": "passed",
+    "texture_appearance": "not_validated"
+  },
+  "checks": {
+    "contact_geometry_resolved": "passed",
+    "final_glb_solid_materials": "passed",
+    "finite_geometry": "passed",
+    "isaac_sim_runtime": "not_run",
+    "mechanism_audit": "passed",
+    "mechanism_push_test": "passed",
+    "mechanism_task_success": "not_run",
+    "mesh_count_matches": "passed",
+    "movable_bodies_exported": "passed",
+    "robot_control": "not_run",
+    "route_usability": "not_run",
+    "terrain_contact_test": "not_applicable",
+    "units_and_axes": "passed",
+    "usd_reopens": "passed",
+    "visual_quality": "not_run"
+  },
+  "collider_count": 118,
+  "contact_geometry": {
+    "auto_pieces": 157,
+    "details": {
+      "carton_leg_a_lower": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_a_upper": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_a_west": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_b": {
+        "components": 14,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 4,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_c_lower": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_c_mid_floor": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "carton_leg_c_upper": {
+        "components": 11,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 1,
+        "pieces": 10,
+        "source": "auto_convex_pieces"
+      },
+      "fallen_chair": {
+        "components": 25,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 10,
+        "pieces": 24,
+        "source": "auto_convex_pieces"
+      },
+      "floor_mop": {
+        "components": 4,
+        "decomposed": 0,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 0,
+        "pieces": 4,
+        "source": "auto_convex_pieces"
+      },
+      "loose_fire_extinguisher": {
+        "components": 11,
+        "decomposed": 3,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 2,
+        "pieces": 32,
+        "source": "auto_convex_pieces"
+      },
+      "mop_bucket": {
+        "components": 57,
+        "decomposed": 4,
+        "decomposition_failures": 0,
+        "dropped_small_pieces": 56,
+        "pieces": 27,
+        "source": "auto_convex_pieces"
+      }
+    },
+    "objects_decomposed": 11
+  },
+  "joint_count": 7,
+  "mechanism_test": {
+    "engines": [
+      "MuJoCo 3.13.0",
+      "PyBullet"
+    ],
+    "finite": true,
+    "mechanisms": [
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "plant_room_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.6803968387074288,
+        "pybullet_pushed": 0.6800000000000003,
+        "range": [
+          -1.05,
+          0.68
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "fire_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.060152816088107,
+        "pybullet_pushed": 1.0600000000000005,
+        "range": [
+          -0.54,
+          1.06
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "riser_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.4604209621938,
+        "pybullet_pushed": 1.4600000000000004,
+        "range": [
+          -1.22,
+          1.46
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 58.5,
+        "kind": "hinge",
+        "name": "store_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.42042688909669085,
+        "pybullet_pushed": 0.4200000000000001,
+        "range": [
+          -1.26,
+          0.42
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "end_door",
+        "outcome": "opens_to_stop",
+        "pushed": 1.0301600074970987,
+        "pybullet_pushed": 1.0300000000000005,
+        "range": [
+          -0.57,
+          1.03
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 15.0,
+        "kind": "hinge",
+        "name": "fire_cabinet_door",
+        "outcome": "opens_to_stop",
+        "pushed": 0.9427488235118457,
+        "pybullet_pushed": 0.9400000000000002,
+        "range": [
+          -0.79,
+          0.94
+        ],
+        "rest": 0.0,
+        "touching_at_rest": {}
+      },
+      {
+        "blocked_by": [],
+        "engines": {
+          "mujoco": "opens_to_stop",
+          "pybullet": "opens_to_stop"
+        },
+        "force": 60.0,
+        "kind": "hinge",
+        "name": "hose_reel_drum",
+        "outcome": "opens_to_stop",
+        "pushed": 3.1011928682425665,
+        "pybullet_pushed": 3.100000000000001,
+        "range": [
+          -3.1,
+          3.1
+        ],
+        "rest": -0.0002377815605083808,
+        "touching_at_rest": {}
+      }
+    ],
+    "props": [
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_lower",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_upper",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_a_west",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_b",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_lower",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.002,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_upper",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "carton_leg_c_mid_floor",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.063,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.063,
+        "name": "mop_bucket",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.015,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.014,
+        "name": "floor_mop",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.014,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.014,
+        "name": "fallen_chair",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      },
+      {
+        "drift_m": 0.001,
+        "engines": {
+          "mujoco": "rests",
+          "pybullet": "rests"
+        },
+        "fall_m": 0.001,
+        "name": "loose_fire_extinguisher",
+        "outcome": "rests",
+        "touching_at_rest": {}
+      }
+    ],
+    "pybullet": {
+      "engine": "PyBullet"
+    },
+    "scope": "environment only, no robot: rest clearance, forced push in the allowed direction in every available engine, free-prop support. Not a task or controller test.",
+    "status": "passed",
+    "summary": {
+      "free_props": 11,
+      "jammed": 0,
+      "mechanisms": 7,
+      "opens_but_touching": 0,
+      "opens_partly": 0,
+      "opens_to_stop": 7,
+      "parts_interfering_at_rest": [],
+      "settled_props": 0,
+      "unsupported_props": 0
+    },
+    "warnings": 0
+  },
+  "mechanisms": {
+    "errors": [],
+    "free_bodies": 11,
+    "hinges": 7,
+    "movable_bodies": 18,
+    "sliders": 0,
+    "static_objects": 106,
+    "warnings": []
+  },
+  "mesh_count": 124,
+  "rigid_body_count": 18,
+  "robot_included": false,
+  "schema_version": "nova.robotics-validation/v1",
+  "scope": "environment_export",
+  "simulation": {
+    "engine": "mujoco",
+    "mode": "environment_export_only",
+    "native_load_check": "passed",
+    "reason": "Environment-only mode: physics assets exported; no simulation requested",
+    "robot_included": false,
+    "status": "not_run",
+    "training": "not_run"
+  },
+  "simulations": {
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "native_load_check": "passed",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "native_load_check": "not_run",
+      "reason": "Environment-only mode: physics assets exported; no simulation requested",
+      "robot_included": false,
+      "status": "not_run",
+      "training": "not_run"
+    }
+  },
+  "source_lines": 2938,
+  "status": "passed",
+  "terrain_test": {
+    "engines": [],
+    "fields": [],
+    "overlaps": [],
+    "probe_radius_m": 0.03,
+    "schema_version": "nova.robotics-terrain-test/v1",
+    "status": "not_applicable",
+    "tolerance_m": 0.01,
+    "water": []
+  }
+}
