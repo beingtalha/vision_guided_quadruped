@@ -126,6 +126,7 @@ Baseline Model Trained on Simple Environment: **1.010 m**
 
 Model Trained on the Environment: **5.360 m**
 
+![Results](results.jpeg)
 
 ## Some Known Issues
 
