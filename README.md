@@ -20,6 +20,9 @@ conda env create -f environment.yml
 We use config files in folder `config` to configure the parameters of training and environment.
 In `config/rl/`, there are three types of config files:
 - `static`: Train in basic plane ground or uneven terrain with static obstacles.
+- `challenge`: Train in challenging uneven terrain .
+- `moving`: Train in plane ground or uneven terrain with moving obstacles.
+
 
 In each folder, we have subfolders for different algorithms:
 - `naive_baseline`: Train a naive baseline policy. No frame-extraction, no delay randomization.
@@ -34,7 +37,7 @@ In each folder, we have subfolders for different algorithms:
 Batch size , Episode Length and Save History details can be found in respective config files.
 
 #### Visual-MPC Training
-While RL can navigate from proprioception and vision by outputing the joint angles directly, we also provide a visual-MPC training to output the control command (linear and angular velocity). 
+While RL can navigate from proprioception and vision by outputing the joint angles directly, we mainly use a visual-MPC training to output the control command (linear and angular velocity). 
 
 To reproduce, we use the following config folders:
 - `mpc`: Train a visual-MPC policy with both proprioception and vision as input.
@@ -47,6 +50,8 @@ Batch size , Episode Length and Save History details can be found in respective 
 ## Training & Evaluation
 
 The `starter` directory contains training and evaluation scripts for all the included algorithms. The `config` directory contains training configuration files for all the experiments. You can use the python scripts, e.g. for training call. For just inference the best saved model provided has an id `one4all`.
+
+The model has been trained on MPC config, on ThinWide environment and then further trained on Go2 Obstacle Yard for better results. 
 
 ```
 python starter/ppo_locotransformer.py \
@@ -76,19 +81,6 @@ python starter/locotransformer_diff_env.py \
 to test the trained model on the same environment. Arguments like `config, save_dir video_dir, add_tag and snap_check` can be skipped. 
 If you want to check the same policy on different env change the config directory. If you have trained your own model and want to load model from different episode change best to episode_number.
 
-## Adding New Environments
-Save new environments in `vision4leg/assets/new_assets/`.
-
-To make code adjust to new environment add changes like I did in the following files:
-`vision4leg/envs/utilities/a1_randomizer_ground.py` add new environment and its spawn location and orientation. Follow the same format.
-
-Similarly to view the simulation when inferencing the model, add env to change the camera view in these files:
-`vision4leg/envs/locomotion_gym_env_with_rich_information.py`
-`vision4leg/envs/locomotion_gym_mpc_env_with_rich_information.py`
-
-Finally create a new `.json` file with the same name as that of env in MPC or RL config and call that.
-
-
 ## Results
 
 Vision-Based Obstacle Avoidance – Results
@@ -96,7 +88,7 @@ All distances are measured in meters (m).
 
 Model trained on the Environment refers to model trained on 'Go2 Obstacle Yard', while Baseline model refers to model trained on 'ThinWide'. 
 
-[`Weights[weights/one4all/A1MoveGroundMPC/0/model]`](weights/one4all/A1MoveGroundMPC/0/model) refers to the model trained on the Go2 Obstacle Yard environment, while [`Weights[weights/baseline/A1MoveGroundMPC/0/model]`](weights/baseline/A1MoveGroundMPC/0/model) refers to the baseline model trained on the ThinWide environment.
+[`Weights (one4all)`](weights/one4all/A1MoveGroundMPC/0/model) refers to the model trained on the Go2 Obstacle Yard environment, while [`Weights (baseline)`](weights/baseline/A1MoveGroundMPC/0/model) refers to the baseline model trained on the ThinWide environment.
 
 
 **1. Demolition Yard**
@@ -137,12 +129,3 @@ Baseline Model Trained on Simple Environment: **1.010 m**
 Model Trained on the Environment: **5.360 m**
 
 ![Results](results.jpeg)
-
-## Some Known Issues
-
-For training try to use `MPC` config. `RL` config needs termination criteria adjustment. Both configuration trainings work but agent find a loophole in `RL` config. Making criteria strict would lead to poor performance.
-
-If env terminates as soon as robot spawns on inference. Change the condition in the last few lines of:
-`starter/locotransformer_diff_env.py` from `if done:` -> `if step==999:`.
-
-MPC and RL config agents can not be used interchangably due to different implementation logic.
