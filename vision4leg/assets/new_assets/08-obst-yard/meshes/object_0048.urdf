@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nova movable environment body for the bundled PyBullet launcher. SI metres/kg/radians. Loaded at its body origin; hinge/slider bodies use a fixed world_anchor base with one passive joint. Inertia is about COM. -->
+<robot name="nova_environment_object_0048">
+  <link name="world_anchor">
+    <inertial>
+      <mass value="0" />
+      <inertia ixx="0" iyy="0" izz="0" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="joint" type="revolute">
+    <parent link="world_anchor" />
+    <child link="body" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.85" upper="0.85" effort="1000" velocity="10" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <link name="body">
+    <inertial>
+      <origin xyz="0 0 -2.02718841" rpy="0 0 0" />
+      <mass value="69" />
+      <inertia ixx="18.6847268" iyy="19.4850997" izz="1.70313958" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0048.obj" />
+      </geometry>
+      <material name="surface">
+        <color rgba="1 0.4 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0048_collision_00.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="object_0048_collision_01.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

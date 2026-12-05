@@ -1,0 +1,606 @@
+{
+  "schema": 1,
+  "clock": "seconds from simulation start; trajectories are exact functions",
+  "bodies": [
+    {
+      "id": "object_0037",
+      "object": "turnstile_rotor",
+      "motion": "hinge",
+      "origin": [
+        0.0,
+        -7.15,
+        0.3
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "drive": {
+        "kind": "spin",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.5,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 12.566370614359172,
+      "mujoco": {
+        "body": "object_0037_body",
+        "joint": "object_0037_joint",
+        "actuator": "object_0037_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0037.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0037"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0037"
+      }
+    },
+    {
+      "id": "object_0038",
+      "object": "cart_a_slow",
+      "motion": "kinematic",
+      "origin": [
+        -3.0,
+        -5.1000000000000005,
+        0.25
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "drive": {
+        "kind": "patrol",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [
+          [
+            -3.0,
+            -5.1000000000000005,
+            0.25
+          ],
+          [
+            0.95,
+            -5.1000000000000005,
+            0.25
+          ]
+        ],
+        "speed_m_s": 0.4,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 19.75,
+      "mujoco": {
+        "body": "object_0038_body",
+        "joint": null,
+        "actuator": null,
+        "mocap": true
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0038.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0038"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0038"
+      }
+    },
+    {
+      "id": "object_0039",
+      "object": "cart_b_fast",
+      "motion": "kinematic",
+      "origin": [
+        0.95,
+        -3.500000000000001,
+        0.25
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "drive": {
+        "kind": "patrol",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [
+          [
+            0.95,
+            -3.500000000000001,
+            0.25
+          ],
+          [
+            -2.8,
+            -3.500000000000001,
+            0.25
+          ]
+        ],
+        "speed_m_s": 0.7,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 10.714285714285715,
+      "mujoco": {
+        "body": "object_0039_body",
+        "joint": null,
+        "actuator": null,
+        "mocap": true
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0039.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0039"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0039"
+      }
+    },
+    {
+      "id": "object_0040",
+      "object": "cart_c_diagonal",
+      "motion": "kinematic",
+      "origin": [
+        0.95,
+        -1.1828639658622717,
+        0.25
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "drive": {
+        "kind": "patrol",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [
+          [
+            0.95,
+            -1.1828639658622717,
+            0.25
+          ],
+          [
+            -2.5999999999999996,
+            -1.8328639658622716,
+            0.25
+          ]
+        ],
+        "speed_m_s": 0.5,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 14.43606594609487,
+      "mujoco": {
+        "body": "object_0040_body",
+        "joint": null,
+        "actuator": null,
+        "mocap": true
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0040.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0040"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0040"
+      }
+    },
+    {
+      "id": "object_0042",
+      "object": "sweeper_arm",
+      "motion": "hinge",
+      "origin": [
+        0.0,
+        1.4342720682754577,
+        0.3
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "drive": {
+        "kind": "spin",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.4,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 15.707963267948966,
+      "mujoco": {
+        "body": "object_0042_body",
+        "joint": "object_0042_joint",
+        "actuator": "object_0042_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0042.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0042"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0042"
+      }
+    },
+    {
+      "id": "object_0044",
+      "object": "slide_gate_panel",
+      "motion": "slide",
+      "origin": [
+        -2.05,
+        3.764272068275458,
+        0.43000000000000005
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 1.0,
+        "period_s": 6.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 6.0,
+      "mujoco": {
+        "body": "object_0044_body",
+        "joint": "object_0044_joint",
+        "actuator": "object_0044_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0044.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0044"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0044"
+      }
+    },
+    {
+      "id": "object_0045",
+      "object": "slide_gate_panel_east",
+      "motion": "slide",
+      "origin": [
+        2.05,
+        3.764272068275458,
+        0.43000000000000005
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 1.0,
+        "period_s": 6.0,
+        "phase_s": 3.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 6.0,
+      "mujoco": {
+        "body": "object_0045_body",
+        "joint": "object_0045_joint",
+        "actuator": "object_0045_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0045.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0045"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0045"
+      }
+    },
+    {
+      "id": "object_0047",
+      "object": "pendulum_block",
+      "motion": "hinge",
+      "origin": [
+        0.0,
+        5.229272068275458,
+        2.6
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 0.8,
+        "period_s": 4.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 4.0,
+      "mujoco": {
+        "body": "object_0047_body",
+        "joint": "object_0047_joint",
+        "actuator": "object_0047_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0047.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0047"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0047"
+      }
+    },
+    {
+      "id": "object_0048",
+      "object": "pendulum_block_2",
+      "motion": "hinge",
+      "origin": [
+        0.0,
+        5.729272068275458,
+        2.6
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 0.8,
+        "period_s": 4.0,
+        "phase_s": 2.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 4.0,
+      "mujoco": {
+        "body": "object_0048_body",
+        "joint": "object_0048_joint",
+        "actuator": "object_0048_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0048.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0048"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0048"
+      }
+    },
+    {
+      "id": "object_0050",
+      "object": "floor_sweep_bar",
+      "motion": "hinge",
+      "origin": [
+        1.2,
+        7.3792720682754585,
+        0.068
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 0.25,
+        "period_s": 3.2,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 3.2,
+      "mujoco": {
+        "body": "object_0050_body",
+        "joint": "object_0050_joint",
+        "actuator": "object_0050_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0050.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0050"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0050"
+      }
+    },
+    {
+      "id": "object_0051",
+      "object": "forklift_patrol",
+      "motion": "kinematic",
+      "origin": [
+        3.0,
+        2.05,
+        0.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "drive": {
+        "kind": "patrol",
+        "amplitude": 0.0,
+        "period_s": 0.0,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [
+          [
+            3.0,
+            2.05,
+            0.4
+          ],
+          [
+            4.38,
+            2.05,
+            0.4
+          ],
+          [
+            4.38,
+            -5.0,
+            0.4
+          ],
+          [
+            3.0,
+            -5.0,
+            0.4
+          ]
+        ],
+        "speed_m_s": 0.4,
+        "loop": "wrap",
+        "face_travel": true
+      },
+      "loop_duration_s": 42.15,
+      "mujoco": {
+        "body": "object_0051_body",
+        "joint": null,
+        "actuator": null,
+        "mocap": true
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0051.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0051"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0051"
+      }
+    },
+    {
+      "id": "object_0053",
+      "object": "flag_pole_west",
+      "motion": "hinge",
+      "origin": [
+        -3.4,
+        7.3792720682754585,
+        0.18
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 0.06,
+        "period_s": 2.6,
+        "phase_s": 0.0,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 2.6,
+      "mujoco": {
+        "body": "object_0053_body",
+        "joint": "object_0053_joint",
+        "actuator": "object_0053_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0053.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0053"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0053"
+      }
+    },
+    {
+      "id": "object_0055",
+      "object": "flag_pole_east",
+      "motion": "hinge",
+      "origin": [
+        3.4,
+        7.3792720682754585,
+        0.18
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "drive": {
+        "kind": "oscillate",
+        "amplitude": 0.06,
+        "period_s": 3.1,
+        "phase_s": 0.7,
+        "rate_rad_s": 0.0,
+        "waypoints": [],
+        "speed_m_s": 0.0,
+        "loop": "cycle",
+        "face_travel": false
+      },
+      "loop_duration_s": 3.1,
+      "mujoco": {
+        "body": "object_0055_body",
+        "joint": "object_0055_joint",
+        "actuator": "object_0055_drive",
+        "mocap": false
+      },
+      "pybullet": {
+        "urdf": "meshes/object_0055.urdf"
+      },
+      "usd": {
+        "prim": "/World/Objects/object_0055"
+      },
+      "sdf": {
+        "model": "nova_environment_object_0055"
+      }
+    }
+  ]
+}

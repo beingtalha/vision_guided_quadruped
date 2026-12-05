@@ -1,0 +1,1726 @@
+{
+ "robot": null,
+ "fixed_base": null,
+ "spawn": [
+  0.0,
+  -8.9,
+  0.35
+ ],
+ "gravity": 9.81,
+ "water_volumes": [],
+ "objects": [
+  {
+   "name": "yard_slab",
+   "mesh": "meshes/object_0000.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.7,
+    0.7,
+    0.68,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "perimeter_wall_west",
+   "mesh": "meshes/object_0001.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "perimeter_wall_east",
+   "mesh": "meshes/object_0002.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "perimeter_wall_south",
+   "mesh": "meshes/object_0003.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "perimeter_wall_north",
+   "mesh": "meshes/object_0004.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "perimeter_corner_pier_sw",
+   "mesh": "meshes/object_0005.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "perimeter_corner_pier_nw",
+   "mesh": "meshes/object_0006.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "perimeter_corner_pier_se",
+   "mesh": "meshes/object_0007.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "perimeter_corner_pier_ne",
+   "mesh": "meshes/object_0008.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "perimeter_wall_coping",
+   "mesh": "meshes/object_0009.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.27,
+    0.28,
+    0.3,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "start_wall_sign",
+   "mesh": "meshes/object_0010.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.12,
+    0.66,
+    0.22,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "goal_wall_sign",
+   "mesh": "meshes/object_0011.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.1,
+    0.34,
+    0.86,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "start_wall_sign_arrow",
+   "mesh": "meshes/object_0012.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.95,
+    0.95,
+    0.94,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "end_wall_sign_screws",
+   "mesh": "meshes/object_0013.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "traffic_cone_1",
+   "mesh": "meshes/object_0014.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.58,
+    0.59,
+    0.61,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "traffic_cone_1_bands",
+   "mesh": "meshes/object_0015.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.97,
+    0.97,
+    0.97,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "traffic_cone_2",
+   "mesh": "meshes/object_0016.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.58,
+    0.59,
+    0.61,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "traffic_cone_2_bands",
+   "mesh": "meshes/object_0017.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.97,
+    0.97,
+    0.97,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "traffic_cone_3",
+   "mesh": "meshes/object_0018.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.58,
+    0.59,
+    0.61,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "traffic_cone_3_bands",
+   "mesh": "meshes/object_0019.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.97,
+    0.97,
+    0.97,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "traffic_cone_4",
+   "mesh": "meshes/object_0020.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.58,
+    0.59,
+    0.61,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "traffic_cone_4_bands",
+   "mesh": "meshes/object_0021.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.97,
+    0.97,
+    0.97,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "low_box_1",
+   "mesh": "meshes/object_0022.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.7,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.5,
+    0.51,
+    0.53,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "low_box_2",
+   "mesh": "meshes/object_0023.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.7,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.93,
+    0.93,
+    0.92,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "cross_wall_west",
+   "mesh": "meshes/object_0024.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "cross_wall_east",
+   "mesh": "meshes/object_0025.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "cross_wall_coping",
+   "mesh": "meshes/object_0026.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.8,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.27,
+    0.28,
+    0.3,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "cross_wall_jamb_guards",
+   "mesh": "meshes/object_0027.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.22,
+    0.23,
+    0.25,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "control_cabinet",
+   "mesh": "meshes/object_0028.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.62,
+    0.64,
+    0.66,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "control_signal_mast",
+   "mesh": "meshes/object_0029.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.22,
+    0.23,
+    0.25,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "control_signal_green",
+   "mesh": "meshes/object_0030.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.12,
+    0.66,
+    0.22,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "control_signal_amber",
+   "mesh": "meshes/object_0031.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.84,
+    0.05,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "control_signal_red",
+   "mesh": "meshes/object_0032.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.85,
+    0.08,
+    0.06,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "estop_pedestal",
+   "mesh": "meshes/object_0033.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.22,
+    0.23,
+    0.25,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "estop_enclosure",
+   "mesh": "meshes/object_0034.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.84,
+    0.05,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "estop_button",
+   "mesh": "meshes/object_0035.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.85,
+    0.08,
+    0.06,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "turnstile_post",
+   "mesh": "meshes/object_0036.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "turnstile_rotor",
+   "mesh": "meshes/object_0037.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0037.urdf",
+    "origin": [
+     0.0,
+     -7.15,
+     0.3
+    ],
+    "motion": "hinge",
+    "mass": 11.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "spin",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.5,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "cart_a_slow",
+   "mesh": "meshes/object_0038.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0038.urdf",
+    "origin": [
+     -3.0,
+     -5.1000000000000005,
+     0.25
+    ],
+    "motion": "kinematic",
+    "mass": 45.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "patrol",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [
+      [
+       -3.0,
+       -5.1000000000000005,
+       0.25
+      ],
+      [
+       0.95,
+       -5.1000000000000005,
+       0.25
+      ]
+     ],
+     "speed_m_s": 0.4,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "cart_b_fast",
+   "mesh": "meshes/object_0039.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0039.urdf",
+    "origin": [
+     0.95,
+     -3.500000000000001,
+     0.25
+    ],
+    "motion": "kinematic",
+    "mass": 45.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "patrol",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [
+      [
+       0.95,
+       -3.500000000000001,
+       0.25
+      ],
+      [
+       -2.8,
+       -3.500000000000001,
+       0.25
+      ]
+     ],
+     "speed_m_s": 0.7,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "cart_c_diagonal",
+   "mesh": "meshes/object_0040.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0040.urdf",
+    "origin": [
+     0.95,
+     -1.1828639658622717,
+     0.25
+    ],
+    "motion": "kinematic",
+    "mass": 45.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "patrol",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [
+      [
+       0.95,
+       -1.1828639658622717,
+       0.25
+      ],
+      [
+       -2.5999999999999996,
+       -1.8328639658622716,
+       0.25
+      ]
+     ],
+     "speed_m_s": 0.5,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "sweeper_post",
+   "mesh": "meshes/object_0041.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "sweeper_arm",
+   "mesh": "meshes/object_0042.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0042.urdf",
+    "origin": [
+     0.0,
+     1.4342720682754577,
+     0.3
+    ],
+    "motion": "hinge",
+    "mass": 21.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "spin",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.4,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "gate_track",
+   "mesh": "meshes/object_0043.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "slide_gate_panel",
+   "mesh": "meshes/object_0044.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0044.urdf",
+    "origin": [
+     -2.05,
+     3.764272068275458,
+     0.43000000000000005
+    ],
+    "motion": "slide",
+    "mass": 34.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -1.02,
+     1.02
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 1.0,
+     "period_s": 6.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "slide_gate_panel_east",
+   "mesh": "meshes/object_0045.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0045.urdf",
+    "origin": [
+     2.05,
+     3.764272068275458,
+     0.43000000000000005
+    ],
+    "motion": "slide",
+    "mass": 34.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -1.02,
+     1.02
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 1.0,
+     "period_s": 6.0,
+     "phase_s": 3.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "pendulum_gantry_frame",
+   "mesh": "meshes/object_0046.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "pendulum_block",
+   "mesh": "meshes/object_0047.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0047.urdf",
+    "origin": [
+     0.0,
+     5.229272068275458,
+     2.6
+    ],
+    "motion": "hinge",
+    "mass": 69.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -0.85,
+     0.85
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 0.8,
+     "period_s": 4.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "pendulum_block_2",
+   "mesh": "meshes/object_0048.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0048.urdf",
+    "origin": [
+     0.0,
+     5.729272068275458,
+     2.6
+    ],
+    "motion": "hinge",
+    "mass": 69.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -0.85,
+     0.85
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 0.8,
+     "period_s": 4.0,
+     "phase_s": 2.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "floor_bar_pedestal",
+   "mesh": "meshes/object_0049.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "floor_sweep_bar",
+   "mesh": "meshes/object_0050.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0050.urdf",
+    "origin": [
+     1.2,
+     7.3792720682754585,
+     0.068
+    ],
+    "motion": "hinge",
+    "mass": 7.6,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -0.28,
+     0.28
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 0.25,
+     "period_s": 3.2,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "forklift_patrol",
+   "mesh": "meshes/object_0051.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0051.urdf",
+    "origin": [
+     3.0,
+     2.05,
+     0.4
+    ],
+    "motion": "kinematic",
+    "mass": 300.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": null,
+    "drive": {
+     "kind": "patrol",
+     "amplitude": 0.0,
+     "period_s": 0.0,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [
+      [
+       3.0,
+       2.05,
+       0.4
+      ],
+      [
+       4.38,
+       2.05,
+       0.4
+      ],
+      [
+       4.38,
+       -5.0,
+       0.4
+      ],
+      [
+       3.0,
+       -5.0,
+       0.4
+      ]
+     ],
+     "speed_m_s": 0.4,
+     "loop": "wrap",
+     "face_travel": true
+    }
+   }
+  },
+  {
+   "name": "flag_pole_west_base",
+   "mesh": "meshes/object_0052.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "flag_pole_west",
+   "mesh": "meshes/object_0053.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0053.urdf",
+    "origin": [
+     -3.4,
+     7.3792720682754585,
+     0.18
+    ],
+    "motion": "hinge",
+    "mass": 4.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -0.1,
+     0.1
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 0.06,
+     "period_s": 2.6,
+     "phase_s": 0.0,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "flag_pole_east_base",
+   "mesh": "meshes/object_0054.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.52,
+    0.54,
+    0.57,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "flag_pole_east",
+   "mesh": "meshes/object_0055.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.6,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": {
+    "urdf": "meshes/object_0055.urdf",
+    "origin": [
+     3.4,
+     7.3792720682754585,
+     0.18
+    ],
+    "motion": "hinge",
+    "mass": 4.0,
+    "damping": 0.0,
+    "frictionloss": 0.0,
+    "limits": [
+     -0.1,
+     0.1
+    ],
+    "drive": {
+     "kind": "oscillate",
+     "amplitude": 0.06,
+     "period_s": 3.1,
+     "phase_s": 0.7,
+     "rate_rad_s": 0.0,
+     "waypoints": [],
+     "speed_m_s": 0.0,
+     "loop": "cycle",
+     "face_travel": false
+    }
+   }
+  },
+  {
+   "name": "turnstile_drive_unit",
+   "mesh": "meshes/object_0056.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "sweeper_drive_unit",
+   "mesh": "meshes/object_0057.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "gate_operator_housing_west",
+   "mesh": "meshes/object_0058.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "operator_warning_lamp_west",
+   "mesh": "meshes/object_0059.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.84,
+    0.05,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "gate_operator_housing_east",
+   "mesh": "meshes/object_0060.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "operator_warning_lamp_east",
+   "mesh": "meshes/object_0061.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.84,
+    0.05,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "pendulum_drive_unit",
+   "mesh": "meshes/object_0062.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "pendulum_drive_unit_2",
+   "mesh": "meshes/object_0063.obj",
+   "collision": [],
+   "collidable": true,
+   "friction": 0.5,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.4,
+    0.42,
+    0.45,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "pad_symbols_marking",
+   "mesh": "meshes/object_0064.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.95,
+    0.95,
+    0.94,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "zone_numerals_marking",
+   "mesh": "meshes/object_0065.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.95,
+    0.95,
+    0.94,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "hazard_stripes_yellow",
+   "mesh": "meshes/object_0066.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.8,
+    0.0,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "hazard_stripes_black",
+   "mesh": "meshes/object_0067.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.07,
+    0.07,
+    0.08,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "start_pad_marking",
+   "mesh": "meshes/object_0068.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.12,
+    0.66,
+    0.22,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "goal_pad_marking",
+   "mesh": "meshes/object_0069.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.1,
+    0.34,
+    0.86,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null
+  },
+  {
+   "name": "centre_lane_marking",
+   "mesh": "meshes/object_0070.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    1.0,
+    0.84,
+    0.05,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  },
+  {
+   "name": "slab_saw_cut_joints",
+   "mesh": "meshes/object_0071.obj",
+   "collision": [],
+   "collidable": false,
+   "friction": 0.9,
+   "rolling_friction": 0.0,
+   "torsional_friction": 0.0,
+   "restitution": 0.0,
+   "color": [
+    0.56,
+    0.56,
+    0.55,
+    1.0
+   ],
+   "heightfield": null,
+   "body": null,
+   "decor": true
+  }
+ ],
+ "spawn_yaw": 1.5707963,
+ "spawn_note": "Fallback only: safe for a Go2 in a standing pose (needs 0.29-0.33); straight legs need 0.46. run_pybullet.py --robot / nova_yard place_robot() puts any robot in any pose on the floor."
+}

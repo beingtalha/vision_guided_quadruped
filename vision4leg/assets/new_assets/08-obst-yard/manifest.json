@@ -1,0 +1,2135 @@
+{
+  "acceptance_engine": "mujoco",
+  "engines": [
+    {
+      "detail": "Built and motion-tested here; the acceptance engine.",
+      "engine": "mujoco",
+      "label": "MuJoCo",
+      "robot_included": false,
+      "status": "tested_here"
+    },
+    {
+      "detail": "Loaded and motion-checked here as a compatibility opinion.",
+      "engine": "pybullet",
+      "label": "PyBullet",
+      "robot_included": false,
+      "status": "checked_here"
+    },
+    {
+      "detail": "Files exported; this engine was not run here.",
+      "engine": "isaac_sim",
+      "label": "Isaac Sim",
+      "robot_included": false,
+      "status": "exported_only"
+    },
+    {
+      "detail": "Files exported; this engine was not run here.",
+      "engine": "gazebo",
+      "label": "Gazebo",
+      "robot_included": false,
+      "status": "exported_only"
+    }
+  ],
+  "entrypoint": "environment.xml",
+  "entrypoints": {
+    "gazebo": "world.sdf",
+    "isaac_sim": "environment.usda",
+    "mujoco": "environment.xml",
+    "pybullet": "run_pybullet.py"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "973b725bf8b270b42409f893f4b463d99544730c433943a52969e6e2c65bc790"
+    },
+    {
+      "path": "build_configuration.json",
+      "sha256": "7d5276c09a46634456fb0e252210c837f98fc80524b09ba354a8202347dd16d8"
+    },
+    {
+      "path": "environment.usda",
+      "sha256": "6cb2ff07525e7b5760fd5f8fd9a6f0014064d86c081bbc4de0e1e5e3e7f24507"
+    },
+    {
+      "path": "environment.xml",
+      "sha256": "e551dfac12bf46e6d41eba20e251cfc539d5258aab31bb7a35ebdaeb0121ce3f"
+    },
+    {
+      "path": "meshes/object_0000.obj",
+      "sha256": "819d7c4a8d2298456bd7091a0d76331269bed304a81ddaed00c4757377d892c7"
+    },
+    {
+      "path": "meshes/object_0001.obj",
+      "sha256": "ae65f488245a5e36e0b78acee0bbf9ae1b3c509427d601d322882d614c917fe4"
+    },
+    {
+      "path": "meshes/object_0001_auto_00.obj",
+      "sha256": "b94d89ec15f055f2866891cbbd8cf4ba828c3dc68c5dd1af97839ffcdbc235b9"
+    },
+    {
+      "path": "meshes/object_0001_auto_01.obj",
+      "sha256": "2ea7c2884781c6658a7687f44071f3d8e420e51d9968054612b1624762616061"
+    },
+    {
+      "path": "meshes/object_0001_auto_02.obj",
+      "sha256": "3cf9f91641ff82852e6ca8048f4667872ff83e5b0096c1fbc1484695b66463ec"
+    },
+    {
+      "path": "meshes/object_0001_auto_03.obj",
+      "sha256": "df6b2f49f50db13fc1516cddd596c1f7789c01cc4c3eb13ff082721de5600427"
+    },
+    {
+      "path": "meshes/object_0001_auto_04.obj",
+      "sha256": "113a89f139a6dae6329395485ebdbe322d3bb80568f1a5b024ff4abb26b9032a"
+    },
+    {
+      "path": "meshes/object_0001_auto_05.obj",
+      "sha256": "316874b8e12c8211aad38269515a4667b3b0ec2cd8c55a02b573564ca651440c"
+    },
+    {
+      "path": "meshes/object_0001_auto_06.obj",
+      "sha256": "2c57b73790e9f43c842d8a4cf44badfbfc03c452078522bacb38676a7b4c36da"
+    },
+    {
+      "path": "meshes/object_0001_auto_07.obj",
+      "sha256": "501c20499092d9a7de56cdb98ad6b82de6dc8216e99f86d672b2622e574358ba"
+    },
+    {
+      "path": "meshes/object_0001_auto_08.obj",
+      "sha256": "32a3f00c443de1208069031fcf31343d6c24ff2aadfb6269f4e39c2414bca6ca"
+    },
+    {
+      "path": "meshes/object_0001_auto_09.obj",
+      "sha256": "7bdd0bae8c7509e3a02346ba4b82d2dec36ac75fe165e824712180b3d2ba52b2"
+    },
+    {
+      "path": "meshes/object_0001_auto_10.obj",
+      "sha256": "4c3fe99de509d84b2bff8d1cfa4b31d7e96089c7b27511e4f38a8a391042b6ed"
+    },
+    {
+      "path": "meshes/object_0001_auto_11.obj",
+      "sha256": "ea1c55895b2c21640c6318f5da63cf07201f73bb63620c4e44be056a17fd59f2"
+    },
+    {
+      "path": "meshes/object_0001_auto_12.obj",
+      "sha256": "b77ac4afdc771660a75e2bfd5a84203a46da3bbdaca5b6e0ee65d69aba62e82a"
+    },
+    {
+      "path": "meshes/object_0001_auto_13.obj",
+      "sha256": "f284e0f41dde9ebed66ccaf7a058ac008aba14a0ece5d4828cda100974e37cfd"
+    },
+    {
+      "path": "meshes/object_0002.obj",
+      "sha256": "1ebe66e1efd62bfb8b5f3e95dc21559319fa40428c8877de5f7861663ba9aa2e"
+    },
+    {
+      "path": "meshes/object_0002_auto_00.obj",
+      "sha256": "664c8f3aab392524aca5a478fbd619ac82a59cf1a54759913b83f06b7fd30d9c"
+    },
+    {
+      "path": "meshes/object_0002_auto_01.obj",
+      "sha256": "5edd614a8fba8cb7cc706c667084215a9562351c204f779faf6413c5921c4603"
+    },
+    {
+      "path": "meshes/object_0002_auto_02.obj",
+      "sha256": "09213472bda64da49d828b3f62f725ea2c70ff66333c1e27891620c8227fb228"
+    },
+    {
+      "path": "meshes/object_0002_auto_03.obj",
+      "sha256": "f6c7e1491817a0e4bf55903a17d750765716ef44887f94a55a1b5910c3405c2c"
+    },
+    {
+      "path": "meshes/object_0002_auto_04.obj",
+      "sha256": "bb2bdf1d9c4e41f30aea50260ad50433c7fa9256bcf29179ef9c6f6f28dd9213"
+    },
+    {
+      "path": "meshes/object_0002_auto_05.obj",
+      "sha256": "b2c8e6da7c67bd47e265317dc214e83193a6896ecdd6fe649f043200a1c8646a"
+    },
+    {
+      "path": "meshes/object_0002_auto_06.obj",
+      "sha256": "ddc19fecf7baf5b797487d85ca2971dd45f3b7630998b2f37d5814d4ae5fafe1"
+    },
+    {
+      "path": "meshes/object_0002_auto_07.obj",
+      "sha256": "11047e992c19fd9952a2d6934233a5080df7c36e45d519b2096ea09eaab6c622"
+    },
+    {
+      "path": "meshes/object_0002_auto_08.obj",
+      "sha256": "5f640bd7af8f87ae037f45daab0c63b68a7f0011858391cf5329d034d74f1b1c"
+    },
+    {
+      "path": "meshes/object_0002_auto_09.obj",
+      "sha256": "e7c0bb4cca213b0f7afd6f7c69eaf778b8d92e232c8d375e4544250ec4744b80"
+    },
+    {
+      "path": "meshes/object_0002_auto_10.obj",
+      "sha256": "e3c22c46c75382d76937ea04c66c16f2436e6e4aa26fb52ab20ad135c4018764"
+    },
+    {
+      "path": "meshes/object_0002_auto_11.obj",
+      "sha256": "6eff0f81c2c39c996f5f2b4c59e09bb5278320304f91959b417ad927eebab82e"
+    },
+    {
+      "path": "meshes/object_0002_auto_12.obj",
+      "sha256": "80c3d554a8843df20e95a3423f34a764f991143810625563e3c08490771434db"
+    },
+    {
+      "path": "meshes/object_0002_auto_13.obj",
+      "sha256": "be4d581881383c8a0350f732a5805db0e0f406f3f7bca0428dbcee6fab1e864a"
+    },
+    {
+      "path": "meshes/object_0003.obj",
+      "sha256": "29715a24609d6b817c1f3f50c28330017433b258a29950beeabc1274cfff1035"
+    },
+    {
+      "path": "meshes/object_0003_auto_00.obj",
+      "sha256": "387ddacd00f2d42f35ee5c57c2445d9f78a2d7f1fabdd40e4a1ad1e81845b432"
+    },
+    {
+      "path": "meshes/object_0003_auto_01.obj",
+      "sha256": "fc2e1f11f7fc41bf32c4f202efd54571f7b4e3dad5ca9d09884b40dfaed75c54"
+    },
+    {
+      "path": "meshes/object_0003_auto_02.obj",
+      "sha256": "3ba09f318ab2d9d2ee2a06fce364fd8019e6c157a12241fcc4bcf859dff1c624"
+    },
+    {
+      "path": "meshes/object_0003_auto_03.obj",
+      "sha256": "9cbe3c729f7311222a9678d2ec3097a4e62ac1fdf162a41c8be6015c785423df"
+    },
+    {
+      "path": "meshes/object_0003_auto_04.obj",
+      "sha256": "d28d832ac1590e7a0570afd8ec25e36187b5efd3fb2b7358ba9868a193d90008"
+    },
+    {
+      "path": "meshes/object_0003_auto_05.obj",
+      "sha256": "186c1a9abef22c2265c42289c910c48ef539d95bc73f578f86c67f22bb87205e"
+    },
+    {
+      "path": "meshes/object_0003_auto_06.obj",
+      "sha256": "af9618d094690163bea510985dc5aa186d609229cf10ac7623106ef1fd0771a3"
+    },
+    {
+      "path": "meshes/object_0003_auto_07.obj",
+      "sha256": "ddb6b38c602073fa7fb8af88cb5cf2d06969b6fd5c1ddf9a8a74fc0e08df8a41"
+    },
+    {
+      "path": "meshes/object_0004.obj",
+      "sha256": "e352e4ea5adb4e7f8015036eed013bbb5aa52e24106d92b486372b319a728ef7"
+    },
+    {
+      "path": "meshes/object_0004_auto_00.obj",
+      "sha256": "37f4cf14385c729aa3913d087766d4c7065a69b1ff61436cd9ed3883dd20cebb"
+    },
+    {
+      "path": "meshes/object_0004_auto_01.obj",
+      "sha256": "7c6a670a26b1619684f083e077fe63da67b97a5d5218dba655567706954cd65d"
+    },
+    {
+      "path": "meshes/object_0004_auto_02.obj",
+      "sha256": "bac70f968753145b7a46220dd4dd6ecbc26663fe622b4959a1b513ac6746fd66"
+    },
+    {
+      "path": "meshes/object_0004_auto_03.obj",
+      "sha256": "93be9bb3b9945712b86a801b5a43bf3c168f0cbd347021bd42362afcfd88c1e2"
+    },
+    {
+      "path": "meshes/object_0004_auto_04.obj",
+      "sha256": "37b4d13349fcd154177d143048fcc28a3b6a8233599a21a30533140306372cfd"
+    },
+    {
+      "path": "meshes/object_0004_auto_05.obj",
+      "sha256": "bb3a8b63b92ee29e63e53fddc540ccb2d7668dd4c2d79b181810ef255cbf33e0"
+    },
+    {
+      "path": "meshes/object_0004_auto_06.obj",
+      "sha256": "5796f57592f9fd7bfaa3e3c83e587b45f9d18b8b5621cc9d8035889cbc264a61"
+    },
+    {
+      "path": "meshes/object_0004_auto_07.obj",
+      "sha256": "6b84b47d6f4073fae6387a2d820a11801c84da6e8085bc6465858479336ef59f"
+    },
+    {
+      "path": "meshes/object_0005.obj",
+      "sha256": "bb3b0955e4f336cebc57c616f926d318743f6b5fb77e73434c6cf86e2abadfa6"
+    },
+    {
+      "path": "meshes/object_0006.obj",
+      "sha256": "c2b56be1027ad22ae65dd83049d789b9553a4b70d7f88664623e973a7b4a7f2b"
+    },
+    {
+      "path": "meshes/object_0007.obj",
+      "sha256": "681c88e7455b96c1483b9e0bf786acbfbcd2cf8c0142e49867e49700a13ccc80"
+    },
+    {
+      "path": "meshes/object_0008.obj",
+      "sha256": "128dc4888cfda222bfad2145d232e2f05510e43b33e683256a62ced540c64d60"
+    },
+    {
+      "path": "meshes/object_0009.obj",
+      "sha256": "fd0c00a6b5f33fed576120ec92df7db4ca54c7eedc8a55a0cbe84ac10a6615bf"
+    },
+    {
+      "path": "meshes/object_0009_auto_00.obj",
+      "sha256": "e6ff12101903df130b000562c78dae732e364d39d6abe269ef965724c64ea930"
+    },
+    {
+      "path": "meshes/object_0009_auto_01.obj",
+      "sha256": "8d5ffb3cd2564f5354bd634759fb7457dcd6496692a76e90cc637aa0043b12ff"
+    },
+    {
+      "path": "meshes/object_0009_auto_02.obj",
+      "sha256": "02f7333e52ee1bee472774a7766449ac98016f2de7fcc1a6ca3cbbe614eac240"
+    },
+    {
+      "path": "meshes/object_0009_auto_03.obj",
+      "sha256": "a176e1b98219f81423c0111301f7fad635f6005f85d0bcee15db8c3555a7f8af"
+    },
+    {
+      "path": "meshes/object_0009_auto_04.obj",
+      "sha256": "f8db8032c952e2311ff34f6439d3d5cc06af34b0df4413a93f80eb267ab380ca"
+    },
+    {
+      "path": "meshes/object_0009_auto_05.obj",
+      "sha256": "2d3545bf19684bec1851f81c78b45571fdccfb47d8e12af043350078393c56f2"
+    },
+    {
+      "path": "meshes/object_0009_auto_06.obj",
+      "sha256": "df9f040a7f1f262711c79a051d0976c39c0decbcbf96f1e8fd16c706ccc5817b"
+    },
+    {
+      "path": "meshes/object_0009_auto_07.obj",
+      "sha256": "c9eb04fe0d996060cdec092ecb28ae6617d16a710c5b7a21681b459401a6ae66"
+    },
+    {
+      "path": "meshes/object_0009_auto_08.obj",
+      "sha256": "87776990a9efe37a4f730b3e9618c3f0e2554d6c78a19ca4edfb22b20bb22fce"
+    },
+    {
+      "path": "meshes/object_0009_auto_09.obj",
+      "sha256": "7e6839aa6137e148cf7d90de162d7f1f91bd502fb5c24457dba38f254d36e181"
+    },
+    {
+      "path": "meshes/object_0009_auto_10.obj",
+      "sha256": "032c50d0659eebbf62e7b7d94ca10440f3741524eb751349d72a0114746bb79b"
+    },
+    {
+      "path": "meshes/object_0009_auto_11.obj",
+      "sha256": "399f534f4c4b6392cbfb5675891925af3a20ee347f9378ffd0d90399deaed72c"
+    },
+    {
+      "path": "meshes/object_0009_auto_12.obj",
+      "sha256": "87020f9bc725a7d625830ef86b5ee9cdf7e9538282633fdaf6a15f69d0102f92"
+    },
+    {
+      "path": "meshes/object_0009_auto_13.obj",
+      "sha256": "71c0980fed0a505fd7ff40f91106ed9c800c6ea7d149bc18bd734a51c9e21f49"
+    },
+    {
+      "path": "meshes/object_0009_auto_14.obj",
+      "sha256": "87b14c2d6f08b33cacd5724937d551c9a2f73b53ff3f42ab5d5ddb4fbd0dab0d"
+    },
+    {
+      "path": "meshes/object_0009_auto_15.obj",
+      "sha256": "cc9ebc4ab2dfbcd1462f1481138d0c80f17892dbba9d100026a1565c5546c94a"
+    },
+    {
+      "path": "meshes/object_0009_auto_16.obj",
+      "sha256": "d182e20d4b7bba121ff39557dbe79df511f15ff3e3068aaf74a33b66d93f0610"
+    },
+    {
+      "path": "meshes/object_0009_auto_17.obj",
+      "sha256": "2848a82557b6bf44fbe6c1508e9f278eda5abaf338a00a84d516ebe8fa5cce67"
+    },
+    {
+      "path": "meshes/object_0009_auto_18.obj",
+      "sha256": "edeae5248bcea59b5d305bc916a34f85da348d8bb127336208c6e3c0501ec412"
+    },
+    {
+      "path": "meshes/object_0009_auto_19.obj",
+      "sha256": "7a8b0f82f804675a149f329a299e1153274b2b0c40200d5560b2b8ddfd207a53"
+    },
+    {
+      "path": "meshes/object_0009_auto_20.obj",
+      "sha256": "59d9861be356f98df58d557a0f92d2af34089eb8b5136bd34933c2b04dd5e355"
+    },
+    {
+      "path": "meshes/object_0009_auto_21.obj",
+      "sha256": "3e5221072cefa55001e80c56727d57caddb419e1f3d85c074802ea97e93a02d1"
+    },
+    {
+      "path": "meshes/object_0009_auto_22.obj",
+      "sha256": "58ca8d50aa441269d1c7fb9d009321ff06f4b2a7e860c6e9dcc723ff5b343bb2"
+    },
+    {
+      "path": "meshes/object_0009_auto_23.obj",
+      "sha256": "fdd6ee081790f09e4f92f6f0b307d92e62ac9976dfd3f998a25fc937b0dc0f63"
+    },
+    {
+      "path": "meshes/object_0010.obj",
+      "sha256": "cbd2cf9fb14486acc99964e3d9702e26d0f7d8a415c1b1d896c8f5c403a77665"
+    },
+    {
+      "path": "meshes/object_0011.obj",
+      "sha256": "3aa201578964fca781b5e8fc94b5e12634c7cd299ab10476d5ad29e11431c614"
+    },
+    {
+      "path": "meshes/object_0012.obj",
+      "sha256": "9dc2552eebc7bd82c9ed05cf260ec616c830ec70f65db43a10ac33d2139c527e"
+    },
+    {
+      "path": "meshes/object_0013.obj",
+      "sha256": "a3bee363460b6c3f56df3f4afdac928486b15fffae6735e7168d6b40d245eca0"
+    },
+    {
+      "path": "meshes/object_0013_auto_00.obj",
+      "sha256": "4b55efcc0adb8422a54f523c78b5f0287ec4460db858bda48a717105fc1851ae"
+    },
+    {
+      "path": "meshes/object_0013_auto_01.obj",
+      "sha256": "aa7fb6ed7042ce34854c4e303b46282f99b3653c56f4f7bfdc079baf05bccbf3"
+    },
+    {
+      "path": "meshes/object_0013_auto_02.obj",
+      "sha256": "079c5fb1059e4ebdacef27783f05fe82b6937b02baef5fdfb109f5f9ae5f9cb3"
+    },
+    {
+      "path": "meshes/object_0013_auto_03.obj",
+      "sha256": "08c8b985d6d600225e985303a03fa5438ed7b4e500ffcdb9d26429ebe23b8ee7"
+    },
+    {
+      "path": "meshes/object_0013_auto_04.obj",
+      "sha256": "4beab50cee86af0dfc70c6b4b5ed954146bf91306c6f441819909041c64195dc"
+    },
+    {
+      "path": "meshes/object_0013_auto_05.obj",
+      "sha256": "efa6e97baf984f1e3ec27bb4dd0acbf1f57969a0b732bb97b864f7310e84fba3"
+    },
+    {
+      "path": "meshes/object_0013_auto_06.obj",
+      "sha256": "cd0f56bbe6be572afdce257d1f0eff4c9809a605219d5030560323e7ca692287"
+    },
+    {
+      "path": "meshes/object_0013_auto_07.obj",
+      "sha256": "9624dc88c9d9b151f7e3ee9d287767f28ad25430ed10f2f37d490dd71bc71373"
+    },
+    {
+      "path": "meshes/object_0014.obj",
+      "sha256": "c5eac33e5180414a316c14195f75f81bd221ffab7f34d68ef9a381e09e321b08"
+    },
+    {
+      "path": "meshes/object_0014_auto_00.obj",
+      "sha256": "7b7c2d48f78ca2dce558756450409955288488492872dfa41b0c9d13a762c3db"
+    },
+    {
+      "path": "meshes/object_0014_auto_01.obj",
+      "sha256": "c9632fd62d8936376058a047804fbde5a76a58814aa185719be8f7c629027c94"
+    },
+    {
+      "path": "meshes/object_0014_auto_02.obj",
+      "sha256": "957fcbc907649152f1edc7ed718a18bd8734211ee3d056324807baea975f8d22"
+    },
+    {
+      "path": "meshes/object_0015.obj",
+      "sha256": "29538a1aea491b83d74d11905a253f0ba6ac35d7c9280c82ae9409f9e9d1091a"
+    },
+    {
+      "path": "meshes/object_0016.obj",
+      "sha256": "3c3a318d1a633dffb7796a4d42f0d61deec69165b5741eb5d6df7fcb499ed369"
+    },
+    {
+      "path": "meshes/object_0016_auto_00.obj",
+      "sha256": "e684299009f5c44765b5e47087636c581b926310a848e1a0280b5cadb5f2911d"
+    },
+    {
+      "path": "meshes/object_0016_auto_01.obj",
+      "sha256": "e776166f7a6654431f9690111e59498611a49421ee1c5e7e8e78d54cdb251c24"
+    },
+    {
+      "path": "meshes/object_0016_auto_02.obj",
+      "sha256": "aa9a4dfa852b756a5227a501c1789dfb105cf83bc9338b34c2ee75c2dc73f683"
+    },
+    {
+      "path": "meshes/object_0017.obj",
+      "sha256": "e0bfcaae0cca4a9361eea02e7281aca89fb2abd173c39ff4de86a0c3857b1444"
+    },
+    {
+      "path": "meshes/object_0018.obj",
+      "sha256": "09a86fa2367a1ce4e78b313121ab1d33832a9b2cc57253e9fc36cd4ef61cdad8"
+    },
+    {
+      "path": "meshes/object_0018_auto_00.obj",
+      "sha256": "f67095dd3892966822381648bd5d44efcea878aa7baa308010c1a381189e3f4e"
+    },
+    {
+      "path": "meshes/object_0018_auto_01.obj",
+      "sha256": "b89e2e86b8929676a0fd2c5d49d71fc77e2cd86d4edbaddd7a60ed21be306b62"
+    },
+    {
+      "path": "meshes/object_0018_auto_02.obj",
+      "sha256": "12928f383088abf6f1981e6b17f2b8cb7b60ebb0a3ab3e21b1dff3229e839be6"
+    },
+    {
+      "path": "meshes/object_0019.obj",
+      "sha256": "2abb181b8954cefc5f8af1a11c56ee48e55dd4948e67a5fe0958ae0a068a07a9"
+    },
+    {
+      "path": "meshes/object_0020.obj",
+      "sha256": "0897a363259666228f832e19210b8863b144702730adc94b1c9e8772a39832e5"
+    },
+    {
+      "path": "meshes/object_0020_auto_00.obj",
+      "sha256": "cf4333d03e4739d8dba54e99108f7900e7450c371d0d9338d99a0c562a29128b"
+    },
+    {
+      "path": "meshes/object_0020_auto_01.obj",
+      "sha256": "683e22bae4f3ce2b0223dfbfd74963766fd3a915844c517273d57799fe7f763f"
+    },
+    {
+      "path": "meshes/object_0020_auto_02.obj",
+      "sha256": "db83f4cc04952423c6d84b9d567d5ba4e51b3c62d3edebb3e3073ca99eae707e"
+    },
+    {
+      "path": "meshes/object_0021.obj",
+      "sha256": "cc91c517772a047defb739fbf5abfff27ba59504900a2be2c9b080a8c1f51587"
+    },
+    {
+      "path": "meshes/object_0022.obj",
+      "sha256": "4c3cf0377c27a6f49fb4664447f071e676c59051df585c626551920716b3344e"
+    },
+    {
+      "path": "meshes/object_0022_auto_00.obj",
+      "sha256": "c9c14c818527d09277c6010976beab2ad8aaf5209798a2d16bb6ba3222f32627"
+    },
+    {
+      "path": "meshes/object_0022_auto_01.obj",
+      "sha256": "4a15677674b77c61cb1066886589f0caf96943cb9b50d46d898b30142850d61e"
+    },
+    {
+      "path": "meshes/object_0022_auto_02.obj",
+      "sha256": "617e97a1687f75287e0a2fc3cdb31f7bbb49c272bcd5ef762946885756ec97c1"
+    },
+    {
+      "path": "meshes/object_0022_auto_03.obj",
+      "sha256": "317c354ccbeb4bb9583580394036a0dff9cfe3ae304efb79f13341269c6edd2c"
+    },
+    {
+      "path": "meshes/object_0022_auto_04.obj",
+      "sha256": "4831d82920cb785b56d4fb5d9ce0441a31eb0fe799bdf4012a63c3320e7e5ce4"
+    },
+    {
+      "path": "meshes/object_0023.obj",
+      "sha256": "9b728ead48dbeaecd1c0476d0cff1a3b35f0995a4dc9851afdddbaafb1f9bd20"
+    },
+    {
+      "path": "meshes/object_0023_auto_00.obj",
+      "sha256": "36a5880a3b3984c9e88ca624996a2e23120e3caec1044c02d22b6e10613d4181"
+    },
+    {
+      "path": "meshes/object_0023_auto_01.obj",
+      "sha256": "e92deaf8a0f207945fb24db885dce32aeac680fe7b56811bc49271b100ff0533"
+    },
+    {
+      "path": "meshes/object_0023_auto_02.obj",
+      "sha256": "050202555fa332d27312e909a22da50f9d8ef1010359cb0d6a305109863c7d40"
+    },
+    {
+      "path": "meshes/object_0023_auto_03.obj",
+      "sha256": "d39729ba9bed96254c5ada7a209117811905183dfa2eba0fc2afad2a80983c44"
+    },
+    {
+      "path": "meshes/object_0023_auto_04.obj",
+      "sha256": "696edfc1a7e65d2acf0622fe8cfcf46c24d3ce9858fe2c90afdc773ed0d4ec15"
+    },
+    {
+      "path": "meshes/object_0024.obj",
+      "sha256": "8896844243ac25645d969014e405d6754253cd75084614d29c2bf7f11d003a82"
+    },
+    {
+      "path": "meshes/object_0025.obj",
+      "sha256": "ce5533fff5a422d829ed5fdc01a83f519619767e9ade16e0425fe3d25f6a0745"
+    },
+    {
+      "path": "meshes/object_0026.obj",
+      "sha256": "936fda98905de73312a4543adf2ce7a9b7a8173dfe91af116654ef53dd7b7a9a"
+    },
+    {
+      "path": "meshes/object_0026_auto_00.obj",
+      "sha256": "0159b2c19fbf369e853b31c811af4268a62bece5edcf99febddef44678d2866f"
+    },
+    {
+      "path": "meshes/object_0026_auto_01.obj",
+      "sha256": "5f53e356dd0b3f6cac0075a61f40f6ab4d1406e8a82a6c6e63f9ef90eb878200"
+    },
+    {
+      "path": "meshes/object_0027.obj",
+      "sha256": "a9bf7dc78cefc747be129531f1d020a2a2dca8c3ce4ac7e97b0e04173d7f409c"
+    },
+    {
+      "path": "meshes/object_0027_auto_00.obj",
+      "sha256": "c15e4c7ccd79cad54ed514a9969daa60631ed386144ad2caa1d999ff2e60a90e"
+    },
+    {
+      "path": "meshes/object_0027_auto_01.obj",
+      "sha256": "e403b8140472144412d4744a35998a5ca5f8e2fc0eebe8210e40e1749b0d88a7"
+    },
+    {
+      "path": "meshes/object_0027_auto_02.obj",
+      "sha256": "e8d72d63a91d47dbf7d67d509c8b3f58bb9a9e5866eae108f8ee07336cd8c5c3"
+    },
+    {
+      "path": "meshes/object_0027_auto_03.obj",
+      "sha256": "99ddd912de0fd876b562f068d9f540402207de37dc3f0e0a7e21560b678f7e8e"
+    },
+    {
+      "path": "meshes/object_0027_auto_04.obj",
+      "sha256": "7f98bbe0886a008a22b04d463a9c237602867ec7ee48c5d69649e3a7af0f31cb"
+    },
+    {
+      "path": "meshes/object_0027_auto_05.obj",
+      "sha256": "50bc9feb875d90a6c357728a56ad87a20b5539598376ee43e639cfa9ae991f92"
+    },
+    {
+      "path": "meshes/object_0027_auto_06.obj",
+      "sha256": "512507d980771f99cbc979814b48939592d3db0615c5f16d8026604e97c5d464"
+    },
+    {
+      "path": "meshes/object_0027_auto_07.obj",
+      "sha256": "bada41ff740620f0316eba08e9e7ddca6f387a4d4a871a7fc251f2bee79320e7"
+    },
+    {
+      "path": "meshes/object_0028.obj",
+      "sha256": "ce91538f4f627043e89f1cc1fb44be4f717a474b16c89192ec75b6e2926f2815"
+    },
+    {
+      "path": "meshes/object_0028_auto_00.obj",
+      "sha256": "cbdcb480b835ebfd212feab7da6f20a775eb203e10ed5b9aacde995ace935d58"
+    },
+    {
+      "path": "meshes/object_0028_auto_01.obj",
+      "sha256": "7a3b8b5fae44a1c7cec713efcc1a07f6a559733b9e62994b8e3f27cf0803cfa3"
+    },
+    {
+      "path": "meshes/object_0028_auto_02.obj",
+      "sha256": "4b3db2b4f71987f8ffcdc86aa67727aaced1fd6fcf86dfb4e3283de4138f123e"
+    },
+    {
+      "path": "meshes/object_0028_auto_03.obj",
+      "sha256": "4de72a6d83d04a7875563e9962a9eef0aa7730d61fef06549f264251bd0f5e61"
+    },
+    {
+      "path": "meshes/object_0029.obj",
+      "sha256": "7d4c0a3ab8c0377bc5327eb0eed4464cb07ae98e593bf7e57d7e54de5f3699f2"
+    },
+    {
+      "path": "meshes/object_0030.obj",
+      "sha256": "e9f702d264c4067d34d37dd4d708fb45f9f2d3d4d875ace067c7e5deabe689c4"
+    },
+    {
+      "path": "meshes/object_0031.obj",
+      "sha256": "d4ffc0e26e9e3cb9dac8d229a814e5dabc504ac90baa98a3207afdb861a5d032"
+    },
+    {
+      "path": "meshes/object_0032.obj",
+      "sha256": "2411e2f24e0969c94abd64c86f595afccdfc36c98721c8aa21b2981e0254da1a"
+    },
+    {
+      "path": "meshes/object_0033.obj",
+      "sha256": "af8a22904aa8630e6be79660ec1710f2f7cb545f4cb42674472027084e9bc582"
+    },
+    {
+      "path": "meshes/object_0033_auto_00.obj",
+      "sha256": "ef6342576a80d34f49e78a12ab01d49e9dcea8dffdf94a0c46bdfc0c66c737eb"
+    },
+    {
+      "path": "meshes/object_0033_auto_01.obj",
+      "sha256": "ea23c24643d74b11543a62f2e929e4a0d7b70e53e91efe50ba49f880f5c9cfa7"
+    },
+    {
+      "path": "meshes/object_0033_auto_02.obj",
+      "sha256": "e229c4e1c4cc65c9a253e269e3e0e73e594443fbcb79d3e05bd9453e18cf1ca5"
+    },
+    {
+      "path": "meshes/object_0033_auto_03.obj",
+      "sha256": "4b5725e8ea70d294cb925bfda241b46fc60420b0975b958f1cb71bacc73d4acf"
+    },
+    {
+      "path": "meshes/object_0033_auto_04.obj",
+      "sha256": "1c0b4a0aac06cb270f1b04ef481503614d0d71d088f276a86a3096a41906219d"
+    },
+    {
+      "path": "meshes/object_0033_auto_05.obj",
+      "sha256": "fc5cb174b099f2ad3c71105dec8304eafdde171edd99d352966713c02998a2fb"
+    },
+    {
+      "path": "meshes/object_0033_auto_06.obj",
+      "sha256": "11f8bc82bc6a2ac6209369336e4b4ffead8c2f101f195da3e07a847f75ca539d"
+    },
+    {
+      "path": "meshes/object_0033_auto_07.obj",
+      "sha256": "31524b97e9840e15b3853ee20a1c4f0094bfda7eaeeff07ca621393e49c23803"
+    },
+    {
+      "path": "meshes/object_0033_auto_08.obj",
+      "sha256": "6e442994506dc18ae8d2a3776873b5ef46e46b73e24053e1d13cb71f77b8a8a4"
+    },
+    {
+      "path": "meshes/object_0033_auto_09.obj",
+      "sha256": "97f306a93402b0ec959dbcf00d64b0a623ce1d7c64883c61b642357f659e9486"
+    },
+    {
+      "path": "meshes/object_0034.obj",
+      "sha256": "aaef9d6d3eb03e83a6d25025dc7b0d6ee5f59752ac72b2fcf60cc358211be2d2"
+    },
+    {
+      "path": "meshes/object_0035.obj",
+      "sha256": "58e86ade702d41962bb7f01914261c3982eb2ecf4be906ec3dfebeedc852c245"
+    },
+    {
+      "path": "meshes/object_0035_auto_00.obj",
+      "sha256": "5926efa95ce6b7cc46e4e00ead27e8d27635c7fcc4a60adf4090e8cddbf2af05"
+    },
+    {
+      "path": "meshes/object_0035_auto_01.obj",
+      "sha256": "f91f30b203a9f6f80b9f214f8b5856fafb96959c4c6a0fbdd9b7f835ec9eb4ae"
+    },
+    {
+      "path": "meshes/object_0036.obj",
+      "sha256": "0fec89b6f9d544fe121bdfe04e244deadd2821853a57ff9a52dadd94b0d9dfb9"
+    },
+    {
+      "path": "meshes/object_0036_auto_00.obj",
+      "sha256": "017de9a802328087769fd398d8e39611ab06dbe9552b045c236683e9caf4287a"
+    },
+    {
+      "path": "meshes/object_0036_auto_01.obj",
+      "sha256": "efb77c9b3e1269e00ef64763c637f40f6b15cffef6cd1e3644786b92bab0b6cb"
+    },
+    {
+      "path": "meshes/object_0036_auto_02.obj",
+      "sha256": "4101dd5e3fc34a48fba19d7dd38f14e533d3f4d9795f8da1541f191ad4a1fb15"
+    },
+    {
+      "path": "meshes/object_0036_auto_03.obj",
+      "sha256": "560a0e390a6ab4aad5204aacbf80ddfc03287fa2188b9792d67babace260db4a"
+    },
+    {
+      "path": "meshes/object_0036_auto_04.obj",
+      "sha256": "5ec9164b1e743943841cdc34101ea9ffa638f15d509f333df1f16709e3ed2121"
+    },
+    {
+      "path": "meshes/object_0036_auto_05.obj",
+      "sha256": "700912f8d5f64a5578ce61c3be7109e46238306e10d193045c2b998f3d5bb367"
+    },
+    {
+      "path": "meshes/object_0036_auto_06.obj",
+      "sha256": "945d9f7fef688633eae4e87bce646fbc151e3ddbdc82958a78069b734f911afb"
+    },
+    {
+      "path": "meshes/object_0037.obj",
+      "sha256": "c6c888272ceb2e211d213340b637f43a3e93053948a5eac5f00bc1a7dbd9a48f"
+    },
+    {
+      "path": "meshes/object_0037.urdf",
+      "sha256": "33a3a5f784dfe751a30a1e190fe864b8a6ccf0cf30b095f589ba0b727289bb83"
+    },
+    {
+      "path": "meshes/object_0037_collision_00.obj",
+      "sha256": "7ff4bed03e20bb893d12833f021296b30cac97f23a1bc1e3652c72c4f00075fc"
+    },
+    {
+      "path": "meshes/object_0037_collision_01.obj",
+      "sha256": "dae8af14b9d9bc844d0a06294d9ff19d950bc2aae58871d267817f1299cb8bbc"
+    },
+    {
+      "path": "meshes/object_0037_collision_02.obj",
+      "sha256": "4c48c8c42af2885a71bb7c63ba5d56354df0bd9bdd4df7574afc3a76e69b109a"
+    },
+    {
+      "path": "meshes/object_0037_collision_03.obj",
+      "sha256": "c716ee3f72f105efc31257f967b040488abbef88cceb2184a40da5a3b8316f53"
+    },
+    {
+      "path": "meshes/object_0037_collision_04.obj",
+      "sha256": "a0105309b26835fa6a4e03a940e48f197aa8bca4b9e723fa54c863c54b4cae4a"
+    },
+    {
+      "path": "meshes/object_0037_collision_05.obj",
+      "sha256": "98a435b9a32e2ea37e715bcd210aad0af43155ff2732c4c7f4dd4590f2482faf"
+    },
+    {
+      "path": "meshes/object_0037_collision_06.obj",
+      "sha256": "b815abdd67418b74b4cd846ddbe8684499c4a1fb7f7cf02358f4ab853a02c68c"
+    },
+    {
+      "path": "meshes/object_0037_collision_07.obj",
+      "sha256": "e8c4688351df5089ffa003f34ab6913fb84b4ad93d08dbbc9fcbe29f878fbe0d"
+    },
+    {
+      "path": "meshes/object_0037_collision_08.obj",
+      "sha256": "ff2a1fa9db4253f301b1ea9d84d51e46f4561eaac70dd42951ba20b34e46c24c"
+    },
+    {
+      "path": "meshes/object_0038.obj",
+      "sha256": "d4d48a9dbd7d3bd7cd647ee4dfa7e57d1eb2490005189f9f68c749d478f0a563"
+    },
+    {
+      "path": "meshes/object_0038.urdf",
+      "sha256": "1db47192c41e785be12a4263e45cfcf899f87e08e4beee20205a834124ea4ff5"
+    },
+    {
+      "path": "meshes/object_0038_collision_00.obj",
+      "sha256": "dece03a5e1baca6939cb5a4d126789434a0d47267aac6222eaa1c31e38095792"
+    },
+    {
+      "path": "meshes/object_0038_collision_01.obj",
+      "sha256": "e964f4229f28c9ddfb2d19c0d768e00e1efab25e8d5bfebd2259c60e6d993a11"
+    },
+    {
+      "path": "meshes/object_0038_collision_02.obj",
+      "sha256": "7c1992ce5f51cf8080ad6f6b0fef8f62c768b8c6f6b72acf3e41701d57233be3"
+    },
+    {
+      "path": "meshes/object_0039.obj",
+      "sha256": "08f54ec8c1d91e97fcdd2bd66fbad5a8d27fcb715b1979ae41e5e4ece4a5deae"
+    },
+    {
+      "path": "meshes/object_0039.urdf",
+      "sha256": "7d5033bac7e3c69672cf9623252469a68649504a979bbf5906160c94ab3905bf"
+    },
+    {
+      "path": "meshes/object_0039_collision_00.obj",
+      "sha256": "dece03a5e1baca6939cb5a4d126789434a0d47267aac6222eaa1c31e38095792"
+    },
+    {
+      "path": "meshes/object_0039_collision_01.obj",
+      "sha256": "e964f4229f28c9ddfb2d19c0d768e00e1efab25e8d5bfebd2259c60e6d993a11"
+    },
+    {
+      "path": "meshes/object_0039_collision_02.obj",
+      "sha256": "7c1992ce5f51cf8080ad6f6b0fef8f62c768b8c6f6b72acf3e41701d57233be3"
+    },
+    {
+      "path": "meshes/object_0040.obj",
+      "sha256": "088cc978b843712210600867f05d17ec944e88ac7db41f1d0cffcce6fea965ad"
+    },
+    {
+      "path": "meshes/object_0040.urdf",
+      "sha256": "79d7804756a8772dc5c789de9936433a7535cf89528f4e4cca6fb0f98764d00a"
+    },
+    {
+      "path": "meshes/object_0040_collision_00.obj",
+      "sha256": "5b6434cfad7e0c389d4407e902e34e21dbf19b4be64d7ad815a077d2fd2efd33"
+    },
+    {
+      "path": "meshes/object_0040_collision_01.obj",
+      "sha256": "7915c2038544518ec405db654badc2a08463d0373a885f87cb1c5ef5bc805588"
+    },
+    {
+      "path": "meshes/object_0040_collision_02.obj",
+      "sha256": "983cbba314c7758be53a8222c0a2a8fcb93717034b98588efad635220d3771b5"
+    },
+    {
+      "path": "meshes/object_0041.obj",
+      "sha256": "913ea9b8371b3efd363cffcf222833ca9ded1fc4cababa87837a28b60783c7f3"
+    },
+    {
+      "path": "meshes/object_0041_auto_00.obj",
+      "sha256": "a90b6863af4e199482484497f5e7960a96cc2ad24c634f69716ee8051fb432f6"
+    },
+    {
+      "path": "meshes/object_0041_auto_01.obj",
+      "sha256": "71c5188e4643fd3e8b9c60688004b4e9b867defdc8c3f0c3d268cab81bfbde99"
+    },
+    {
+      "path": "meshes/object_0041_auto_02.obj",
+      "sha256": "d5ef22307575bd2eddfde897c5b3ef86c0c95e362cd282db6b121ea3a3d50027"
+    },
+    {
+      "path": "meshes/object_0041_auto_03.obj",
+      "sha256": "eecc6e1ddba70f7417df2b79f9d9792a87c1f5a0899b2b34a01b8c14179686f4"
+    },
+    {
+      "path": "meshes/object_0041_auto_04.obj",
+      "sha256": "2537e586be3d0ee771b73bb57409a966af5ea0bf1f0ebd8726c0d80fb68a862b"
+    },
+    {
+      "path": "meshes/object_0041_auto_05.obj",
+      "sha256": "b46bc3fcc634875414f37b0477bd11b3c42ee3d43be5913ecc5bd743871adb4f"
+    },
+    {
+      "path": "meshes/object_0041_auto_06.obj",
+      "sha256": "0b5cdafcbb10bbf0bdb9ed653003c4dad849030ab0f633ff5b55bec028cde86d"
+    },
+    {
+      "path": "meshes/object_0042.obj",
+      "sha256": "d39f6ac79f4bfe452a861046126b46b83566ba89704c6854e9c087f84597a414"
+    },
+    {
+      "path": "meshes/object_0042.urdf",
+      "sha256": "f759cddb14e063f6e6edcb49986f7b89a7fda35c7a957cefc0ca6b678919e2d7"
+    },
+    {
+      "path": "meshes/object_0042_collision_00.obj",
+      "sha256": "47d6e64a9bbcfe1a232ab7f9c1677b22bbfbbe138dd650444cb9129ce47d77bc"
+    },
+    {
+      "path": "meshes/object_0042_collision_01.obj",
+      "sha256": "3c54df444a562095c950a8815c4aa179cd018dc40d9cf849b83e779ff3fd4421"
+    },
+    {
+      "path": "meshes/object_0042_collision_02.obj",
+      "sha256": "43a51d750b25f13332eb8875ad180f98bced21022e15be40447881290279c953"
+    },
+    {
+      "path": "meshes/object_0042_collision_03.obj",
+      "sha256": "a564405dcc009d1803a74001782df3a9deb41117df5aaaf3745892d793c08f27"
+    },
+    {
+      "path": "meshes/object_0042_collision_04.obj",
+      "sha256": "374afcad10aa3d276b7db03b3f86d6ce6c533259605c2f388db30196a76eae7f"
+    },
+    {
+      "path": "meshes/object_0043.obj",
+      "sha256": "2d1caa486b6742e8d75cc17957ea2852a32f1b2375e91fd910d1ec3802bdd892"
+    },
+    {
+      "path": "meshes/object_0043_auto_00.obj",
+      "sha256": "1f44358341c14df958aabb010dba15341b14488eb91cb44a614ab9b542e2f7ee"
+    },
+    {
+      "path": "meshes/object_0043_auto_01.obj",
+      "sha256": "549416deea69d9aebe3d59802becc27acb330db355c5f62f40829a639b96bbda"
+    },
+    {
+      "path": "meshes/object_0043_auto_02.obj",
+      "sha256": "538275c166d0a6cf064adced09d4177efe9aa77241b85754569ab20f06ece582"
+    },
+    {
+      "path": "meshes/object_0043_auto_03.obj",
+      "sha256": "29fda91c8f11235be9af5d00c82f54f031c1198a77bb501f17dded8dc904f15a"
+    },
+    {
+      "path": "meshes/object_0043_auto_04.obj",
+      "sha256": "89ef6d4967b581b2f293c297f86b554338f1a7f00ab8e20beddeb53036992b27"
+    },
+    {
+      "path": "meshes/object_0043_auto_05.obj",
+      "sha256": "d4767c555a543f978df6bc892d4469701343d845d1e4174cdc445a0fdfcddcdf"
+    },
+    {
+      "path": "meshes/object_0043_auto_06.obj",
+      "sha256": "2624317b9a20f7bf4e9f7cc7644a0380883caa8360bb7a3efe9f3b2b2d49df05"
+    },
+    {
+      "path": "meshes/object_0043_auto_07.obj",
+      "sha256": "ff3cc910022aad1256496b1f7be9c1d14e19e936f11da80dbfa89db00ec8b5e1"
+    },
+    {
+      "path": "meshes/object_0043_auto_08.obj",
+      "sha256": "b2f4611bb173afc9582a0ff8e17c4e91ae6e3a5c4c5d36e3049b113b5ae14168"
+    },
+    {
+      "path": "meshes/object_0043_auto_09.obj",
+      "sha256": "9e11733eb08a51f4d0daddbe8bf5faac58522b077491267bf318fe593f2d4057"
+    },
+    {
+      "path": "meshes/object_0043_auto_10.obj",
+      "sha256": "1f6faa587da3a942b15c8564422156d685299e9211020ba7a4af0e42a15bddf2"
+    },
+    {
+      "path": "meshes/object_0044.obj",
+      "sha256": "c4a09cf8a4669d4e53bdbb6b5aba21c0a355d4f8e4dc02601b57dbd550cbc4b1"
+    },
+    {
+      "path": "meshes/object_0044.urdf",
+      "sha256": "c3ef8bf00c81e95072b668f4a03b4a2e958247b53c2a6cd2885417c68b0117f4"
+    },
+    {
+      "path": "meshes/object_0044_collision_00.obj",
+      "sha256": "d89df87fc4a4e49604577ee63ae0a4a7ffe6a6fd201f916039b62b658b402f2c"
+    },
+    {
+      "path": "meshes/object_0045.obj",
+      "sha256": "e428a32d300b25c2724c00ea7c05bdec71dc471b65048d2b8a315d5a1c310b78"
+    },
+    {
+      "path": "meshes/object_0045.urdf",
+      "sha256": "1e800239dd33c345dea72dfcfef70da1af4e2e983c8b991aadf8d1092b2c18c4"
+    },
+    {
+      "path": "meshes/object_0045_collision_00.obj",
+      "sha256": "f9ccd16aff3072eae411325ae2ce825c2364e4ae01d12c1f646ee3128243bb86"
+    },
+    {
+      "path": "meshes/object_0046.obj",
+      "sha256": "8077abff42e19a5f5964568b28f80022654343775e34e636c2ca5e7adf15fea1"
+    },
+    {
+      "path": "meshes/object_0046_auto_00.obj",
+      "sha256": "cc8198eca2abfb1978b2d34e115847dc80bea9ccd7aded6106edc957a506927c"
+    },
+    {
+      "path": "meshes/object_0046_auto_01.obj",
+      "sha256": "0a66b47d3173191cec833b09018815da0b6055cd89ae1c44cc23cc4369ff35ce"
+    },
+    {
+      "path": "meshes/object_0046_auto_02.obj",
+      "sha256": "cf267c61e24a0f2e282fe96a2d34d354fa1bdc2dfa27da3fb34d2003646103e9"
+    },
+    {
+      "path": "meshes/object_0046_auto_03.obj",
+      "sha256": "27c7ad2060f15880c978e9496da15fe449e604f2ad3e19b8b18ce38876b71a9c"
+    },
+    {
+      "path": "meshes/object_0046_auto_04.obj",
+      "sha256": "84654e61862b69a7d33490da4686460db887e16896599d0b7eeecda296cfe200"
+    },
+    {
+      "path": "meshes/object_0046_auto_05.obj",
+      "sha256": "cda3c8042663958b11291bcdd426b6661db102a269c703b86d64662abc1ca5b8"
+    },
+    {
+      "path": "meshes/object_0046_auto_06.obj",
+      "sha256": "7ab5b8c230ab2524ea854948847e3dac321dc2464f2161dad95f3a5aff38e553"
+    },
+    {
+      "path": "meshes/object_0046_auto_07.obj",
+      "sha256": "ff1aa9f7ef922ba42ea048f3a3b3555899bc7743d70454ad230ec0f691d5e1ca"
+    },
+    {
+      "path": "meshes/object_0046_auto_08.obj",
+      "sha256": "553d9615bc4b2a3dc6cf9a27d00365082b874eaf6a7e8cbd96fbba8129324732"
+    },
+    {
+      "path": "meshes/object_0046_auto_09.obj",
+      "sha256": "75976be6e95a58f53dc3b7126052a7ff6921163e375769519e5732e3efe88c48"
+    },
+    {
+      "path": "meshes/object_0046_auto_10.obj",
+      "sha256": "6e27c5e60a44d91be512cbfcd43cbd9782279dc25bfb7b61d34520ad81622e60"
+    },
+    {
+      "path": "meshes/object_0046_auto_11.obj",
+      "sha256": "233ba94b0044263dee0508261c8165e52b45406c9218270a15bd8038157ba5e7"
+    },
+    {
+      "path": "meshes/object_0046_auto_12.obj",
+      "sha256": "2fb6322b970be0e6fea3d138325e50700f36e372625e96d5443b070ea2919a3b"
+    },
+    {
+      "path": "meshes/object_0046_auto_13.obj",
+      "sha256": "0b57432364f2b087365d3a7fd3251a53685cbcf5def15cd818f3fdb0bc4e2b6b"
+    },
+    {
+      "path": "meshes/object_0046_auto_14.obj",
+      "sha256": "60d92b84f2dabda2bac6b4167bd3ce6048dbb5e987e4b6d6ec523dcdbd1bd827"
+    },
+    {
+      "path": "meshes/object_0046_auto_15.obj",
+      "sha256": "a559bcf44d052767df25c7be5bf44c7d4bedaf49f180d2b2dea845427eb39dee"
+    },
+    {
+      "path": "meshes/object_0046_auto_16.obj",
+      "sha256": "5ac8ce06fd8516a74ae775d47b01c99b1958144a542bf661d4bf9d33afb6e9df"
+    },
+    {
+      "path": "meshes/object_0046_auto_17.obj",
+      "sha256": "077debb4a844897cc392bff79177cb5e10ebf028742cb03842b23991ad236c3e"
+    },
+    {
+      "path": "meshes/object_0047.obj",
+      "sha256": "ee91d2d44b3aa7ec1a0d0acc7c3f03ebfff47f610f2d27efcf68bba22cd101f3"
+    },
+    {
+      "path": "meshes/object_0047.urdf",
+      "sha256": "9281b5853462b199f5df91d5c363e64c91f145dc419739437ccbfb1d5f2468d4"
+    },
+    {
+      "path": "meshes/object_0047_collision_00.obj",
+      "sha256": "0c1ae0f4946f9090b8ad802edcc31be233e060b8d34a3d9704f345fd1ed79fdb"
+    },
+    {
+      "path": "meshes/object_0047_collision_01.obj",
+      "sha256": "47457889a0375ef74e6e8fea222dce4a76cbb5932cb0b4caa9ac685056ba3beb"
+    },
+    {
+      "path": "meshes/object_0048.obj",
+      "sha256": "ee91d2d44b3aa7ec1a0d0acc7c3f03ebfff47f610f2d27efcf68bba22cd101f3"
+    },
+    {
+      "path": "meshes/object_0048.urdf",
+      "sha256": "1e50e96710e17b73dd26ca92a6623b1e1adbac732cf33ac78a1e90d40a19088e"
+    },
+    {
+      "path": "meshes/object_0048_collision_00.obj",
+      "sha256": "0c1ae0f4946f9090b8ad802edcc31be233e060b8d34a3d9704f345fd1ed79fdb"
+    },
+    {
+      "path": "meshes/object_0048_collision_01.obj",
+      "sha256": "47457889a0375ef74e6e8fea222dce4a76cbb5932cb0b4caa9ac685056ba3beb"
+    },
+    {
+      "path": "meshes/object_0049.obj",
+      "sha256": "8cb25c77e1a303567ebb0e8ebb1352dd878615c79d3c7193fa721a3284379484"
+    },
+    {
+      "path": "meshes/object_0049_auto_00.obj",
+      "sha256": "5678c90c8cb532f60ebb48607b74bcf95722211b28da1ad969f75150c4c98a3e"
+    },
+    {
+      "path": "meshes/object_0049_auto_01.obj",
+      "sha256": "47143cbae6f92a89f0ffcb375121b36289dc3ec44e8193d9067b923b7687e0e0"
+    },
+    {
+      "path": "meshes/object_0049_auto_02.obj",
+      "sha256": "e9b02b364661b810b9468cee9362769c1004c1e2fd444b5f4eb987a4d894f387"
+    },
+    {
+      "path": "meshes/object_0049_auto_03.obj",
+      "sha256": "824420f838b5f106b782dd719beb3f3f0e45f8be2ff13f38a1a4bdd9d6d05d39"
+    },
+    {
+      "path": "meshes/object_0050.obj",
+      "sha256": "bfa1e5008e8836b54fb170d9cd4ff40d6098164a4402806e05fc1bc672614499"
+    },
+    {
+      "path": "meshes/object_0050.urdf",
+      "sha256": "0deb806011aca9269f8e6b950ab101e89b00a490b420e678582178027a564536"
+    },
+    {
+      "path": "meshes/object_0050_collision_00.obj",
+      "sha256": "d1ba37e6c666f79a2575f488d143fd25c936d436a269f2468cd4c9969e1336ba"
+    },
+    {
+      "path": "meshes/object_0050_collision_01.obj",
+      "sha256": "fe8de89978b8979b38d24b36ac85564d88f5d0db99f3878cf9635b2062e68907"
+    },
+    {
+      "path": "meshes/object_0051.obj",
+      "sha256": "fbde8e6a917a4aa926a210304e121dd01138011a5006537f78a2298a3e065056"
+    },
+    {
+      "path": "meshes/object_0051.urdf",
+      "sha256": "66db98f28c77ef0d8dd7a265258dcd778ec700ac1bc52fa1c21e91c1fc1236b8"
+    },
+    {
+      "path": "meshes/object_0051_collision_00.obj",
+      "sha256": "45b73a0c199f77342191512bd64b158a7929d7a3a89c8d6fa4f22ff5932f85cc"
+    },
+    {
+      "path": "meshes/object_0051_collision_01.obj",
+      "sha256": "aeaecd7183d3a4587391c7973a462ae6f3253456e88a969dee3825152d32040f"
+    },
+    {
+      "path": "meshes/object_0051_collision_02.obj",
+      "sha256": "45d4a0ec170528e9136cce285956b76f4a420fc1157b7f04d7efb6514a54caab"
+    },
+    {
+      "path": "meshes/object_0052.obj",
+      "sha256": "5a45a82b521afe76b18b5185950b5626b7fbacf9f51644ae3a24a2d3b2978ee8"
+    },
+    {
+      "path": "meshes/object_0052_auto_00.obj",
+      "sha256": "cc286e04a11d31cd90a6f1ddbca074522d62ad5090048ac42d582f054aa232a8"
+    },
+    {
+      "path": "meshes/object_0052_auto_01.obj",
+      "sha256": "79c1254aa81ce89585fa518f752916a8835d023f17a1b7c1a189ec4aa59d79ef"
+    },
+    {
+      "path": "meshes/object_0052_auto_02.obj",
+      "sha256": "1def82d5deba9e9568f5e1d30c65b9652350a7aa5128df7c9740237650e3e49f"
+    },
+    {
+      "path": "meshes/object_0052_auto_03.obj",
+      "sha256": "e4a0dcf6ebc405aa40f319f285f84a5d890d7396c752a52644ff9704e3f1ffce"
+    },
+    {
+      "path": "meshes/object_0052_auto_04.obj",
+      "sha256": "ce39bc95151b6f9c42269bc7e063b27566a25876e8b1d47b55bdf95fb856503f"
+    },
+    {
+      "path": "meshes/object_0052_auto_05.obj",
+      "sha256": "9fe9fbc575f0bf30868b3c5976f3e2b215c36b2380b9d0936052e79519d0bfc5"
+    },
+    {
+      "path": "meshes/object_0052_auto_06.obj",
+      "sha256": "b6da82d0690ce73bacb1442f00e8012b4e5d6fdc2f1437d9bd839c51484d70db"
+    },
+    {
+      "path": "meshes/object_0052_auto_07.obj",
+      "sha256": "e57d41d5d63f67ee4b531fba2612479d13485c6354e0722aae4d605eaabbd8fd"
+    },
+    {
+      "path": "meshes/object_0052_auto_08.obj",
+      "sha256": "792f7674687f24a1899f75c3513241a954422f355d9c58fe61fdf53b5ab8ff8b"
+    },
+    {
+      "path": "meshes/object_0052_auto_09.obj",
+      "sha256": "be94fdf9418e41930926b855c1e755b7362281dab09da6becc831307432ea8be"
+    },
+    {
+      "path": "meshes/object_0052_auto_10.obj",
+      "sha256": "156fa4974ada1e630c18ea6f0719d9141f5d54aff9e925ab51f4742fb96b6c4b"
+    },
+    {
+      "path": "meshes/object_0052_auto_11.obj",
+      "sha256": "a68f26d34ca50918a8ad992c9e09b12d5b9921a6d66891ce0ff683c818c2dd19"
+    },
+    {
+      "path": "meshes/object_0052_auto_12.obj",
+      "sha256": "cde4f5e98612d70c33ab61e6f93d8aece74edc5f9648ea3e24d50e388dd1f23c"
+    },
+    {
+      "path": "meshes/object_0052_auto_13.obj",
+      "sha256": "f00bd1fc50e84eabba0810ddd83e9c019a55f2143fb0f79fb3dd2711affac8de"
+    },
+    {
+      "path": "meshes/object_0052_auto_14.obj",
+      "sha256": "44d1f9603462d881daad1cb29ed220dca9826ebc8f519cb4c4ede653d3cbcf70"
+    },
+    {
+      "path": "meshes/object_0052_auto_15.obj",
+      "sha256": "0bbddc3f32eab76d2649af7ca3e94e7319ffd67c29e08cd57b3947b0dc3c83b8"
+    },
+    {
+      "path": "meshes/object_0052_auto_16.obj",
+      "sha256": "7363d7fe35f031a2c42becc1da1ff3ce30178a32845e79c5ac031ea6a216010e"
+    },
+    {
+      "path": "meshes/object_0053.obj",
+      "sha256": "b68d00b97c6dd9b497ca3dc0c5042e5d3cabcc09a86736a966c71fe1282fa693"
+    },
+    {
+      "path": "meshes/object_0053.urdf",
+      "sha256": "236b923a0085f0c81c876f58412ff390e9971ca0b684c654ccd0253e621a78bc"
+    },
+    {
+      "path": "meshes/object_0053_collision_00.obj",
+      "sha256": "51c158facadcab3bdcff0f2b9b282ebeb22f33fbda917aa07450fe88c1511bff"
+    },
+    {
+      "path": "meshes/object_0053_collision_01.obj",
+      "sha256": "e5e0ddb48fc260ca75990395b636efda5005f309779ff884f4fd867d98d07da0"
+    },
+    {
+      "path": "meshes/object_0054.obj",
+      "sha256": "7b61826c24dc98d2336dd1959ad95080a25105babb60d1540aa9fcfc6e4ab4cb"
+    },
+    {
+      "path": "meshes/object_0054_auto_00.obj",
+      "sha256": "1449506db00bb14c6a642d5d588fee78a255d3f85ce3fb62fd592565c0da8872"
+    },
+    {
+      "path": "meshes/object_0054_auto_01.obj",
+      "sha256": "d984565d55d7f1011e1bd40fd31bf3f72e87309a7faeec7e6c80e474feaf1fd6"
+    },
+    {
+      "path": "meshes/object_0054_auto_02.obj",
+      "sha256": "6baca1258a51265682fcf52d642290f3aadf9cf3237098e1cb04a27aeb7b1236"
+    },
+    {
+      "path": "meshes/object_0054_auto_03.obj",
+      "sha256": "b8700f8c59832af549a681bb6e9eaf25b05b2eb2afd8b6245647d6005a845829"
+    },
+    {
+      "path": "meshes/object_0054_auto_04.obj",
+      "sha256": "0c8daac1f6a933f239685ae202df259398c937e63cee8b7a951ca2a64760acd1"
+    },
+    {
+      "path": "meshes/object_0054_auto_05.obj",
+      "sha256": "13c3519007d1735e94d7d9df73f04c28ef02e50a4810103ebfc00d0ace0a24fa"
+    },
+    {
+      "path": "meshes/object_0054_auto_06.obj",
+      "sha256": "0cb27926ce429c287c4687925371dfca2bb48cc305fef491c3b3b53c5255b7cd"
+    },
+    {
+      "path": "meshes/object_0054_auto_07.obj",
+      "sha256": "56d0d3b0a1248a45abd4c02659395e827ae9fc34cae7264f65adfe9f1a6f2d90"
+    },
+    {
+      "path": "meshes/object_0054_auto_08.obj",
+      "sha256": "f718c91f6fdadb455d223ef5cf308d458384197fafaee8bd72a84366cdbbc366"
+    },
+    {
+      "path": "meshes/object_0054_auto_09.obj",
+      "sha256": "61596a560fece8af0627d4cb79cd460a6e597dd96f18f406d6bc61bb7ce37cef"
+    },
+    {
+      "path": "meshes/object_0054_auto_10.obj",
+      "sha256": "30d5c0a8bf6611f0ba45dc3fa23a3e755b000b008669715f8e816ffbc9b12480"
+    },
+    {
+      "path": "meshes/object_0054_auto_11.obj",
+      "sha256": "e064fabcfe99e2ac9332cb7a0522b489288c4da4ef399c5e20d50126769c5df0"
+    },
+    {
+      "path": "meshes/object_0054_auto_12.obj",
+      "sha256": "9151fd0c46d04b82f09fcec7c47d016b1ee67a9f07db12bc243bf9c61fb30af7"
+    },
+    {
+      "path": "meshes/object_0054_auto_13.obj",
+      "sha256": "15342d391c2352c52296b64619c6106d8199e967ff6dd4b7e57af1d5a5504c7c"
+    },
+    {
+      "path": "meshes/object_0054_auto_14.obj",
+      "sha256": "84011f4be3839d6987346e0955902350889ffa0c9001f1a51d25cf730c5cb22d"
+    },
+    {
+      "path": "meshes/object_0054_auto_15.obj",
+      "sha256": "c420c101f1967498d8dcdf3c0af7a1b295a9c092ec13753ab2c496c5617ee7b6"
+    },
+    {
+      "path": "meshes/object_0054_auto_16.obj",
+      "sha256": "1b296b78e713b3b2a32f1c2f28af1ea3fb238b58b3cd4b5f7551e77a483ec035"
+    },
+    {
+      "path": "meshes/object_0055.obj",
+      "sha256": "664afa21cf6084967c91f24d24beeab2efaf5d29561b5e2b212d06b9bdf06744"
+    },
+    {
+      "path": "meshes/object_0055.urdf",
+      "sha256": "04eae43ee380a776ca373fe53cd0418f3f368fded737d4a99fa030856eb44513"
+    },
+    {
+      "path": "meshes/object_0055_collision_00.obj",
+      "sha256": "51c158facadcab3bdcff0f2b9b282ebeb22f33fbda917aa07450fe88c1511bff"
+    },
+    {
+      "path": "meshes/object_0055_collision_01.obj",
+      "sha256": "f600d37df9c7c5bcf734b420374c895d21919ebcac0d439cf1c0194ceb8a948f"
+    },
+    {
+      "path": "meshes/object_0056.obj",
+      "sha256": "428dc2729a1d57509b3c111c6dc93a7aa0a74b25d529c1e21f5940b217847a4e"
+    },
+    {
+      "path": "meshes/object_0056_auto_00.obj",
+      "sha256": "fde8190ae797f55c0b2bfee1aee474817cfde93e2b92dadfe359ec3d043057b4"
+    },
+    {
+      "path": "meshes/object_0056_auto_01.obj",
+      "sha256": "88d98d1ed4377a4312310204cb3f7f0a16cb2d9d4753f4d6e9a895cb6f1e5d32"
+    },
+    {
+      "path": "meshes/object_0056_auto_02.obj",
+      "sha256": "24742453dbe4adfb29a1846a2f3e5bbfd684b94cbfd679fc4d08af5d1c379192"
+    },
+    {
+      "path": "meshes/object_0056_auto_03.obj",
+      "sha256": "7ced019a915071f4e68394e4e99f7936169505ccf085c46b0c8878118e4fe4cf"
+    },
+    {
+      "path": "meshes/object_0056_auto_04.obj",
+      "sha256": "bacdeb22702d5ff9bef7fdb3a309d24dd9f73fc9847350fb0c7e50c474001d5b"
+    },
+    {
+      "path": "meshes/object_0056_auto_05.obj",
+      "sha256": "c715a72cba47bb9e2c70ecee53f533b5177f002e2982c5c3c68fac75cf79daa7"
+    },
+    {
+      "path": "meshes/object_0056_auto_06.obj",
+      "sha256": "dbf6531ad67838c2848663771a4cff7cbd4770148d22f3ed23fed326ce0eeb1f"
+    },
+    {
+      "path": "meshes/object_0056_auto_07.obj",
+      "sha256": "370974e44485dc27e7f84ae17987eda13eaf9992ae45cf0d0c4d644cd123903f"
+    },
+    {
+      "path": "meshes/object_0056_auto_08.obj",
+      "sha256": "dc6fb35ff8d1db5bf8bc00d0e11bd6f739552449afe141baf0146441de4ba43a"
+    },
+    {
+      "path": "meshes/object_0056_auto_09.obj",
+      "sha256": "18fcfd64f1cc960bfe32c5f0a66d778e9a55481699468f9f2bd20ce843f4e274"
+    },
+    {
+      "path": "meshes/object_0056_auto_10.obj",
+      "sha256": "664aa2400cb0aab12bdfb6ef68c1b97e8ad64ed92dd18a1dd7e4d5b8c706905a"
+    },
+    {
+      "path": "meshes/object_0056_auto_11.obj",
+      "sha256": "7325ebf9519c1047f672621eed0f048cec7283fb0b8f01dce9d491668dc7969f"
+    },
+    {
+      "path": "meshes/object_0056_auto_12.obj",
+      "sha256": "dfbe4ec1cd4c571997469d1779fc33ae4477059cedf9e89f5478951dd9dc4796"
+    },
+    {
+      "path": "meshes/object_0056_auto_13.obj",
+      "sha256": "8c6fdebcf24ba6788f952e3fc917089634102118e19fc2ea649feb069eac0d7b"
+    },
+    {
+      "path": "meshes/object_0057.obj",
+      "sha256": "2a81d5a385f7be9fa9f8a04ec6ed43f97f2b8bb6faf4d1ff91f812277dd6f1d6"
+    },
+    {
+      "path": "meshes/object_0057_auto_00.obj",
+      "sha256": "6a8139dd0bd9de0475808dab2107ee6ed26b2b3977533f15203b1eb4ce83daad"
+    },
+    {
+      "path": "meshes/object_0057_auto_01.obj",
+      "sha256": "7e135258c7474f2faef445de1fb0f4d445573cddb16367a53a3f628985f477fd"
+    },
+    {
+      "path": "meshes/object_0057_auto_02.obj",
+      "sha256": "870298ebba8fdb007dd65bf09e4a345fcb62e2b99570372fc6b3867714a477b5"
+    },
+    {
+      "path": "meshes/object_0057_auto_03.obj",
+      "sha256": "1a82ede63454853f9fe962a5f9cd7295debe7d291c160740a46842e65e5b407a"
+    },
+    {
+      "path": "meshes/object_0057_auto_04.obj",
+      "sha256": "222a2007434bb38224ced2f58e5aeccaea8d97a1fb7e8ff625cc4966b4d3cc53"
+    },
+    {
+      "path": "meshes/object_0057_auto_05.obj",
+      "sha256": "56888b53ca91f150d9a018e00edead8f7aee0ca1e8eab22033e9a14f8977b878"
+    },
+    {
+      "path": "meshes/object_0057_auto_06.obj",
+      "sha256": "97a63d3c76c30da5f440239035bf1fd25c4d356c4e6f5afc5216278fb6e6f48d"
+    },
+    {
+      "path": "meshes/object_0057_auto_07.obj",
+      "sha256": "65a121081e2a1ae219e9e1787f3e57fc5b5ccc31d942424a6453504abfad4e0b"
+    },
+    {
+      "path": "meshes/object_0057_auto_08.obj",
+      "sha256": "c0c14506d252d881d31b6bf07e48defedbb0686adc8787d27651df88d0f5a040"
+    },
+    {
+      "path": "meshes/object_0057_auto_09.obj",
+      "sha256": "27017d57b8579f851d41d11f004c3117571aa36b84c65e81273b31bddf967668"
+    },
+    {
+      "path": "meshes/object_0057_auto_10.obj",
+      "sha256": "5eb50a5b9392e18f027447016d310b22f0f98498e4377bf48cc068d80124fc83"
+    },
+    {
+      "path": "meshes/object_0057_auto_11.obj",
+      "sha256": "67320fa2a886042466b95ace93ded877afcf2d1a0d25dfb1b45ced7cebdd6d39"
+    },
+    {
+      "path": "meshes/object_0057_auto_12.obj",
+      "sha256": "a030a722c133eed52c7a56c839ebc384dde8e0afee16d6b577d70f08654a5cbb"
+    },
+    {
+      "path": "meshes/object_0057_auto_13.obj",
+      "sha256": "c0bef6a69f6f18e57ff179ce202c714281ec872de21d3b6f2cb5d0e7b6ffdfe8"
+    },
+    {
+      "path": "meshes/object_0058.obj",
+      "sha256": "f7f561b76174b010da81e37d73e0104f72e8a4946ae35160f0bc3812ae3582ca"
+    },
+    {
+      "path": "meshes/object_0058_auto_00.obj",
+      "sha256": "c57e641b5c16f5f2f16ca3651fb618ff09f4b36735db2d4997dd56c61e3594f1"
+    },
+    {
+      "path": "meshes/object_0058_auto_01.obj",
+      "sha256": "76db2118ae504d24e6406f97425cba2969652edb392fef197c0f23bed3b128bd"
+    },
+    {
+      "path": "meshes/object_0058_auto_02.obj",
+      "sha256": "4232389bf0b3b256dda0c14ed547e9db11b831d61e669fc8bfa10dbf3136dda6"
+    },
+    {
+      "path": "meshes/object_0058_auto_03.obj",
+      "sha256": "9a0198c4216d94705cadf54f74740627a9d0a1b4a63e54d1fb4d53d672ea9749"
+    },
+    {
+      "path": "meshes/object_0058_auto_04.obj",
+      "sha256": "7485f4f4c2e7e3058ec8d044186dc7c27d3dcdf82395b08ce0559c489914eac5"
+    },
+    {
+      "path": "meshes/object_0058_auto_05.obj",
+      "sha256": "9cb1e2f7796bf1069b5352ec0356663b391b31d608631fae13df0e458037e360"
+    },
+    {
+      "path": "meshes/object_0058_auto_06.obj",
+      "sha256": "0bba5db248aa53872bff28f5f1d2594a07695f54f3c35cf14bfcb49095a0faff"
+    },
+    {
+      "path": "meshes/object_0058_auto_07.obj",
+      "sha256": "fba557b30210ed106f547a613ac2e6b84ee68e153e198bef1d8178836ce411c2"
+    },
+    {
+      "path": "meshes/object_0058_auto_08.obj",
+      "sha256": "534b0fe7c42cbdfab81d45117efdd77c726ebd8fdec04a43898e18e309f46236"
+    },
+    {
+      "path": "meshes/object_0059.obj",
+      "sha256": "92d43e487da255b49406f2b42eb9cda9120a469737230c2c8166515a7c15a842"
+    },
+    {
+      "path": "meshes/object_0060.obj",
+      "sha256": "5a88e6922c3b84b115292915a6996f3dff8b5e4336b85b94f6d5aa4e1c7b70ad"
+    },
+    {
+      "path": "meshes/object_0060_auto_00.obj",
+      "sha256": "67bcc0be04ca68f04dca56f4e45e5e59fab6bce1b5726f972e47f201a3829d02"
+    },
+    {
+      "path": "meshes/object_0060_auto_01.obj",
+      "sha256": "261cd26882a1529dff4b740fc6bb90a69a9026f9734289b52b0d176516e4696e"
+    },
+    {
+      "path": "meshes/object_0060_auto_02.obj",
+      "sha256": "3fb3ce55e51da83edd6c1b4f4292c841765990f4c21a8a46e2728cb613dea73d"
+    },
+    {
+      "path": "meshes/object_0060_auto_03.obj",
+      "sha256": "c5070202b366e3f45919aba810eadfcfb00a15f4f4081abd448b61f94c89afc1"
+    },
+    {
+      "path": "meshes/object_0060_auto_04.obj",
+      "sha256": "2f65215a05b03e5bbda731d1d9c0dfb1ab718eea283406140fdf1cf33aea3e8c"
+    },
+    {
+      "path": "meshes/object_0060_auto_05.obj",
+      "sha256": "3fe39733ab7c28070e30c2b5d20e617ef1fbb232b395b27b0cde4b2264b922e5"
+    },
+    {
+      "path": "meshes/object_0060_auto_06.obj",
+      "sha256": "a3e1810f76dba7f5dbe392b90150f3da7c654ec65a339bd2ef9c8cf7c86534a2"
+    },
+    {
+      "path": "meshes/object_0060_auto_07.obj",
+      "sha256": "8f4f58d04910dca843ab62271eb7a9961833002f7648d6afd45cdaf90b8739cb"
+    },
+    {
+      "path": "meshes/object_0060_auto_08.obj",
+      "sha256": "ae4df591f1700cb45f50c6437c254db3da95db6d91666a70e85385ed3a7b3cc8"
+    },
+    {
+      "path": "meshes/object_0061.obj",
+      "sha256": "e035145717fa73030799c31b610e1b3b1e1967196ecc1f7b876adffd93f2c68f"
+    },
+    {
+      "path": "meshes/object_0062.obj",
+      "sha256": "cb6fff19c520fbf220ffc3fc0ded48d4f6f8c47dbf3c5589d17c84d68be7e23d"
+    },
+    {
+      "path": "meshes/object_0062_auto_00.obj",
+      "sha256": "35e48b7ef921dec49a6486d8be5c75978d4769765a1061766216a75ff442b9a3"
+    },
+    {
+      "path": "meshes/object_0062_auto_01.obj",
+      "sha256": "7302eac3187304f4128d9d083588669588d8b69a8bcb178d9da0c10ec12044a0"
+    },
+    {
+      "path": "meshes/object_0062_auto_02.obj",
+      "sha256": "adcd8be5b9b1138e10ff846334d06e7dc6d7f1bf1998ba0389b0dd5d87859ddb"
+    },
+    {
+      "path": "meshes/object_0062_auto_03.obj",
+      "sha256": "3bdaf92f75c663b244059a5fe157e6891cb99b827e0f9967f8211fa31b78028c"
+    },
+    {
+      "path": "meshes/object_0062_auto_04.obj",
+      "sha256": "56355ea304248a4e85db2ccc3496d18202013d15dbac1b229a9e00849344bc04"
+    },
+    {
+      "path": "meshes/object_0062_auto_05.obj",
+      "sha256": "c41cb5e378a8f4f02960f0aaa1739f7ac4bed0f1f002869207eb138338380681"
+    },
+    {
+      "path": "meshes/object_0062_auto_06.obj",
+      "sha256": "d573de24833fc7a9c083750dbe82f7bfffaa01cdb2081ab5d3175f5c2ec600b5"
+    },
+    {
+      "path": "meshes/object_0062_auto_07.obj",
+      "sha256": "6784514e3605cc920ec2ccb828e9c5fe2bab83303b2488742df2f09d78cbae92"
+    },
+    {
+      "path": "meshes/object_0062_auto_08.obj",
+      "sha256": "c300d2d57b77e0ed9fdff6fbd33a2030dc64004a2128ec85f5e8bf07151afa89"
+    },
+    {
+      "path": "meshes/object_0062_auto_09.obj",
+      "sha256": "f485525bfff032455e7b2ff6fa9b8eeafe7890fa432dcd0b451fd74b68bd3297"
+    },
+    {
+      "path": "meshes/object_0062_auto_10.obj",
+      "sha256": "58ef8015169a0f094f34ce968ae1fe277633008a799427b0a76306a6f4734897"
+    },
+    {
+      "path": "meshes/object_0062_auto_11.obj",
+      "sha256": "002c2e6329999ff50a54135f05e7c149936ebe3f1953a0e13ddd72ccae6c9c62"
+    },
+    {
+      "path": "meshes/object_0062_auto_12.obj",
+      "sha256": "4c1809b86eb78ab387670c7087b16820e378139ac7ed1c9063d94abcd237e19b"
+    },
+    {
+      "path": "meshes/object_0063.obj",
+      "sha256": "8d93b4e420e941d4c0aa1b836669cd404f3a6ee1a675df009794f45065d4dfcc"
+    },
+    {
+      "path": "meshes/object_0063_auto_00.obj",
+      "sha256": "0841c20110a76cd51811305fa85a1bded7a6c0358d863a19b11479e41d2eea60"
+    },
+    {
+      "path": "meshes/object_0063_auto_01.obj",
+      "sha256": "37d5430bfe5ab950193e63171f1402cf03ee1b02d9467278a50634e251e46e06"
+    },
+    {
+      "path": "meshes/object_0063_auto_02.obj",
+      "sha256": "5afc08668dbd250f66fa021be99d5506a0f82a8d2c35fe8f2a89a2d92bb7d708"
+    },
+    {
+      "path": "meshes/object_0063_auto_03.obj",
+      "sha256": "d63ab6533afbd9eadebbd768b555f1fffc60521d551ea9b348c26e98a0ee5bd2"
+    },
+    {
+      "path": "meshes/object_0063_auto_04.obj",
+      "sha256": "2ab2f2624cf8511245223161a24d2a2d1139a558bf7f5bbf4bfcf5db3c79cb52"
+    },
+    {
+      "path": "meshes/object_0063_auto_05.obj",
+      "sha256": "37e91b22d6c68c3b21fbbd00b9bd6dd86a381abe9292d278be80cb89913bd53d"
+    },
+    {
+      "path": "meshes/object_0063_auto_06.obj",
+      "sha256": "ca11acdb4b3df334007a8cf13cc9c2cf08dd35327a8ace5251079384fd700c9c"
+    },
+    {
+      "path": "meshes/object_0063_auto_07.obj",
+      "sha256": "cbeb5aa10e6bb07065c0fdda5cf78aceae4350fd769724c69b928f82afe0126c"
+    },
+    {
+      "path": "meshes/object_0063_auto_08.obj",
+      "sha256": "fdfeabbc54faded560db24ef1da9b855af6e989809025d7de5b40c85194a9240"
+    },
+    {
+      "path": "meshes/object_0063_auto_09.obj",
+      "sha256": "29c50f2511aa7a1f74e408665d259252b675f02986ed040ca12500a2fdf23848"
+    },
+    {
+      "path": "meshes/object_0063_auto_10.obj",
+      "sha256": "eef28e75ca9a70419138addec695f4b0ad35f7b2aebb97302e2156d99da5d62a"
+    },
+    {
+      "path": "meshes/object_0063_auto_11.obj",
+      "sha256": "0fc540d35118b1323fd67dfb3262fc87a5f8e6f2ddfb2f057eb1fe57ac13d60d"
+    },
+    {
+      "path": "meshes/object_0063_auto_12.obj",
+      "sha256": "99e1b2d441e7f2969532a8946d2e089330b5d496ed9db1d515f844defb3a4084"
+    },
+    {
+      "path": "meshes/object_0064.obj",
+      "sha256": "8c293d1a6ac155893c02807f3a836aaec28a1e151ea2f7ad4471848489d7702a"
+    },
+    {
+      "path": "meshes/object_0065.obj",
+      "sha256": "e674e1c282be856dedc939a67d72ec616572aa097e2f6739270b1f3ac86ae8d4"
+    },
+    {
+      "path": "meshes/object_0066.obj",
+      "sha256": "d6ff2cf726db4b7627b003784681424750149cad5cf28d6a7c74cd4157bd3793"
+    },
+    {
+      "path": "meshes/object_0067.obj",
+      "sha256": "f77e068a3f38d2225bc3a92218511b51793fb7274aeca19ba5cee24a4c19b9a0"
+    },
+    {
+      "path": "meshes/object_0068.obj",
+      "sha256": "843beaafa644b7b5bb4cd02ef8588363b9a641a2f60549daa55b97d9a5eabd18"
+    },
+    {
+      "path": "meshes/object_0069.obj",
+      "sha256": "65780225a856d673ec1ca4dda76706cf24faac6a00159af6feb9e32eee5c5b6a"
+    },
+    {
+      "path": "meshes/object_0070.obj",
+      "sha256": "8d876ad00b6bfc925f25417a1b51f17a0b214af3f2f3b265b7a7a98c92cd8b15"
+    },
+    {
+      "path": "meshes/object_0071.obj",
+      "sha256": "3b96b0b1d85d75b947ba7df5b8c7e664c700085ce400749879787ad1fb367bcb"
+    },
+    {
+      "path": "model.sdf",
+      "sha256": "f104ff7537fab68e86b8274d043a3aa8bc40418812e7e002b72707afe8701102"
+    },
+    {
+      "path": "motion_program.json",
+      "sha256": "8968958237f02a69fff71af5a93716e8f2e286e316cbc5c7ff8591eee94cbabb"
+    },
+    {
+      "path": "nova_motion.py",
+      "sha256": "0048cf09b63cdb8ef9ab5d7183f7ff62eaed51cf207c4a682bd8a5aac14632e5"
+    },
+    {
+      "path": "pybullet_scene.json",
+      "sha256": "71a3fc49887023df2d129929d3b612cc307f6898298b64389ed5bfc5494dfd70"
+    },
+    {
+      "path": "robot_inputs.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "run_gazebo.py",
+      "sha256": "e7793b63810db2b802cc29991e2cbb424a758a1f28262005902c2c2bcc81b51f"
+    },
+    {
+      "path": "run_mujoco.py",
+      "sha256": "a8e863b4104d9bec215483eb888cef717272a8edba6c96a85abc1d6b91ba1a51"
+    },
+    {
+      "path": "run_pybullet.py",
+      "sha256": "9aa9cae178d6507bc62e9e5b4c33af95c21872be521efd4bb48099c631006c5a"
+    },
+    {
+      "path": "scene_spec.json",
+      "sha256": "5bf630466b1a54f5bd1dada18af3d32b223888733e6692452524b6b10a0d75ba"
+    },
+    {
+      "path": "validation.json",
+      "sha256": "324ef6aba2aa78d38710ea21facadf2fe229e4cb4fa3258b9def87bb892c80f9"
+    },
+    {
+      "path": "world.sdf",
+      "sha256": "db5000f9ef214aa5a30b6a6771b9ce21f10b01a71aacdc1f69c3ef2dbdec581c"
+    }
+  ],
+  "generator": "robotics_v1@1.7.3",
+  "openusd_version": "0.26.8",
+  "preview": {
+    "engine": "mujoco",
+    "engine_version": "3.13.0",
+    "files": [
+      "environment.xml",
+      "meshes/object_0000.obj",
+      "meshes/object_0001.obj",
+      "meshes/object_0001_auto_00.obj",
+      "meshes/object_0001_auto_01.obj",
+      "meshes/object_0001_auto_02.obj",
+      "meshes/object_0001_auto_03.obj",
+      "meshes/object_0001_auto_04.obj",
+      "meshes/object_0001_auto_05.obj",
+      "meshes/object_0001_auto_06.obj",
+      "meshes/object_0001_auto_07.obj",
+      "meshes/object_0001_auto_08.obj",
+      "meshes/object_0001_auto_09.obj",
+      "meshes/object_0001_auto_10.obj",
+      "meshes/object_0001_auto_11.obj",
+      "meshes/object_0001_auto_12.obj",
+      "meshes/object_0001_auto_13.obj",
+      "meshes/object_0002.obj",
+      "meshes/object_0002_auto_00.obj",
+      "meshes/object_0002_auto_01.obj",
+      "meshes/object_0002_auto_02.obj",
+      "meshes/object_0002_auto_03.obj",
+      "meshes/object_0002_auto_04.obj",
+      "meshes/object_0002_auto_05.obj",
+      "meshes/object_0002_auto_06.obj",
+      "meshes/object_0002_auto_07.obj",
+      "meshes/object_0002_auto_08.obj",
+      "meshes/object_0002_auto_09.obj",
+      "meshes/object_0002_auto_10.obj",
+      "meshes/object_0002_auto_11.obj",
+      "meshes/object_0002_auto_12.obj",
+      "meshes/object_0002_auto_13.obj",
+      "meshes/object_0003.obj",
+      "meshes/object_0003_auto_00.obj",
+      "meshes/object_0003_auto_01.obj",
+      "meshes/object_0003_auto_02.obj",
+      "meshes/object_0003_auto_03.obj",
+      "meshes/object_0003_auto_04.obj",
+      "meshes/object_0003_auto_05.obj",
+      "meshes/object_0003_auto_06.obj",
+      "meshes/object_0003_auto_07.obj",
+      "meshes/object_0004.obj",
+      "meshes/object_0004_auto_00.obj",
+      "meshes/object_0004_auto_01.obj",
+      "meshes/object_0004_auto_02.obj",
+      "meshes/object_0004_auto_03.obj",
+      "meshes/object_0004_auto_04.obj",
+      "meshes/object_0004_auto_05.obj",
+      "meshes/object_0004_auto_06.obj",
+      "meshes/object_0004_auto_07.obj",
+      "meshes/object_0005.obj",
+      "meshes/object_0006.obj",
+      "meshes/object_0007.obj",
+      "meshes/object_0008.obj",
+      "meshes/object_0009.obj",
+      "meshes/object_0009_auto_00.obj",
+      "meshes/object_0009_auto_01.obj",
+      "meshes/object_0009_auto_02.obj",
+      "meshes/object_0009_auto_03.obj",
+      "meshes/object_0009_auto_04.obj",
+      "meshes/object_0009_auto_05.obj",
+      "meshes/object_0009_auto_06.obj",
+      "meshes/object_0009_auto_07.obj",
+      "meshes/object_0009_auto_08.obj",
+      "meshes/object_0009_auto_09.obj",
+      "meshes/object_0009_auto_10.obj",
+      "meshes/object_0009_auto_11.obj",
+      "meshes/object_0009_auto_12.obj",
+      "meshes/object_0009_auto_13.obj",
+      "meshes/object_0009_auto_14.obj",
+      "meshes/object_0009_auto_15.obj",
+      "meshes/object_0009_auto_16.obj",
+      "meshes/object_0009_auto_17.obj",
+      "meshes/object_0009_auto_18.obj",
+      "meshes/object_0009_auto_19.obj",
+      "meshes/object_0009_auto_20.obj",
+      "meshes/object_0009_auto_21.obj",
+      "meshes/object_0009_auto_22.obj",
+      "meshes/object_0009_auto_23.obj",
+      "meshes/object_0010.obj",
+      "meshes/object_0011.obj",
+      "meshes/object_0012.obj",
+      "meshes/object_0013.obj",
+      "meshes/object_0013_auto_00.obj",
+      "meshes/object_0013_auto_01.obj",
+      "meshes/object_0013_auto_02.obj",
+      "meshes/object_0013_auto_03.obj",
+      "meshes/object_0013_auto_04.obj",
+      "meshes/object_0013_auto_05.obj",
+      "meshes/object_0013_auto_06.obj",
+      "meshes/object_0013_auto_07.obj",
+      "meshes/object_0014.obj",
+      "meshes/object_0014_auto_00.obj",
+      "meshes/object_0014_auto_01.obj",
+      "meshes/object_0014_auto_02.obj",
+      "meshes/object_0015.obj",
+      "meshes/object_0016.obj",
+      "meshes/object_0016_auto_00.obj",
+      "meshes/object_0016_auto_01.obj",
+      "meshes/object_0016_auto_02.obj",
+      "meshes/object_0017.obj",
+      "meshes/object_0018.obj",
+      "meshes/object_0018_auto_00.obj",
+      "meshes/object_0018_auto_01.obj",
+      "meshes/object_0018_auto_02.obj",
+      "meshes/object_0019.obj",
+      "meshes/object_0020.obj",
+      "meshes/object_0020_auto_00.obj",
+      "meshes/object_0020_auto_01.obj",
+      "meshes/object_0020_auto_02.obj",
+      "meshes/object_0021.obj",
+      "meshes/object_0022.obj",
+      "meshes/object_0022_auto_00.obj",
+      "meshes/object_0022_auto_01.obj",
+      "meshes/object_0022_auto_02.obj",
+      "meshes/object_0022_auto_03.obj",
+      "meshes/object_0022_auto_04.obj",
+      "meshes/object_0023.obj",
+      "meshes/object_0023_auto_00.obj",
+      "meshes/object_0023_auto_01.obj",
+      "meshes/object_0023_auto_02.obj",
+      "meshes/object_0023_auto_03.obj",
+      "meshes/object_0023_auto_04.obj",
+      "meshes/object_0024.obj",
+      "meshes/object_0025.obj",
+      "meshes/object_0026.obj",
+      "meshes/object_0026_auto_00.obj",
+      "meshes/object_0026_auto_01.obj",
+      "meshes/object_0027.obj",
+      "meshes/object_0027_auto_00.obj",
+      "meshes/object_0027_auto_01.obj",
+      "meshes/object_0027_auto_02.obj",
+      "meshes/object_0027_auto_03.obj",
+      "meshes/object_0027_auto_04.obj",
+      "meshes/object_0027_auto_05.obj",
+      "meshes/object_0027_auto_06.obj",
+      "meshes/object_0027_auto_07.obj",
+      "meshes/object_0028.obj",
+      "meshes/object_0028_auto_00.obj",
+      "meshes/object_0028_auto_01.obj",
+      "meshes/object_0028_auto_02.obj",
+      "meshes/object_0028_auto_03.obj",
+      "meshes/object_0029.obj",
+      "meshes/object_0030.obj",
+      "meshes/object_0031.obj",
+      "meshes/object_0032.obj",
+      "meshes/object_0033.obj",
+      "meshes/object_0033_auto_00.obj",
+      "meshes/object_0033_auto_01.obj",
+      "meshes/object_0033_auto_02.obj",
+      "meshes/object_0033_auto_03.obj",
+      "meshes/object_0033_auto_04.obj",
+      "meshes/object_0033_auto_05.obj",
+      "meshes/object_0033_auto_06.obj",
+      "meshes/object_0033_auto_07.obj",
+      "meshes/object_0033_auto_08.obj",
+      "meshes/object_0033_auto_09.obj",
+      "meshes/object_0034.obj",
+      "meshes/object_0035.obj",
+      "meshes/object_0035_auto_00.obj",
+      "meshes/object_0035_auto_01.obj",
+      "meshes/object_0036.obj",
+      "meshes/object_0036_auto_00.obj",
+      "meshes/object_0036_auto_01.obj",
+      "meshes/object_0036_auto_02.obj",
+      "meshes/object_0036_auto_03.obj",
+      "meshes/object_0036_auto_04.obj",
+      "meshes/object_0036_auto_05.obj",
+      "meshes/object_0036_auto_06.obj",
+      "meshes/object_0037.obj",
+      "meshes/object_0037_collision_00.obj",
+      "meshes/object_0037_collision_01.obj",
+      "meshes/object_0037_collision_02.obj",
+      "meshes/object_0037_collision_03.obj",
+      "meshes/object_0037_collision_04.obj",
+      "meshes/object_0037_collision_05.obj",
+      "meshes/object_0037_collision_06.obj",
+      "meshes/object_0037_collision_07.obj",
+      "meshes/object_0037_collision_08.obj",
+      "meshes/object_0038.obj",
+      "meshes/object_0038_collision_00.obj",
+      "meshes/object_0038_collision_01.obj",
+      "meshes/object_0038_collision_02.obj",
+      "meshes/object_0039.obj",
+      "meshes/object_0039_collision_00.obj",
+      "meshes/object_0039_collision_01.obj",
+      "meshes/object_0039_collision_02.obj",
+      "meshes/object_0040.obj",
+      "meshes/object_0040_collision_00.obj",
+      "meshes/object_0040_collision_01.obj",
+      "meshes/object_0040_collision_02.obj",
+      "meshes/object_0041.obj",
+      "meshes/object_0041_auto_00.obj",
+      "meshes/object_0041_auto_01.obj",
+      "meshes/object_0041_auto_02.obj",
+      "meshes/object_0041_auto_03.obj",
+      "meshes/object_0041_auto_04.obj",
+      "meshes/object_0041_auto_05.obj",
+      "meshes/object_0041_auto_06.obj",
+      "meshes/object_0042.obj",
+      "meshes/object_0042_collision_00.obj",
+      "meshes/object_0042_collision_01.obj",
+      "meshes/object_0042_collision_02.obj",
+      "meshes/object_0042_collision_03.obj",
+      "meshes/object_0042_collision_04.obj",
+      "meshes/object_0043.obj",
+      "meshes/object_0043_auto_00.obj",
+      "meshes/object_0043_auto_01.obj",
+      "meshes/object_0043_auto_02.obj",
+      "meshes/object_0043_auto_03.obj",
+      "meshes/object_0043_auto_04.obj",
+      "meshes/object_0043_auto_05.obj",
+      "meshes/object_0043_auto_06.obj",
+      "meshes/object_0043_auto_07.obj",
+      "meshes/object_0043_auto_08.obj",
+      "meshes/object_0043_auto_09.obj",
+      "meshes/object_0043_auto_10.obj",
+      "meshes/object_0044.obj",
+      "meshes/object_0044_collision_00.obj",
+      "meshes/object_0045.obj",
+      "meshes/object_0045_collision_00.obj",
+      "meshes/object_0046.obj",
+      "meshes/object_0046_auto_00.obj",
+      "meshes/object_0046_auto_01.obj",
+      "meshes/object_0046_auto_02.obj",
+      "meshes/object_0046_auto_03.obj",
+      "meshes/object_0046_auto_04.obj",
+      "meshes/object_0046_auto_05.obj",
+      "meshes/object_0046_auto_06.obj",
+      "meshes/object_0046_auto_07.obj",
+      "meshes/object_0046_auto_08.obj",
+      "meshes/object_0046_auto_09.obj",
+      "meshes/object_0046_auto_10.obj",
+      "meshes/object_0046_auto_11.obj",
+      "meshes/object_0046_auto_12.obj",
+      "meshes/object_0046_auto_13.obj",
+      "meshes/object_0046_auto_14.obj",
+      "meshes/object_0046_auto_15.obj",
+      "meshes/object_0046_auto_16.obj",
+      "meshes/object_0046_auto_17.obj",
+      "meshes/object_0047.obj",
+      "meshes/object_0047_collision_00.obj",
+      "meshes/object_0047_collision_01.obj",
+      "meshes/object_0048.obj",
+      "meshes/object_0048_collision_00.obj",
+      "meshes/object_0048_collision_01.obj",
+      "meshes/object_0049.obj",
+      "meshes/object_0049_auto_00.obj",
+      "meshes/object_0049_auto_01.obj",
+      "meshes/object_0049_auto_02.obj",
+      "meshes/object_0049_auto_03.obj",
+      "meshes/object_0050.obj",
+      "meshes/object_0050_collision_00.obj",
+      "meshes/object_0050_collision_01.obj",
+      "meshes/object_0051.obj",
+      "meshes/object_0051_collision_00.obj",
+      "meshes/object_0051_collision_01.obj",
+      "meshes/object_0051_collision_02.obj",
+      "meshes/object_0052.obj",
+      "meshes/object_0052_auto_00.obj",
+      "meshes/object_0052_auto_01.obj",
+      "meshes/object_0052_auto_02.obj",
+      "meshes/object_0052_auto_03.obj",
+      "meshes/object_0052_auto_04.obj",
+      "meshes/object_0052_auto_05.obj",
+      "meshes/object_0052_auto_06.obj",
+      "meshes/object_0052_auto_07.obj",
+      "meshes/object_0052_auto_08.obj",
+      "meshes/object_0052_auto_09.obj",
+      "meshes/object_0052_auto_10.obj",
+      "meshes/object_0052_auto_11.obj",
+      "meshes/object_0052_auto_12.obj",
+      "meshes/object_0052_auto_13.obj",
+      "meshes/object_0052_auto_14.obj",
+      "meshes/object_0052_auto_15.obj",
+      "meshes/object_0052_auto_16.obj",
+      "meshes/object_0053.obj",
+      "meshes/object_0053_collision_00.obj",
+      "meshes/object_0053_collision_01.obj",
+      "meshes/object_0054.obj",
+      "meshes/object_0054_auto_00.obj",
+      "meshes/object_0054_auto_01.obj",
+      "meshes/object_0054_auto_02.obj",
+      "meshes/object_0054_auto_03.obj",
+      "meshes/object_0054_auto_04.obj",
+      "meshes/object_0054_auto_05.obj",
+      "meshes/object_0054_auto_06.obj",
+      "meshes/object_0054_auto_07.obj",
+      "meshes/object_0054_auto_08.obj",
+      "meshes/object_0054_auto_09.obj",
+      "meshes/object_0054_auto_10.obj",
+      "meshes/object_0054_auto_11.obj",
+      "meshes/object_0054_auto_12.obj",
+      "meshes/object_0054_auto_13.obj",
+      "meshes/object_0054_auto_14.obj",
+      "meshes/object_0054_auto_15.obj",
+      "meshes/object_0054_auto_16.obj",
+      "meshes/object_0055.obj",
+      "meshes/object_0055_collision_00.obj",
+      "meshes/object_0055_collision_01.obj",
+      "meshes/object_0056.obj",
+      "meshes/object_0056_auto_00.obj",
+      "meshes/object_0056_auto_01.obj",
+      "meshes/object_0056_auto_02.obj",
+      "meshes/object_0056_auto_03.obj",
+      "meshes/object_0056_auto_04.obj",
+      "meshes/object_0056_auto_05.obj",
+      "meshes/object_0056_auto_06.obj",
+      "meshes/object_0056_auto_07.obj",
+      "meshes/object_0056_auto_08.obj",
+      "meshes/object_0056_auto_09.obj",
+      "meshes/object_0056_auto_10.obj",
+      "meshes/object_0056_auto_11.obj",
+      "meshes/object_0056_auto_12.obj",
+      "meshes/object_0056_auto_13.obj",
+      "meshes/object_0057.obj",
+      "meshes/object_0057_auto_00.obj",
+      "meshes/object_0057_auto_01.obj",
+      "meshes/object_0057_auto_02.obj",
+      "meshes/object_0057_auto_03.obj",
+      "meshes/object_0057_auto_04.obj",
+      "meshes/object_0057_auto_05.obj",
+      "meshes/object_0057_auto_06.obj",
+      "meshes/object_0057_auto_07.obj",
+      "meshes/object_0057_auto_08.obj",
+      "meshes/object_0057_auto_09.obj",
+      "meshes/object_0057_auto_10.obj",
+      "meshes/object_0057_auto_11.obj",
+      "meshes/object_0057_auto_12.obj",
+      "meshes/object_0057_auto_13.obj",
+      "meshes/object_0058.obj",
+      "meshes/object_0058_auto_00.obj",
+      "meshes/object_0058_auto_01.obj",
+      "meshes/object_0058_auto_02.obj",
+      "meshes/object_0058_auto_03.obj",
+      "meshes/object_0058_auto_04.obj",
+      "meshes/object_0058_auto_05.obj",
+      "meshes/object_0058_auto_06.obj",
+      "meshes/object_0058_auto_07.obj",
+      "meshes/object_0058_auto_08.obj",
+      "meshes/object_0059.obj",
+      "meshes/object_0060.obj",
+      "meshes/object_0060_auto_00.obj",
+      "meshes/object_0060_auto_01.obj",
+      "meshes/object_0060_auto_02.obj",
+      "meshes/object_0060_auto_03.obj",
+      "meshes/object_0060_auto_04.obj",
+      "meshes/object_0060_auto_05.obj",
+      "meshes/object_0060_auto_06.obj",
+      "meshes/object_0060_auto_07.obj",
+      "meshes/object_0060_auto_08.obj",
+      "meshes/object_0061.obj",
+      "meshes/object_0062.obj",
+      "meshes/object_0062_auto_00.obj",
+      "meshes/object_0062_auto_01.obj",
+      "meshes/object_0062_auto_02.obj",
+      "meshes/object_0062_auto_03.obj",
+      "meshes/object_0062_auto_04.obj",
+      "meshes/object_0062_auto_05.obj",
+      "meshes/object_0062_auto_06.obj",
+      "meshes/object_0062_auto_07.obj",
+      "meshes/object_0062_auto_08.obj",
+      "meshes/object_0062_auto_09.obj",
+      "meshes/object_0062_auto_10.obj",
+      "meshes/object_0062_auto_11.obj",
+      "meshes/object_0062_auto_12.obj",
+      "meshes/object_0063.obj",
+      "meshes/object_0063_auto_00.obj",
+      "meshes/object_0063_auto_01.obj",
+      "meshes/object_0063_auto_02.obj",
+      "meshes/object_0063_auto_03.obj",
+      "meshes/object_0063_auto_04.obj",
+      "meshes/object_0063_auto_05.obj",
+      "meshes/object_0063_auto_06.obj",
+      "meshes/object_0063_auto_07.obj",
+      "meshes/object_0063_auto_08.obj",
+      "meshes/object_0063_auto_09.obj",
+      "meshes/object_0063_auto_10.obj",
+      "meshes/object_0063_auto_11.obj",
+      "meshes/object_0063_auto_12.obj",
+      "meshes/object_0064.obj",
+      "meshes/object_0065.obj",
+      "meshes/object_0066.obj",
+      "meshes/object_0067.obj",
+      "meshes/object_0068.obj",
+      "meshes/object_0069.obj",
+      "meshes/object_0070.obj",
+      "meshes/object_0071.obj",
+      "motion_program.json"
+    ],
+    "model": "environment.xml",
+    "native_load": "passed",
+    "reason": null,
+    "schema_version": "nova.physics-preview/v1",
+    "status": "ready"
+  },
+  "robot_included": false,
+  "runtime_checks": {
+    "gazebo": {
+      "engine": "gazebo",
+      "mode": "environment_export_only",
+      "status": "not_run"
+    },
+    "isaac_sim": {
+      "engine": "isaac_sim",
+      "mode": "environment_export_only",
+      "status": "not_run"
+    },
+    "mujoco": {
+      "engine": "mujoco",
+      "mode": "environment_export_only",
+      "status": "not_run"
+    },
+    "pybullet": {
+      "engine": "pybullet",
+      "mode": "environment_export_only",
+      "status": "not_run"
+    }
+  },
+  "schema_version": "nova.robotics-package/v1",
+  "source_sha256": "cacd90f72c724f57afadb4e7cc35e9d063f10d20fb069e1265ee639b488d18ea",
+  "targets": [
+    "isaac_sim",
+    "mujoco",
+    "pybullet",
+    "gazebo"
+  ]
+}

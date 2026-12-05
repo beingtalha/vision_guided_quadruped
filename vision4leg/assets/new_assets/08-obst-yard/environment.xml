@@ -1,0 +1,842 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SI metres/kg/seconds/radians, Z-up. Bodies attach to world at their explicit origin; mesh vertices localized from the authored world rest pose. Diagonal inertias are about COM in world-aligned rest axes. Visual geoms of movable or split-contact objects are massless and non-colliding. Joint limits use native soft constraints. No robot, controller, plugins or fluids/soil. -->
+<mujoco model="nova_environment">
+  <compiler angle="radian" autolimits="true" />
+  <option gravity="0 0 -9.81" timestep="0.002" integrator="implicitfast" />
+  <size memory="146M" />
+  <asset>
+    <mesh name="object_0000" file="meshes/object_0000.obj" />
+    <mesh name="object_0001" file="meshes/object_0001.obj" />
+    <mesh name="object_0001_auto_00" file="meshes/object_0001_auto_00.obj" />
+    <mesh name="object_0001_auto_01" file="meshes/object_0001_auto_01.obj" />
+    <mesh name="object_0001_auto_02" file="meshes/object_0001_auto_02.obj" />
+    <mesh name="object_0001_auto_03" file="meshes/object_0001_auto_03.obj" />
+    <mesh name="object_0001_auto_04" file="meshes/object_0001_auto_04.obj" />
+    <mesh name="object_0001_auto_05" file="meshes/object_0001_auto_05.obj" />
+    <mesh name="object_0001_auto_06" file="meshes/object_0001_auto_06.obj" />
+    <mesh name="object_0001_auto_07" file="meshes/object_0001_auto_07.obj" />
+    <mesh name="object_0001_auto_08" file="meshes/object_0001_auto_08.obj" />
+    <mesh name="object_0001_auto_09" file="meshes/object_0001_auto_09.obj" />
+    <mesh name="object_0001_auto_10" file="meshes/object_0001_auto_10.obj" />
+    <mesh name="object_0001_auto_11" file="meshes/object_0001_auto_11.obj" />
+    <mesh name="object_0001_auto_12" file="meshes/object_0001_auto_12.obj" />
+    <mesh name="object_0001_auto_13" file="meshes/object_0001_auto_13.obj" />
+    <mesh name="object_0002" file="meshes/object_0002.obj" />
+    <mesh name="object_0002_auto_00" file="meshes/object_0002_auto_00.obj" />
+    <mesh name="object_0002_auto_01" file="meshes/object_0002_auto_01.obj" />
+    <mesh name="object_0002_auto_02" file="meshes/object_0002_auto_02.obj" />
+    <mesh name="object_0002_auto_03" file="meshes/object_0002_auto_03.obj" />
+    <mesh name="object_0002_auto_04" file="meshes/object_0002_auto_04.obj" />
+    <mesh name="object_0002_auto_05" file="meshes/object_0002_auto_05.obj" />
+    <mesh name="object_0002_auto_06" file="meshes/object_0002_auto_06.obj" />
+    <mesh name="object_0002_auto_07" file="meshes/object_0002_auto_07.obj" />
+    <mesh name="object_0002_auto_08" file="meshes/object_0002_auto_08.obj" />
+    <mesh name="object_0002_auto_09" file="meshes/object_0002_auto_09.obj" />
+    <mesh name="object_0002_auto_10" file="meshes/object_0002_auto_10.obj" />
+    <mesh name="object_0002_auto_11" file="meshes/object_0002_auto_11.obj" />
+    <mesh name="object_0002_auto_12" file="meshes/object_0002_auto_12.obj" />
+    <mesh name="object_0002_auto_13" file="meshes/object_0002_auto_13.obj" />
+    <mesh name="object_0003" file="meshes/object_0003.obj" />
+    <mesh name="object_0003_auto_00" file="meshes/object_0003_auto_00.obj" />
+    <mesh name="object_0003_auto_01" file="meshes/object_0003_auto_01.obj" />
+    <mesh name="object_0003_auto_02" file="meshes/object_0003_auto_02.obj" />
+    <mesh name="object_0003_auto_03" file="meshes/object_0003_auto_03.obj" />
+    <mesh name="object_0003_auto_04" file="meshes/object_0003_auto_04.obj" />
+    <mesh name="object_0003_auto_05" file="meshes/object_0003_auto_05.obj" />
+    <mesh name="object_0003_auto_06" file="meshes/object_0003_auto_06.obj" />
+    <mesh name="object_0003_auto_07" file="meshes/object_0003_auto_07.obj" />
+    <mesh name="object_0004" file="meshes/object_0004.obj" />
+    <mesh name="object_0004_auto_00" file="meshes/object_0004_auto_00.obj" />
+    <mesh name="object_0004_auto_01" file="meshes/object_0004_auto_01.obj" />
+    <mesh name="object_0004_auto_02" file="meshes/object_0004_auto_02.obj" />
+    <mesh name="object_0004_auto_03" file="meshes/object_0004_auto_03.obj" />
+    <mesh name="object_0004_auto_04" file="meshes/object_0004_auto_04.obj" />
+    <mesh name="object_0004_auto_05" file="meshes/object_0004_auto_05.obj" />
+    <mesh name="object_0004_auto_06" file="meshes/object_0004_auto_06.obj" />
+    <mesh name="object_0004_auto_07" file="meshes/object_0004_auto_07.obj" />
+    <mesh name="object_0005" file="meshes/object_0005.obj" />
+    <mesh name="object_0006" file="meshes/object_0006.obj" />
+    <mesh name="object_0007" file="meshes/object_0007.obj" />
+    <mesh name="object_0008" file="meshes/object_0008.obj" />
+    <mesh name="object_0009" file="meshes/object_0009.obj" />
+    <mesh name="object_0009_auto_00" file="meshes/object_0009_auto_00.obj" />
+    <mesh name="object_0009_auto_01" file="meshes/object_0009_auto_01.obj" />
+    <mesh name="object_0009_auto_02" file="meshes/object_0009_auto_02.obj" />
+    <mesh name="object_0009_auto_03" file="meshes/object_0009_auto_03.obj" />
+    <mesh name="object_0009_auto_04" file="meshes/object_0009_auto_04.obj" />
+    <mesh name="object_0009_auto_05" file="meshes/object_0009_auto_05.obj" />
+    <mesh name="object_0009_auto_06" file="meshes/object_0009_auto_06.obj" />
+    <mesh name="object_0009_auto_07" file="meshes/object_0009_auto_07.obj" />
+    <mesh name="object_0009_auto_08" file="meshes/object_0009_auto_08.obj" />
+    <mesh name="object_0009_auto_09" file="meshes/object_0009_auto_09.obj" />
+    <mesh name="object_0009_auto_10" file="meshes/object_0009_auto_10.obj" />
+    <mesh name="object_0009_auto_11" file="meshes/object_0009_auto_11.obj" />
+    <mesh name="object_0009_auto_12" file="meshes/object_0009_auto_12.obj" />
+    <mesh name="object_0009_auto_13" file="meshes/object_0009_auto_13.obj" />
+    <mesh name="object_0009_auto_14" file="meshes/object_0009_auto_14.obj" />
+    <mesh name="object_0009_auto_15" file="meshes/object_0009_auto_15.obj" />
+    <mesh name="object_0009_auto_16" file="meshes/object_0009_auto_16.obj" />
+    <mesh name="object_0009_auto_17" file="meshes/object_0009_auto_17.obj" />
+    <mesh name="object_0009_auto_18" file="meshes/object_0009_auto_18.obj" />
+    <mesh name="object_0009_auto_19" file="meshes/object_0009_auto_19.obj" />
+    <mesh name="object_0009_auto_20" file="meshes/object_0009_auto_20.obj" />
+    <mesh name="object_0009_auto_21" file="meshes/object_0009_auto_21.obj" />
+    <mesh name="object_0009_auto_22" file="meshes/object_0009_auto_22.obj" />
+    <mesh name="object_0009_auto_23" file="meshes/object_0009_auto_23.obj" />
+    <mesh name="object_0010" file="meshes/object_0010.obj" />
+    <mesh name="object_0011" file="meshes/object_0011.obj" />
+    <mesh name="object_0012" file="meshes/object_0012.obj" />
+    <mesh name="object_0013" file="meshes/object_0013.obj" />
+    <mesh name="object_0013_auto_00" file="meshes/object_0013_auto_00.obj" />
+    <mesh name="object_0013_auto_01" file="meshes/object_0013_auto_01.obj" />
+    <mesh name="object_0013_auto_02" file="meshes/object_0013_auto_02.obj" />
+    <mesh name="object_0013_auto_03" file="meshes/object_0013_auto_03.obj" />
+    <mesh name="object_0013_auto_04" file="meshes/object_0013_auto_04.obj" />
+    <mesh name="object_0013_auto_05" file="meshes/object_0013_auto_05.obj" />
+    <mesh name="object_0013_auto_06" file="meshes/object_0013_auto_06.obj" />
+    <mesh name="object_0013_auto_07" file="meshes/object_0013_auto_07.obj" />
+    <mesh name="object_0014" file="meshes/object_0014.obj" />
+    <mesh name="object_0014_auto_00" file="meshes/object_0014_auto_00.obj" />
+    <mesh name="object_0014_auto_01" file="meshes/object_0014_auto_01.obj" />
+    <mesh name="object_0014_auto_02" file="meshes/object_0014_auto_02.obj" />
+    <mesh name="object_0015" file="meshes/object_0015.obj" />
+    <mesh name="object_0016" file="meshes/object_0016.obj" />
+    <mesh name="object_0016_auto_00" file="meshes/object_0016_auto_00.obj" />
+    <mesh name="object_0016_auto_01" file="meshes/object_0016_auto_01.obj" />
+    <mesh name="object_0016_auto_02" file="meshes/object_0016_auto_02.obj" />
+    <mesh name="object_0017" file="meshes/object_0017.obj" />
+    <mesh name="object_0018" file="meshes/object_0018.obj" />
+    <mesh name="object_0018_auto_00" file="meshes/object_0018_auto_00.obj" />
+    <mesh name="object_0018_auto_01" file="meshes/object_0018_auto_01.obj" />
+    <mesh name="object_0018_auto_02" file="meshes/object_0018_auto_02.obj" />
+    <mesh name="object_0019" file="meshes/object_0019.obj" />
+    <mesh name="object_0020" file="meshes/object_0020.obj" />
+    <mesh name="object_0020_auto_00" file="meshes/object_0020_auto_00.obj" />
+    <mesh name="object_0020_auto_01" file="meshes/object_0020_auto_01.obj" />
+    <mesh name="object_0020_auto_02" file="meshes/object_0020_auto_02.obj" />
+    <mesh name="object_0021" file="meshes/object_0021.obj" />
+    <mesh name="object_0022" file="meshes/object_0022.obj" />
+    <mesh name="object_0022_auto_00" file="meshes/object_0022_auto_00.obj" />
+    <mesh name="object_0022_auto_01" file="meshes/object_0022_auto_01.obj" />
+    <mesh name="object_0022_auto_02" file="meshes/object_0022_auto_02.obj" />
+    <mesh name="object_0022_auto_03" file="meshes/object_0022_auto_03.obj" />
+    <mesh name="object_0022_auto_04" file="meshes/object_0022_auto_04.obj" />
+    <mesh name="object_0023" file="meshes/object_0023.obj" />
+    <mesh name="object_0023_auto_00" file="meshes/object_0023_auto_00.obj" />
+    <mesh name="object_0023_auto_01" file="meshes/object_0023_auto_01.obj" />
+    <mesh name="object_0023_auto_02" file="meshes/object_0023_auto_02.obj" />
+    <mesh name="object_0023_auto_03" file="meshes/object_0023_auto_03.obj" />
+    <mesh name="object_0023_auto_04" file="meshes/object_0023_auto_04.obj" />
+    <mesh name="object_0024" file="meshes/object_0024.obj" />
+    <mesh name="object_0025" file="meshes/object_0025.obj" />
+    <mesh name="object_0026" file="meshes/object_0026.obj" />
+    <mesh name="object_0026_auto_00" file="meshes/object_0026_auto_00.obj" />
+    <mesh name="object_0026_auto_01" file="meshes/object_0026_auto_01.obj" />
+    <mesh name="object_0027" file="meshes/object_0027.obj" />
+    <mesh name="object_0027_auto_00" file="meshes/object_0027_auto_00.obj" />
+    <mesh name="object_0027_auto_01" file="meshes/object_0027_auto_01.obj" />
+    <mesh name="object_0027_auto_02" file="meshes/object_0027_auto_02.obj" />
+    <mesh name="object_0027_auto_03" file="meshes/object_0027_auto_03.obj" />
+    <mesh name="object_0027_auto_04" file="meshes/object_0027_auto_04.obj" />
+    <mesh name="object_0027_auto_05" file="meshes/object_0027_auto_05.obj" />
+    <mesh name="object_0027_auto_06" file="meshes/object_0027_auto_06.obj" />
+    <mesh name="object_0027_auto_07" file="meshes/object_0027_auto_07.obj" />
+    <mesh name="object_0028" file="meshes/object_0028.obj" />
+    <mesh name="object_0028_auto_00" file="meshes/object_0028_auto_00.obj" />
+    <mesh name="object_0028_auto_01" file="meshes/object_0028_auto_01.obj" />
+    <mesh name="object_0028_auto_02" file="meshes/object_0028_auto_02.obj" />
+    <mesh name="object_0028_auto_03" file="meshes/object_0028_auto_03.obj" />
+    <mesh name="object_0029" file="meshes/object_0029.obj" />
+    <mesh name="object_0030" file="meshes/object_0030.obj" />
+    <mesh name="object_0031" file="meshes/object_0031.obj" />
+    <mesh name="object_0032" file="meshes/object_0032.obj" />
+    <mesh name="object_0033" file="meshes/object_0033.obj" />
+    <mesh name="object_0033_auto_00" file="meshes/object_0033_auto_00.obj" />
+    <mesh name="object_0033_auto_01" file="meshes/object_0033_auto_01.obj" />
+    <mesh name="object_0033_auto_02" file="meshes/object_0033_auto_02.obj" />
+    <mesh name="object_0033_auto_03" file="meshes/object_0033_auto_03.obj" />
+    <mesh name="object_0033_auto_04" file="meshes/object_0033_auto_04.obj" />
+    <mesh name="object_0033_auto_05" file="meshes/object_0033_auto_05.obj" />
+    <mesh name="object_0033_auto_06" file="meshes/object_0033_auto_06.obj" />
+    <mesh name="object_0033_auto_07" file="meshes/object_0033_auto_07.obj" />
+    <mesh name="object_0033_auto_08" file="meshes/object_0033_auto_08.obj" />
+    <mesh name="object_0033_auto_09" file="meshes/object_0033_auto_09.obj" />
+    <mesh name="object_0034" file="meshes/object_0034.obj" />
+    <mesh name="object_0035" file="meshes/object_0035.obj" />
+    <mesh name="object_0035_auto_00" file="meshes/object_0035_auto_00.obj" />
+    <mesh name="object_0035_auto_01" file="meshes/object_0035_auto_01.obj" />
+    <mesh name="object_0036" file="meshes/object_0036.obj" />
+    <mesh name="object_0036_auto_00" file="meshes/object_0036_auto_00.obj" />
+    <mesh name="object_0036_auto_01" file="meshes/object_0036_auto_01.obj" />
+    <mesh name="object_0036_auto_02" file="meshes/object_0036_auto_02.obj" />
+    <mesh name="object_0036_auto_03" file="meshes/object_0036_auto_03.obj" />
+    <mesh name="object_0036_auto_04" file="meshes/object_0036_auto_04.obj" />
+    <mesh name="object_0036_auto_05" file="meshes/object_0036_auto_05.obj" />
+    <mesh name="object_0036_auto_06" file="meshes/object_0036_auto_06.obj" />
+    <mesh name="object_0037" file="meshes/object_0037.obj" />
+    <mesh name="object_0037_collision_00" file="meshes/object_0037_collision_00.obj" />
+    <mesh name="object_0037_collision_01" file="meshes/object_0037_collision_01.obj" />
+    <mesh name="object_0037_collision_02" file="meshes/object_0037_collision_02.obj" />
+    <mesh name="object_0037_collision_03" file="meshes/object_0037_collision_03.obj" />
+    <mesh name="object_0037_collision_04" file="meshes/object_0037_collision_04.obj" />
+    <mesh name="object_0037_collision_05" file="meshes/object_0037_collision_05.obj" />
+    <mesh name="object_0037_collision_06" file="meshes/object_0037_collision_06.obj" />
+    <mesh name="object_0037_collision_07" file="meshes/object_0037_collision_07.obj" />
+    <mesh name="object_0037_collision_08" file="meshes/object_0037_collision_08.obj" />
+    <mesh name="object_0038" file="meshes/object_0038.obj" />
+    <mesh name="object_0038_collision_00" file="meshes/object_0038_collision_00.obj" />
+    <mesh name="object_0038_collision_01" file="meshes/object_0038_collision_01.obj" />
+    <mesh name="object_0038_collision_02" file="meshes/object_0038_collision_02.obj" />
+    <mesh name="object_0039" file="meshes/object_0039.obj" />
+    <mesh name="object_0039_collision_00" file="meshes/object_0039_collision_00.obj" />
+    <mesh name="object_0039_collision_01" file="meshes/object_0039_collision_01.obj" />
+    <mesh name="object_0039_collision_02" file="meshes/object_0039_collision_02.obj" />
+    <mesh name="object_0040" file="meshes/object_0040.obj" />
+    <mesh name="object_0040_collision_00" file="meshes/object_0040_collision_00.obj" />
+    <mesh name="object_0040_collision_01" file="meshes/object_0040_collision_01.obj" />
+    <mesh name="object_0040_collision_02" file="meshes/object_0040_collision_02.obj" />
+    <mesh name="object_0041" file="meshes/object_0041.obj" />
+    <mesh name="object_0041_auto_00" file="meshes/object_0041_auto_00.obj" />
+    <mesh name="object_0041_auto_01" file="meshes/object_0041_auto_01.obj" />
+    <mesh name="object_0041_auto_02" file="meshes/object_0041_auto_02.obj" />
+    <mesh name="object_0041_auto_03" file="meshes/object_0041_auto_03.obj" />
+    <mesh name="object_0041_auto_04" file="meshes/object_0041_auto_04.obj" />
+    <mesh name="object_0041_auto_05" file="meshes/object_0041_auto_05.obj" />
+    <mesh name="object_0041_auto_06" file="meshes/object_0041_auto_06.obj" />
+    <mesh name="object_0042" file="meshes/object_0042.obj" />
+    <mesh name="object_0042_collision_00" file="meshes/object_0042_collision_00.obj" />
+    <mesh name="object_0042_collision_01" file="meshes/object_0042_collision_01.obj" />
+    <mesh name="object_0042_collision_02" file="meshes/object_0042_collision_02.obj" />
+    <mesh name="object_0042_collision_03" file="meshes/object_0042_collision_03.obj" />
+    <mesh name="object_0042_collision_04" file="meshes/object_0042_collision_04.obj" />
+    <mesh name="object_0043" file="meshes/object_0043.obj" />
+    <mesh name="object_0043_auto_00" file="meshes/object_0043_auto_00.obj" />
+    <mesh name="object_0043_auto_01" file="meshes/object_0043_auto_01.obj" />
+    <mesh name="object_0043_auto_02" file="meshes/object_0043_auto_02.obj" />
+    <mesh name="object_0043_auto_03" file="meshes/object_0043_auto_03.obj" />
+    <mesh name="object_0043_auto_04" file="meshes/object_0043_auto_04.obj" />
+    <mesh name="object_0043_auto_05" file="meshes/object_0043_auto_05.obj" />
+    <mesh name="object_0043_auto_06" file="meshes/object_0043_auto_06.obj" />
+    <mesh name="object_0043_auto_07" file="meshes/object_0043_auto_07.obj" />
+    <mesh name="object_0043_auto_08" file="meshes/object_0043_auto_08.obj" />
+    <mesh name="object_0043_auto_09" file="meshes/object_0043_auto_09.obj" />
+    <mesh name="object_0043_auto_10" file="meshes/object_0043_auto_10.obj" />
+    <mesh name="object_0044" file="meshes/object_0044.obj" />
+    <mesh name="object_0044_collision_00" file="meshes/object_0044_collision_00.obj" />
+    <mesh name="object_0045" file="meshes/object_0045.obj" />
+    <mesh name="object_0045_collision_00" file="meshes/object_0045_collision_00.obj" />
+    <mesh name="object_0046" file="meshes/object_0046.obj" />
+    <mesh name="object_0046_auto_00" file="meshes/object_0046_auto_00.obj" />
+    <mesh name="object_0046_auto_01" file="meshes/object_0046_auto_01.obj" />
+    <mesh name="object_0046_auto_02" file="meshes/object_0046_auto_02.obj" />
+    <mesh name="object_0046_auto_03" file="meshes/object_0046_auto_03.obj" />
+    <mesh name="object_0046_auto_04" file="meshes/object_0046_auto_04.obj" />
+    <mesh name="object_0046_auto_05" file="meshes/object_0046_auto_05.obj" />
+    <mesh name="object_0046_auto_06" file="meshes/object_0046_auto_06.obj" />
+    <mesh name="object_0046_auto_07" file="meshes/object_0046_auto_07.obj" />
+    <mesh name="object_0046_auto_08" file="meshes/object_0046_auto_08.obj" />
+    <mesh name="object_0046_auto_09" file="meshes/object_0046_auto_09.obj" />
+    <mesh name="object_0046_auto_10" file="meshes/object_0046_auto_10.obj" />
+    <mesh name="object_0046_auto_11" file="meshes/object_0046_auto_11.obj" />
+    <mesh name="object_0046_auto_12" file="meshes/object_0046_auto_12.obj" />
+    <mesh name="object_0046_auto_13" file="meshes/object_0046_auto_13.obj" />
+    <mesh name="object_0046_auto_14" file="meshes/object_0046_auto_14.obj" />
+    <mesh name="object_0046_auto_15" file="meshes/object_0046_auto_15.obj" />
+    <mesh name="object_0046_auto_16" file="meshes/object_0046_auto_16.obj" />
+    <mesh name="object_0046_auto_17" file="meshes/object_0046_auto_17.obj" />
+    <mesh name="object_0047" file="meshes/object_0047.obj" />
+    <mesh name="object_0047_collision_00" file="meshes/object_0047_collision_00.obj" />
+    <mesh name="object_0047_collision_01" file="meshes/object_0047_collision_01.obj" />
+    <mesh name="object_0048" file="meshes/object_0048.obj" />
+    <mesh name="object_0048_collision_00" file="meshes/object_0048_collision_00.obj" />
+    <mesh name="object_0048_collision_01" file="meshes/object_0048_collision_01.obj" />
+    <mesh name="object_0049" file="meshes/object_0049.obj" />
+    <mesh name="object_0049_auto_00" file="meshes/object_0049_auto_00.obj" />
+    <mesh name="object_0049_auto_01" file="meshes/object_0049_auto_01.obj" />
+    <mesh name="object_0049_auto_02" file="meshes/object_0049_auto_02.obj" />
+    <mesh name="object_0049_auto_03" file="meshes/object_0049_auto_03.obj" />
+    <mesh name="object_0050" file="meshes/object_0050.obj" />
+    <mesh name="object_0050_collision_00" file="meshes/object_0050_collision_00.obj" />
+    <mesh name="object_0050_collision_01" file="meshes/object_0050_collision_01.obj" />
+    <mesh name="object_0051" file="meshes/object_0051.obj" />
+    <mesh name="object_0051_collision_00" file="meshes/object_0051_collision_00.obj" />
+    <mesh name="object_0051_collision_01" file="meshes/object_0051_collision_01.obj" />
+    <mesh name="object_0051_collision_02" file="meshes/object_0051_collision_02.obj" />
+    <mesh name="object_0052" file="meshes/object_0052.obj" />
+    <mesh name="object_0052_auto_00" file="meshes/object_0052_auto_00.obj" />
+    <mesh name="object_0052_auto_01" file="meshes/object_0052_auto_01.obj" />
+    <mesh name="object_0052_auto_02" file="meshes/object_0052_auto_02.obj" />
+    <mesh name="object_0052_auto_03" file="meshes/object_0052_auto_03.obj" />
+    <mesh name="object_0052_auto_04" file="meshes/object_0052_auto_04.obj" />
+    <mesh name="object_0052_auto_05" file="meshes/object_0052_auto_05.obj" />
+    <mesh name="object_0052_auto_06" file="meshes/object_0052_auto_06.obj" />
+    <mesh name="object_0052_auto_07" file="meshes/object_0052_auto_07.obj" />
+    <mesh name="object_0052_auto_08" file="meshes/object_0052_auto_08.obj" />
+    <mesh name="object_0052_auto_09" file="meshes/object_0052_auto_09.obj" />
+    <mesh name="object_0052_auto_10" file="meshes/object_0052_auto_10.obj" />
+    <mesh name="object_0052_auto_11" file="meshes/object_0052_auto_11.obj" />
+    <mesh name="object_0052_auto_12" file="meshes/object_0052_auto_12.obj" />
+    <mesh name="object_0052_auto_13" file="meshes/object_0052_auto_13.obj" />
+    <mesh name="object_0052_auto_14" file="meshes/object_0052_auto_14.obj" />
+    <mesh name="object_0052_auto_15" file="meshes/object_0052_auto_15.obj" />
+    <mesh name="object_0052_auto_16" file="meshes/object_0052_auto_16.obj" />
+    <mesh name="object_0053" file="meshes/object_0053.obj" />
+    <mesh name="object_0053_collision_00" file="meshes/object_0053_collision_00.obj" />
+    <mesh name="object_0053_collision_01" file="meshes/object_0053_collision_01.obj" />
+    <mesh name="object_0054" file="meshes/object_0054.obj" />
+    <mesh name="object_0054_auto_00" file="meshes/object_0054_auto_00.obj" />
+    <mesh name="object_0054_auto_01" file="meshes/object_0054_auto_01.obj" />
+    <mesh name="object_0054_auto_02" file="meshes/object_0054_auto_02.obj" />
+    <mesh name="object_0054_auto_03" file="meshes/object_0054_auto_03.obj" />
+    <mesh name="object_0054_auto_04" file="meshes/object_0054_auto_04.obj" />
+    <mesh name="object_0054_auto_05" file="meshes/object_0054_auto_05.obj" />
+    <mesh name="object_0054_auto_06" file="meshes/object_0054_auto_06.obj" />
+    <mesh name="object_0054_auto_07" file="meshes/object_0054_auto_07.obj" />
+    <mesh name="object_0054_auto_08" file="meshes/object_0054_auto_08.obj" />
+    <mesh name="object_0054_auto_09" file="meshes/object_0054_auto_09.obj" />
+    <mesh name="object_0054_auto_10" file="meshes/object_0054_auto_10.obj" />
+    <mesh name="object_0054_auto_11" file="meshes/object_0054_auto_11.obj" />
+    <mesh name="object_0054_auto_12" file="meshes/object_0054_auto_12.obj" />
+    <mesh name="object_0054_auto_13" file="meshes/object_0054_auto_13.obj" />
+    <mesh name="object_0054_auto_14" file="meshes/object_0054_auto_14.obj" />
+    <mesh name="object_0054_auto_15" file="meshes/object_0054_auto_15.obj" />
+    <mesh name="object_0054_auto_16" file="meshes/object_0054_auto_16.obj" />
+    <mesh name="object_0055" file="meshes/object_0055.obj" />
+    <mesh name="object_0055_collision_00" file="meshes/object_0055_collision_00.obj" />
+    <mesh name="object_0055_collision_01" file="meshes/object_0055_collision_01.obj" />
+    <mesh name="object_0056" file="meshes/object_0056.obj" />
+    <mesh name="object_0056_auto_00" file="meshes/object_0056_auto_00.obj" />
+    <mesh name="object_0056_auto_01" file="meshes/object_0056_auto_01.obj" />
+    <mesh name="object_0056_auto_02" file="meshes/object_0056_auto_02.obj" />
+    <mesh name="object_0056_auto_03" file="meshes/object_0056_auto_03.obj" />
+    <mesh name="object_0056_auto_04" file="meshes/object_0056_auto_04.obj" />
+    <mesh name="object_0056_auto_05" file="meshes/object_0056_auto_05.obj" />
+    <mesh name="object_0056_auto_06" file="meshes/object_0056_auto_06.obj" />
+    <mesh name="object_0056_auto_07" file="meshes/object_0056_auto_07.obj" />
+    <mesh name="object_0056_auto_08" file="meshes/object_0056_auto_08.obj" />
+    <mesh name="object_0056_auto_09" file="meshes/object_0056_auto_09.obj" />
+    <mesh name="object_0056_auto_10" file="meshes/object_0056_auto_10.obj" />
+    <mesh name="object_0056_auto_11" file="meshes/object_0056_auto_11.obj" />
+    <mesh name="object_0056_auto_12" file="meshes/object_0056_auto_12.obj" />
+    <mesh name="object_0056_auto_13" file="meshes/object_0056_auto_13.obj" />
+    <mesh name="object_0057" file="meshes/object_0057.obj" />
+    <mesh name="object_0057_auto_00" file="meshes/object_0057_auto_00.obj" />
+    <mesh name="object_0057_auto_01" file="meshes/object_0057_auto_01.obj" />
+    <mesh name="object_0057_auto_02" file="meshes/object_0057_auto_02.obj" />
+    <mesh name="object_0057_auto_03" file="meshes/object_0057_auto_03.obj" />
+    <mesh name="object_0057_auto_04" file="meshes/object_0057_auto_04.obj" />
+    <mesh name="object_0057_auto_05" file="meshes/object_0057_auto_05.obj" />
+    <mesh name="object_0057_auto_06" file="meshes/object_0057_auto_06.obj" />
+    <mesh name="object_0057_auto_07" file="meshes/object_0057_auto_07.obj" />
+    <mesh name="object_0057_auto_08" file="meshes/object_0057_auto_08.obj" />
+    <mesh name="object_0057_auto_09" file="meshes/object_0057_auto_09.obj" />
+    <mesh name="object_0057_auto_10" file="meshes/object_0057_auto_10.obj" />
+    <mesh name="object_0057_auto_11" file="meshes/object_0057_auto_11.obj" />
+    <mesh name="object_0057_auto_12" file="meshes/object_0057_auto_12.obj" />
+    <mesh name="object_0057_auto_13" file="meshes/object_0057_auto_13.obj" />
+    <mesh name="object_0058" file="meshes/object_0058.obj" />
+    <mesh name="object_0058_auto_00" file="meshes/object_0058_auto_00.obj" />
+    <mesh name="object_0058_auto_01" file="meshes/object_0058_auto_01.obj" />
+    <mesh name="object_0058_auto_02" file="meshes/object_0058_auto_02.obj" />
+    <mesh name="object_0058_auto_03" file="meshes/object_0058_auto_03.obj" />
+    <mesh name="object_0058_auto_04" file="meshes/object_0058_auto_04.obj" />
+    <mesh name="object_0058_auto_05" file="meshes/object_0058_auto_05.obj" />
+    <mesh name="object_0058_auto_06" file="meshes/object_0058_auto_06.obj" />
+    <mesh name="object_0058_auto_07" file="meshes/object_0058_auto_07.obj" />
+    <mesh name="object_0058_auto_08" file="meshes/object_0058_auto_08.obj" />
+    <mesh name="object_0059" file="meshes/object_0059.obj" />
+    <mesh name="object_0060" file="meshes/object_0060.obj" />
+    <mesh name="object_0060_auto_00" file="meshes/object_0060_auto_00.obj" />
+    <mesh name="object_0060_auto_01" file="meshes/object_0060_auto_01.obj" />
+    <mesh name="object_0060_auto_02" file="meshes/object_0060_auto_02.obj" />
+    <mesh name="object_0060_auto_03" file="meshes/object_0060_auto_03.obj" />
+    <mesh name="object_0060_auto_04" file="meshes/object_0060_auto_04.obj" />
+    <mesh name="object_0060_auto_05" file="meshes/object_0060_auto_05.obj" />
+    <mesh name="object_0060_auto_06" file="meshes/object_0060_auto_06.obj" />
+    <mesh name="object_0060_auto_07" file="meshes/object_0060_auto_07.obj" />
+    <mesh name="object_0060_auto_08" file="meshes/object_0060_auto_08.obj" />
+    <mesh name="object_0061" file="meshes/object_0061.obj" />
+    <mesh name="object_0062" file="meshes/object_0062.obj" />
+    <mesh name="object_0062_auto_00" file="meshes/object_0062_auto_00.obj" />
+    <mesh name="object_0062_auto_01" file="meshes/object_0062_auto_01.obj" />
+    <mesh name="object_0062_auto_02" file="meshes/object_0062_auto_02.obj" />
+    <mesh name="object_0062_auto_03" file="meshes/object_0062_auto_03.obj" />
+    <mesh name="object_0062_auto_04" file="meshes/object_0062_auto_04.obj" />
+    <mesh name="object_0062_auto_05" file="meshes/object_0062_auto_05.obj" />
+    <mesh name="object_0062_auto_06" file="meshes/object_0062_auto_06.obj" />
+    <mesh name="object_0062_auto_07" file="meshes/object_0062_auto_07.obj" />
+    <mesh name="object_0062_auto_08" file="meshes/object_0062_auto_08.obj" />
+    <mesh name="object_0062_auto_09" file="meshes/object_0062_auto_09.obj" />
+    <mesh name="object_0062_auto_10" file="meshes/object_0062_auto_10.obj" />
+    <mesh name="object_0062_auto_11" file="meshes/object_0062_auto_11.obj" />
+    <mesh name="object_0062_auto_12" file="meshes/object_0062_auto_12.obj" />
+    <mesh name="object_0063" file="meshes/object_0063.obj" />
+    <mesh name="object_0063_auto_00" file="meshes/object_0063_auto_00.obj" />
+    <mesh name="object_0063_auto_01" file="meshes/object_0063_auto_01.obj" />
+    <mesh name="object_0063_auto_02" file="meshes/object_0063_auto_02.obj" />
+    <mesh name="object_0063_auto_03" file="meshes/object_0063_auto_03.obj" />
+    <mesh name="object_0063_auto_04" file="meshes/object_0063_auto_04.obj" />
+    <mesh name="object_0063_auto_05" file="meshes/object_0063_auto_05.obj" />
+    <mesh name="object_0063_auto_06" file="meshes/object_0063_auto_06.obj" />
+    <mesh name="object_0063_auto_07" file="meshes/object_0063_auto_07.obj" />
+    <mesh name="object_0063_auto_08" file="meshes/object_0063_auto_08.obj" />
+    <mesh name="object_0063_auto_09" file="meshes/object_0063_auto_09.obj" />
+    <mesh name="object_0063_auto_10" file="meshes/object_0063_auto_10.obj" />
+    <mesh name="object_0063_auto_11" file="meshes/object_0063_auto_11.obj" />
+    <mesh name="object_0063_auto_12" file="meshes/object_0063_auto_12.obj" />
+    <mesh name="object_0064" file="meshes/object_0064.obj" />
+    <mesh name="object_0065" file="meshes/object_0065.obj" />
+    <mesh name="object_0066" file="meshes/object_0066.obj" />
+    <mesh name="object_0067" file="meshes/object_0067.obj" />
+    <mesh name="object_0068" file="meshes/object_0068.obj" />
+    <mesh name="object_0069" file="meshes/object_0069.obj" />
+    <mesh name="object_0070" file="meshes/object_0070.obj" />
+    <mesh name="object_0071" file="meshes/object_0071.obj" />
+  </asset>
+  <worldbody>
+    <geom name="object_0000" type="mesh" mesh="object_0000" rgba="0.7 0.7 0.68 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom name="object_0001" type="mesh" mesh="object_0001" rgba="0.2 0.21 0.23 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0001_collision_00" type="mesh" mesh="object_0001_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_01" type="mesh" mesh="object_0001_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_02" type="mesh" mesh="object_0001_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_03" type="mesh" mesh="object_0001_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_04" type="mesh" mesh="object_0001_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_05" type="mesh" mesh="object_0001_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_06" type="mesh" mesh="object_0001_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_07" type="mesh" mesh="object_0001_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_08" type="mesh" mesh="object_0001_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_09" type="mesh" mesh="object_0001_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_10" type="mesh" mesh="object_0001_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_11" type="mesh" mesh="object_0001_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_12" type="mesh" mesh="object_0001_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0001_collision_13" type="mesh" mesh="object_0001_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002" type="mesh" mesh="object_0002" rgba="0.2 0.21 0.23 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0002_collision_00" type="mesh" mesh="object_0002_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_01" type="mesh" mesh="object_0002_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_02" type="mesh" mesh="object_0002_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_03" type="mesh" mesh="object_0002_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_04" type="mesh" mesh="object_0002_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_05" type="mesh" mesh="object_0002_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_06" type="mesh" mesh="object_0002_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_07" type="mesh" mesh="object_0002_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_08" type="mesh" mesh="object_0002_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_09" type="mesh" mesh="object_0002_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_10" type="mesh" mesh="object_0002_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_11" type="mesh" mesh="object_0002_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_12" type="mesh" mesh="object_0002_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0002_collision_13" type="mesh" mesh="object_0002_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003" type="mesh" mesh="object_0003" rgba="0.2 0.21 0.23 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0003_collision_00" type="mesh" mesh="object_0003_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_01" type="mesh" mesh="object_0003_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_02" type="mesh" mesh="object_0003_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_03" type="mesh" mesh="object_0003_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_04" type="mesh" mesh="object_0003_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_05" type="mesh" mesh="object_0003_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_06" type="mesh" mesh="object_0003_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0003_collision_07" type="mesh" mesh="object_0003_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004" type="mesh" mesh="object_0004" rgba="0.2 0.21 0.23 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0004_collision_00" type="mesh" mesh="object_0004_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_01" type="mesh" mesh="object_0004_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_02" type="mesh" mesh="object_0004_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_03" type="mesh" mesh="object_0004_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_04" type="mesh" mesh="object_0004_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_05" type="mesh" mesh="object_0004_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_06" type="mesh" mesh="object_0004_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0004_collision_07" type="mesh" mesh="object_0004_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0005" type="mesh" mesh="object_0005" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0006" type="mesh" mesh="object_0006" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0007" type="mesh" mesh="object_0007" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0008" type="mesh" mesh="object_0008" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0009" type="mesh" mesh="object_0009" rgba="0.27 0.28 0.3 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0009_collision_00" type="mesh" mesh="object_0009_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_01" type="mesh" mesh="object_0009_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_02" type="mesh" mesh="object_0009_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_03" type="mesh" mesh="object_0009_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_04" type="mesh" mesh="object_0009_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_05" type="mesh" mesh="object_0009_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_06" type="mesh" mesh="object_0009_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_07" type="mesh" mesh="object_0009_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_08" type="mesh" mesh="object_0009_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_09" type="mesh" mesh="object_0009_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_10" type="mesh" mesh="object_0009_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_11" type="mesh" mesh="object_0009_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_12" type="mesh" mesh="object_0009_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_13" type="mesh" mesh="object_0009_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_14" type="mesh" mesh="object_0009_auto_14" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_15" type="mesh" mesh="object_0009_auto_15" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_16" type="mesh" mesh="object_0009_auto_16" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_17" type="mesh" mesh="object_0009_auto_17" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_18" type="mesh" mesh="object_0009_auto_18" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_19" type="mesh" mesh="object_0009_auto_19" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_20" type="mesh" mesh="object_0009_auto_20" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_21" type="mesh" mesh="object_0009_auto_21" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_22" type="mesh" mesh="object_0009_auto_22" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0009_collision_23" type="mesh" mesh="object_0009_auto_23" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0010" type="mesh" mesh="object_0010" rgba="0.12 0.66 0.22 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0011" type="mesh" mesh="object_0011" rgba="0.1 0.34 0.86 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0012" type="mesh" mesh="object_0012" rgba="0.95 0.95 0.94 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0013" type="mesh" mesh="object_0013" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0013_collision_00" type="mesh" mesh="object_0013_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_01" type="mesh" mesh="object_0013_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_02" type="mesh" mesh="object_0013_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_03" type="mesh" mesh="object_0013_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_04" type="mesh" mesh="object_0013_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_05" type="mesh" mesh="object_0013_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_06" type="mesh" mesh="object_0013_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0013_collision_07" type="mesh" mesh="object_0013_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0014" type="mesh" mesh="object_0014" rgba="0.58 0.59 0.61 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0014_collision_00" type="mesh" mesh="object_0014_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0014_collision_01" type="mesh" mesh="object_0014_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0014_collision_02" type="mesh" mesh="object_0014_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0015" type="mesh" mesh="object_0015" rgba="0.97 0.97 0.97 1" friction="0.8 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0016" type="mesh" mesh="object_0016" rgba="0.58 0.59 0.61 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0016_collision_00" type="mesh" mesh="object_0016_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0016_collision_01" type="mesh" mesh="object_0016_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0016_collision_02" type="mesh" mesh="object_0016_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0017" type="mesh" mesh="object_0017" rgba="0.97 0.97 0.97 1" friction="0.8 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0018" type="mesh" mesh="object_0018" rgba="0.58 0.59 0.61 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0018_collision_00" type="mesh" mesh="object_0018_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0018_collision_01" type="mesh" mesh="object_0018_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0018_collision_02" type="mesh" mesh="object_0018_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0019" type="mesh" mesh="object_0019" rgba="0.97 0.97 0.97 1" friction="0.8 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0020" type="mesh" mesh="object_0020" rgba="0.58 0.59 0.61 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0020_collision_00" type="mesh" mesh="object_0020_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0020_collision_01" type="mesh" mesh="object_0020_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0020_collision_02" type="mesh" mesh="object_0020_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0021" type="mesh" mesh="object_0021" rgba="0.97 0.97 0.97 1" friction="0.8 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0022" type="mesh" mesh="object_0022" rgba="0.5 0.51 0.53 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0022_collision_00" type="mesh" mesh="object_0022_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0022_collision_01" type="mesh" mesh="object_0022_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0022_collision_02" type="mesh" mesh="object_0022_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0022_collision_03" type="mesh" mesh="object_0022_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0022_collision_04" type="mesh" mesh="object_0022_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0023" type="mesh" mesh="object_0023" rgba="0.93 0.93 0.92 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0023_collision_00" type="mesh" mesh="object_0023_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0023_collision_01" type="mesh" mesh="object_0023_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0023_collision_02" type="mesh" mesh="object_0023_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0023_collision_03" type="mesh" mesh="object_0023_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0023_collision_04" type="mesh" mesh="object_0023_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.7 0 0" />
+    <geom name="object_0024" type="mesh" mesh="object_0024" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom name="object_0025" type="mesh" mesh="object_0025" rgba="0.2 0.21 0.23 1" friction="0.8 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0026" type="mesh" mesh="object_0026" rgba="0.27 0.28 0.3 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0026_collision_00" type="mesh" mesh="object_0026_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom name="object_0026_collision_01" type="mesh" mesh="object_0026_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.8 0 0" />
+    <geom group="1" name="object_0027" type="mesh" mesh="object_0027" rgba="0.22 0.23 0.25 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0027_collision_00" type="mesh" mesh="object_0027_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_01" type="mesh" mesh="object_0027_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_02" type="mesh" mesh="object_0027_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_03" type="mesh" mesh="object_0027_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_04" type="mesh" mesh="object_0027_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_05" type="mesh" mesh="object_0027_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_06" type="mesh" mesh="object_0027_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0027_collision_07" type="mesh" mesh="object_0027_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0028" type="mesh" mesh="object_0028" rgba="0.62 0.64 0.66 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0028_collision_00" type="mesh" mesh="object_0028_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0028_collision_01" type="mesh" mesh="object_0028_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0028_collision_02" type="mesh" mesh="object_0028_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0028_collision_03" type="mesh" mesh="object_0028_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0029" type="mesh" mesh="object_0029" rgba="0.22 0.23 0.25 1" friction="0.5 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0030" type="mesh" mesh="object_0030" rgba="0.12 0.66 0.22 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0031" type="mesh" mesh="object_0031" rgba="1 0.84 0.05 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0032" type="mesh" mesh="object_0032" rgba="0.85 0.08 0.06 1" friction="0.6 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0033" type="mesh" mesh="object_0033" rgba="0.22 0.23 0.25 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0033_collision_00" type="mesh" mesh="object_0033_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_01" type="mesh" mesh="object_0033_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_02" type="mesh" mesh="object_0033_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_03" type="mesh" mesh="object_0033_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_04" type="mesh" mesh="object_0033_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_05" type="mesh" mesh="object_0033_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_06" type="mesh" mesh="object_0033_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_07" type="mesh" mesh="object_0033_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_08" type="mesh" mesh="object_0033_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0033_collision_09" type="mesh" mesh="object_0033_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0034" type="mesh" mesh="object_0034" rgba="1 0.84 0.05 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0035" type="mesh" mesh="object_0035" rgba="0.85 0.08 0.06 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0035_collision_00" type="mesh" mesh="object_0035_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    <geom name="object_0035_collision_01" type="mesh" mesh="object_0035_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    <geom name="object_0036" type="mesh" mesh="object_0036" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0036_collision_00" type="mesh" mesh="object_0036_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_01" type="mesh" mesh="object_0036_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_02" type="mesh" mesh="object_0036_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_03" type="mesh" mesh="object_0036_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_04" type="mesh" mesh="object_0036_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_05" type="mesh" mesh="object_0036_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0036_collision_06" type="mesh" mesh="object_0036_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0037_body" pos="0 -7.15 0.3">
+      <inertial mass="11.0" pos="-2.07442136e-17 0 0.000545454545" diaginertia="1.05753039 1.05753039 2.09575" />
+      <joint name="object_0037_joint" type="hinge" axis="0 0 1" damping="0.0" frictionloss="0.0" limited="false" />
+      <geom name="object_0037" type="mesh" mesh="object_0037" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0037_collision_00" type="mesh" mesh="object_0037_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_01" type="mesh" mesh="object_0037_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_02" type="mesh" mesh="object_0037_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_03" type="mesh" mesh="object_0037_collision_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_04" type="mesh" mesh="object_0037_collision_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_05" type="mesh" mesh="object_0037_collision_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_06" type="mesh" mesh="object_0037_collision_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_07" type="mesh" mesh="object_0037_collision_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0037_collision_08" type="mesh" mesh="object_0037_collision_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0038_body" mocap="true" pos="-3 -5.1 0.25">
+      <geom name="object_0038" type="mesh" mesh="object_0038" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0038_collision_00" type="mesh" mesh="object_0038_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0038_collision_01" type="mesh" mesh="object_0038_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0038_collision_02" type="mesh" mesh="object_0038_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0039_body" mocap="true" pos="0.95 -3.5 0.25">
+      <geom name="object_0039" type="mesh" mesh="object_0039" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0039_collision_00" type="mesh" mesh="object_0039_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0039_collision_01" type="mesh" mesh="object_0039_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0039_collision_02" type="mesh" mesh="object_0039_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0040_body" mocap="true" pos="0.95 -1.18286397 0.25">
+      <geom name="object_0040" type="mesh" mesh="object_0040" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0040_collision_00" type="mesh" mesh="object_0040_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0040_collision_01" type="mesh" mesh="object_0040_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0040_collision_02" type="mesh" mesh="object_0040_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom name="object_0041" type="mesh" mesh="object_0041" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0041_collision_00" type="mesh" mesh="object_0041_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_01" type="mesh" mesh="object_0041_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_02" type="mesh" mesh="object_0041_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_03" type="mesh" mesh="object_0041_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_04" type="mesh" mesh="object_0041_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_05" type="mesh" mesh="object_0041_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0041_collision_06" type="mesh" mesh="object_0041_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0042_body" pos="0 1.43427207 0.3">
+      <inertial mass="21.0" pos="0 -2.22044605e-16 0.000571428571" diaginertia="0.0570421429 10.8222421 10.83245" />
+      <joint name="object_0042_joint" type="hinge" axis="0 0 1" damping="0.0" frictionloss="0.0" limited="false" />
+      <geom name="object_0042" type="mesh" mesh="object_0042" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0042_collision_00" type="mesh" mesh="object_0042_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0042_collision_01" type="mesh" mesh="object_0042_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0042_collision_02" type="mesh" mesh="object_0042_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0042_collision_03" type="mesh" mesh="object_0042_collision_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0042_collision_04" type="mesh" mesh="object_0042_collision_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom group="1" name="object_0043" type="mesh" mesh="object_0043" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0043_collision_00" type="mesh" mesh="object_0043_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_01" type="mesh" mesh="object_0043_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_02" type="mesh" mesh="object_0043_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_03" type="mesh" mesh="object_0043_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_04" type="mesh" mesh="object_0043_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_05" type="mesh" mesh="object_0043_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_06" type="mesh" mesh="object_0043_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_07" type="mesh" mesh="object_0043_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_08" type="mesh" mesh="object_0043_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_09" type="mesh" mesh="object_0043_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0043_collision_10" type="mesh" mesh="object_0043_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0044_body" pos="-2.05 3.76427207 0.43">
+      <inertial mass="34.0" pos="-4.4408921e-16 0 0.0397058824" diaginertia="2.71925714 17.6306304 14.9184934" />
+      <joint name="object_0044_joint" type="slide" axis="1 0 0" damping="0.0" frictionloss="0.0" range="-1.02 1.02" />
+      <geom name="object_0044" type="mesh" mesh="object_0044" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0044_collision_00" type="mesh" mesh="object_0044_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0045_body" pos="2.05 3.76427207 0.43">
+      <inertial mass="34.0" pos="4.4408921e-16 0 0.0397058824" diaginertia="2.71925714 17.6306304 14.9184934" />
+      <joint name="object_0045_joint" type="slide" axis="1 0 0" damping="0.0" frictionloss="0.0" range="-1.02 1.02" />
+      <geom name="object_0045" type="mesh" mesh="object_0045" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0045_collision_00" type="mesh" mesh="object_0045_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom name="object_0046" type="mesh" mesh="object_0046" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" group="2" />
+    <geom name="object_0046_collision_00" type="mesh" mesh="object_0046_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_01" type="mesh" mesh="object_0046_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_02" type="mesh" mesh="object_0046_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_03" type="mesh" mesh="object_0046_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_04" type="mesh" mesh="object_0046_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_05" type="mesh" mesh="object_0046_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_06" type="mesh" mesh="object_0046_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_07" type="mesh" mesh="object_0046_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_08" type="mesh" mesh="object_0046_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_09" type="mesh" mesh="object_0046_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_10" type="mesh" mesh="object_0046_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_11" type="mesh" mesh="object_0046_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_12" type="mesh" mesh="object_0046_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_13" type="mesh" mesh="object_0046_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_14" type="mesh" mesh="object_0046_auto_14" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_15" type="mesh" mesh="object_0046_auto_15" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_16" type="mesh" mesh="object_0046_auto_16" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0046_collision_17" type="mesh" mesh="object_0046_auto_17" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0047_body" pos="0 5.22927207 2.6">
+      <inertial mass="69.0" pos="0 0 -2.02718841" diaginertia="18.6847268 19.4850997 1.70313958" />
+      <joint name="object_0047_joint" type="hinge" axis="0 1 0" damping="0.0" frictionloss="0.0" range="-0.85 0.85" />
+      <geom name="object_0047" type="mesh" mesh="object_0047" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0047_collision_00" type="mesh" mesh="object_0047_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0047_collision_01" type="mesh" mesh="object_0047_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0048_body" pos="0 5.72927207 2.6">
+      <inertial mass="69.0" pos="0 0 -2.02718841" diaginertia="18.6847268 19.4850997 1.70313958" />
+      <joint name="object_0048_joint" type="hinge" axis="0 1 0" damping="0.0" frictionloss="0.0" range="-0.85 0.85" />
+      <geom name="object_0048" type="mesh" mesh="object_0048" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0048_collision_00" type="mesh" mesh="object_0048_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0048_collision_01" type="mesh" mesh="object_0048_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom group="1" name="object_0049" type="mesh" mesh="object_0049" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0049_collision_00" type="mesh" mesh="object_0049_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0049_collision_01" type="mesh" mesh="object_0049_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0049_collision_02" type="mesh" mesh="object_0049_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0049_collision_03" type="mesh" mesh="object_0049_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0050_body" pos="1.2 7.37927207 0.068">
+      <inertial mass="7.6" pos="-0.808355263 8.8817842e-16 -1.38777878e-17" diaginertia="0.0124901333 2.88745291 2.88624277" />
+      <joint name="object_0050_joint" type="hinge" axis="0 0 1" damping="0.0" frictionloss="0.0" range="-0.28 0.28" />
+      <geom name="object_0050" type="mesh" mesh="object_0050" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0050_collision_00" type="mesh" mesh="object_0050_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0050_collision_01" type="mesh" mesh="object_0050_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <body name="object_0051_body" mocap="true" pos="3 2.05 0.4">
+      <geom name="object_0051" type="mesh" mesh="object_0051" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0051_collision_00" type="mesh" mesh="object_0051_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0051_collision_01" type="mesh" mesh="object_0051_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0051_collision_02" type="mesh" mesh="object_0051_collision_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom group="1" name="object_0052" type="mesh" mesh="object_0052" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0052_collision_00" type="mesh" mesh="object_0052_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_01" type="mesh" mesh="object_0052_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_02" type="mesh" mesh="object_0052_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_03" type="mesh" mesh="object_0052_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_04" type="mesh" mesh="object_0052_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_05" type="mesh" mesh="object_0052_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_06" type="mesh" mesh="object_0052_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_07" type="mesh" mesh="object_0052_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_08" type="mesh" mesh="object_0052_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_09" type="mesh" mesh="object_0052_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_10" type="mesh" mesh="object_0052_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_11" type="mesh" mesh="object_0052_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_12" type="mesh" mesh="object_0052_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_13" type="mesh" mesh="object_0052_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_14" type="mesh" mesh="object_0052_auto_14" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_15" type="mesh" mesh="object_0052_auto_15" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0052_collision_16" type="mesh" mesh="object_0052_auto_16" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0053_body" pos="-3.4 7.37927207 0.18">
+      <inertial mass="4.0" pos="-0.0585 0 1.24725" diaginertia="2.42742697 2.53091617 0.104536967" />
+      <joint name="object_0053_joint" type="hinge" axis="0 1 0" damping="0.0" frictionloss="0.0" range="-0.1 0.1" />
+      <geom name="object_0053" type="mesh" mesh="object_0053" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0053_collision_00" type="mesh" mesh="object_0053_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0053_collision_01" type="mesh" mesh="object_0053_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom group="1" name="object_0054" type="mesh" mesh="object_0054" rgba="0.52 0.54 0.57 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0054_collision_00" type="mesh" mesh="object_0054_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_01" type="mesh" mesh="object_0054_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_02" type="mesh" mesh="object_0054_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_03" type="mesh" mesh="object_0054_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_04" type="mesh" mesh="object_0054_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_05" type="mesh" mesh="object_0054_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_06" type="mesh" mesh="object_0054_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_07" type="mesh" mesh="object_0054_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_08" type="mesh" mesh="object_0054_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_09" type="mesh" mesh="object_0054_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_10" type="mesh" mesh="object_0054_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_11" type="mesh" mesh="object_0054_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_12" type="mesh" mesh="object_0054_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_13" type="mesh" mesh="object_0054_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_14" type="mesh" mesh="object_0054_auto_14" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_15" type="mesh" mesh="object_0054_auto_15" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0054_collision_16" type="mesh" mesh="object_0054_auto_16" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <body name="object_0055_body" pos="3.4 7.37927207 0.18">
+      <inertial mass="4.0" pos="0.0585 0 1.24725" diaginertia="2.42742697 2.53091617 0.104536967" />
+      <joint name="object_0055_joint" type="hinge" axis="0 1 0" damping="0.0" frictionloss="0.0" range="-0.1 0.1" />
+      <geom name="object_0055" type="mesh" mesh="object_0055" rgba="1 0.4 0 1" contype="0" conaffinity="0" mass="0" group="2" />
+      <geom name="object_0055_collision_00" type="mesh" mesh="object_0055_collision_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+      <geom name="object_0055_collision_01" type="mesh" mesh="object_0055_collision_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.6 0 0" />
+    </body>
+    <geom group="1" name="object_0056" type="mesh" mesh="object_0056" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0056_collision_00" type="mesh" mesh="object_0056_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_01" type="mesh" mesh="object_0056_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_02" type="mesh" mesh="object_0056_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_03" type="mesh" mesh="object_0056_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_04" type="mesh" mesh="object_0056_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_05" type="mesh" mesh="object_0056_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_06" type="mesh" mesh="object_0056_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_07" type="mesh" mesh="object_0056_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_08" type="mesh" mesh="object_0056_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_09" type="mesh" mesh="object_0056_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_10" type="mesh" mesh="object_0056_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_11" type="mesh" mesh="object_0056_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_12" type="mesh" mesh="object_0056_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0056_collision_13" type="mesh" mesh="object_0056_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0057" type="mesh" mesh="object_0057" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0057_collision_00" type="mesh" mesh="object_0057_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_01" type="mesh" mesh="object_0057_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_02" type="mesh" mesh="object_0057_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_03" type="mesh" mesh="object_0057_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_04" type="mesh" mesh="object_0057_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_05" type="mesh" mesh="object_0057_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_06" type="mesh" mesh="object_0057_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_07" type="mesh" mesh="object_0057_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_08" type="mesh" mesh="object_0057_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_09" type="mesh" mesh="object_0057_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_10" type="mesh" mesh="object_0057_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_11" type="mesh" mesh="object_0057_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_12" type="mesh" mesh="object_0057_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0057_collision_13" type="mesh" mesh="object_0057_auto_13" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0058" type="mesh" mesh="object_0058" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0058_collision_00" type="mesh" mesh="object_0058_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_01" type="mesh" mesh="object_0058_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_02" type="mesh" mesh="object_0058_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_03" type="mesh" mesh="object_0058_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_04" type="mesh" mesh="object_0058_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_05" type="mesh" mesh="object_0058_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_06" type="mesh" mesh="object_0058_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_07" type="mesh" mesh="object_0058_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0058_collision_08" type="mesh" mesh="object_0058_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0059" type="mesh" mesh="object_0059" rgba="1 0.84 0.05 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0060" type="mesh" mesh="object_0060" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0060_collision_00" type="mesh" mesh="object_0060_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_01" type="mesh" mesh="object_0060_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_02" type="mesh" mesh="object_0060_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_03" type="mesh" mesh="object_0060_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_04" type="mesh" mesh="object_0060_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_05" type="mesh" mesh="object_0060_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_06" type="mesh" mesh="object_0060_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_07" type="mesh" mesh="object_0060_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0060_collision_08" type="mesh" mesh="object_0060_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0061" type="mesh" mesh="object_0061" rgba="1 0.84 0.05 1" friction="0.9 0 0" contype="1" conaffinity="1" />
+    <geom group="1" name="object_0062" type="mesh" mesh="object_0062" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0062_collision_00" type="mesh" mesh="object_0062_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_01" type="mesh" mesh="object_0062_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_02" type="mesh" mesh="object_0062_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_03" type="mesh" mesh="object_0062_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_04" type="mesh" mesh="object_0062_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_05" type="mesh" mesh="object_0062_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_06" type="mesh" mesh="object_0062_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_07" type="mesh" mesh="object_0062_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_08" type="mesh" mesh="object_0062_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_09" type="mesh" mesh="object_0062_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_10" type="mesh" mesh="object_0062_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_11" type="mesh" mesh="object_0062_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0062_collision_12" type="mesh" mesh="object_0062_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0063" type="mesh" mesh="object_0063" rgba="0.4 0.42 0.45 1" contype="0" conaffinity="0" mass="0" />
+    <geom name="object_0063_collision_00" type="mesh" mesh="object_0063_auto_00" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_01" type="mesh" mesh="object_0063_auto_01" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_02" type="mesh" mesh="object_0063_auto_02" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_03" type="mesh" mesh="object_0063_auto_03" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_04" type="mesh" mesh="object_0063_auto_04" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_05" type="mesh" mesh="object_0063_auto_05" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_06" type="mesh" mesh="object_0063_auto_06" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_07" type="mesh" mesh="object_0063_auto_07" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_08" type="mesh" mesh="object_0063_auto_08" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_09" type="mesh" mesh="object_0063_auto_09" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_10" type="mesh" mesh="object_0063_auto_10" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_11" type="mesh" mesh="object_0063_auto_11" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom name="object_0063_collision_12" type="mesh" mesh="object_0063_auto_12" mass="0" group="3" rgba="0 0 0 0" contype="1" conaffinity="1" condim="3" friction="0.5 0 0" />
+    <geom group="1" name="object_0064" type="mesh" mesh="object_0064" rgba="0.95 0.95 0.94 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0065" type="mesh" mesh="object_0065" rgba="0.95 0.95 0.94 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0066" type="mesh" mesh="object_0066" rgba="1 0.8 0 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0067" type="mesh" mesh="object_0067" rgba="0.07 0.07 0.08 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0068" type="mesh" mesh="object_0068" rgba="0.12 0.66 0.22 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom name="object_0069" type="mesh" mesh="object_0069" rgba="0.1 0.34 0.86 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0070" type="mesh" mesh="object_0070" rgba="1 0.84 0.05 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <geom group="1" name="object_0071" type="mesh" mesh="object_0071" rgba="0.56 0.56 0.55 1" friction="0.9 0 0" contype="0" conaffinity="0" />
+    <site name="spawn" pos="0 -8.9 0.45" size="0.03" rgba="0 1 0 .4" />
+    <site name="goal" pos="0 8.9 0" size="0.03" rgba="0 1 0 .4" />
+  </worldbody>
+  <actuator>
+    <velocity name="object_0037_drive" joint="object_0037_joint" kv="1100.0" />
+    <velocity name="object_0042_drive" joint="object_0042_joint" kv="2100.0" />
+    <position name="object_0044_drive" joint="object_0044_joint" kp="10200.0" kv="145.7" />
+    <position name="object_0045_drive" joint="object_0045_joint" kp="10200.0" kv="145.7" />
+    <position name="object_0047_drive" joint="object_0047_joint" kp="20700.0" kv="295.7" />
+    <position name="object_0048_drive" joint="object_0048_joint" kp="20700.0" kv="295.7" />
+    <position name="object_0050_drive" joint="object_0050_joint" kp="2280.0" kv="32.6" />
+    <position name="object_0053_drive" joint="object_0053_joint" kp="1200.0" kv="17.1" />
+    <position name="object_0055_drive" joint="object_0055_joint" kp="1200.0" kv="17.1" />
+  </actuator>
+</mujoco>

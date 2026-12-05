@@ -274,6 +274,7 @@ class TerrainType(enum.Enum):
   LOCOMOTION_CURRICULUM_TILE = 21
   WAREHOUSE_BAY = 22
   OPEN_PLAN_OFFICE = 23
+  GO2_OBSTACLE_YARD = 24
 
 
 
@@ -302,7 +303,8 @@ TerrainTypeDict = {
   "demolition_yard_rubble": TerrainType.DEMOLITION_YARD_RUBBLE,
   "locomotion_curriculum_tile": TerrainType.LOCOMOTION_CURRICULUM_TILE,
   "warehouse_bay": TerrainType.WAREHOUSE_BAY,
-  "open_plan_office": TerrainType.OPEN_PLAN_OFFICE
+  "open_plan_office": TerrainType.OPEN_PLAN_OFFICE,
+  "go2_obstacle_yard": TerrainType.GO2_OBSTACLE_YARD
 }
 
 
@@ -328,10 +330,11 @@ QUADRUPED_INIT_POSITION = {
   'narrow_corridor': [0, -4.25, 0.5],
   'wavy_training_pad': [0, -10, 0.5353914889742032],
   'hillside_with_stream': [0.0, -26.0, 0.3497408677939201],
-  'demolition_yard_rubble': [0.0, -11.0, 0.6005894006722073],
+  'demolition_yard_rubble': [0.0, -8.0, 0.6005894006722073],
   'locomotion_curriculum_tile': [0.0, 0.0, 0.55],
   'warehouse_bay': [8.0, -8.4, -0.5999999999999999],
   'open_plan_office': [-2.5, -7.1, 0.6],
+  'go2_obstacle_yard': [1.25, -9.25, 0.35]
 }
 QUADRUPED_INIT_ORI = {
   'random_mount': [[0, 0, 0.6, 1], [0, 0, 0.4, 1], [0, 0, 2.0, 1], [0, 0, 2.0, 1]],
@@ -343,6 +346,7 @@ QUADRUPED_INIT_ORI = {
   'locomotion_curriculum_tile': [0.0, 0.0, 0.7071, 0.7071],
   'warehouse_bay': [0.0, 0.0, 0.7071, 0.7071],
   'open_plan_office': [0.0, 0.0, 0.7071, 0.7071],
+  'go2_obstacle_yard': [0, 0, 0.7071, 0.7071],
 }
 MOUNT_LEVEL = [1, 1., 1., 1.]
 # MOUNT_HEIGHT = [1, 2, 5, 10]
@@ -458,6 +462,8 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       self._generate_warehouse_bay(env)
     if self._terrain_type is TerrainType.OPEN_PLAN_OFFICE:
       self._generate_open_plan_office(env)
+    if self._terrain_type is TerrainType.GO2_OBSTACLE_YARD:
+      self._generate_go2_obstacle_yard(env)
 
   def randomize_step(self, env):
     if not self.moving:
@@ -1204,6 +1210,62 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
           body, joint, p.VELOCITY_CONTROL, targetVelocity=0, force=spec["frictionloss"]
         )
     return body
+
+#################################################################################################
+  def _generate_go2_obstacle_yard(self, env):
+    """Loads the custom narrow corridor scene based on run_pybullet.py logic."""
+    if self._created:
+      return
+
+    # Satisfy the MPC wrapper requirement
+    self.subgoal_ids = []
+
+    # Remove the default ground plane if it exists
+    if hasattr(env, 'ground_id'):
+      env.pybullet_client.removeBody(env.ground_id)
+
+    # Point this to your exported folder
+    import sys
+    import os
+    from pathlib import Path
+    
+    yard_dir = os.path.expanduser("vision4leg/assets/new_assets/New folder/08-go2-obst-yard")
+    
+    # Temporarily add the yard directory to sys.path so we can import its native motion handler
+    if yard_dir not in sys.path:
+        sys.path.append(yard_dir)
+    
+    import nova_yard # This script comes with the yard and handles the motion math
+
+    p = env.pybullet_client
+
+    # ---- NEW: Let nova_yard load the scene AND initialize the motion program ----
+    # This replaces your manual config["objects"] loop.
+    # It loads everything (floor, static, moving) and binds them to trajectories.
+    self.yard = nova_yard.load(p, decor=False)
+    
+    # Store it in the env so the step() function can access it later
+    env.yard = self.yard 
+
+    # Assign a ground_id for vision4leg compatibility (nova_yard usually loads floor as body 0 or 1)
+    # If vision4leg requires the exact floor ID, we can grab it from PyBullet:
+    env.ground_id = 0 # Adjust this if your floor isn't ID 0
+
+    # ---- FORCE ROBOT ORIENTATION VIA METHOD OVERRIDE ----
+    target_orientation = [0, 0, 0.7071, 0.7071] # 90 degrees Left
+    
+    if hasattr(env, '_robot'):
+        # Overwrite the function the robot calls when resetting its rotation
+        env._robot.GetDefaultInitOrientation = lambda: target_orientation
+        env._robot._GetDefaultInitOrientation = lambda: target_orientation
+
+    print("Position:", env._robot._base_position)
+    print("Orientation:", env._robot._base_orientation)
+    
+    self._created = True
+    self.terrain_created = True    
+    
+    
 #################################################################################################
   def _generate_narrow_corridor(self, env):
     """Loads the custom narrow corridor scene based on run_pybullet.py logic."""
@@ -1218,7 +1280,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/07-narrow-corridor"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/07-narrow-corridor"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1269,7 +1331,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point directly to the new wavy environment folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/01-wavy-training-pad"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/01-wavy-training-pad"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1322,7 +1384,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/02-hillside-with-stream"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/02-hillside-with-stream"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1370,7 +1432,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/03-demolition-yard-rubble"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/03-demolition-yard-rubble"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1419,7 +1481,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/04-locomotion-curriculum-tile"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/04-locomotion-curriculum-tile"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1469,7 +1531,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/05-warehouse-bay"))
+    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/05-warehouse-bay"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1519,7 +1581,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("~/Downloads/QuadrupedEnv/vision4leg/assets/new_assets/New folder/06-open-plan-office"))
+    directory = Path(os.path.expanduser("vision4leg/vision4leg/assets/new_assets/New folder/06-open-plan-office"))
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
