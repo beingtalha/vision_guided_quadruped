@@ -94,7 +94,7 @@ class LocomotionGymEnv(gym.Env):
 
     Raises:
       ValueError: If the num_action_repeat is less than 1.
-
+N
     """
     self.random_spawn_heading= random_spawn_heading
     self.count_t = 0
@@ -402,7 +402,8 @@ class LocomotionGymEnv(gym.Env):
             current_init_ori = [0.0, 0.0, 0.7071, 0.7071]  # 90 degrees Left
         
         elif terrain_name == 'DEMOLITION_YARD_RUBBLE':
-            current_init_pos = [0.0, -11.0, 0.6005894006722073]
+            # current_init_pos = [0.0, -11.0, 0.6005894006722073]
+            current_init_pos = [0.0, -8.0, 0.6005894006722073]
             current_init_ori = [0.0, 0.0, 0.7071, 0.7071]  # 90 degrees Left
         
         elif terrain_name == 'LOCOMOTION_CURRICULUM_TILE':
@@ -416,6 +417,10 @@ class LocomotionGymEnv(gym.Env):
         elif terrain_name == 'OPEN_PLAN_OFFICE':
             current_init_pos = [-2.5, -7.1, 0.6]
             current_init_ori = [0.0, 0.0, 0.7071, 0.7071]  # 90 degrees Left
+            
+        elif terrain_name == 'GO2_OBSTACLE_YARD':
+            current_init_pos = [1.25, -9.25, 0.35]
+            current_init_ori = [0, 0, 0.7071, 0.7071]  # 90 degrees Left
 
     # 3. Apply the random noise to X and Y
     # current_init_pos[0] += (np.random.rand() * self.reset_position_random_range *
@@ -423,17 +428,34 @@ class LocomotionGymEnv(gym.Env):
     # current_init_pos[1] += (np.random.rand() * self.reset_position_random_range *
     #                         2 - self.reset_position_random_range)
 
-    self.init_ori = current_init_ori
-    self.init_pos = current_init_pos
+    # self.init_ori = current_init_ori
+    # self.init_pos = current_init_pos
 
       
     self._pybullet_client.setPhysicsEngineParameter(enableConeFriction=0)
     self._env_step_counter = 0
     if reset_visualization_camera:
+      # 1. Default camera settings for standard environments
+      cam_yaw = self._camera_yaw
+      cam_target = [0, 0, 0]
+
+      # 2. Check if we are using our custom environments
+      if self._env_randomizers and hasattr(self._env_randomizers[-1], '_terrain_type'):
+          terrain_name = self._env_randomizers[-1]._terrain_type.name
+          if terrain_name in ['NARROW_CORRIDOR', 'WAVY_TRAINING_PAD', 'HILLSIDE_WITH_STREAM', 'DEMOLITION_YARD_RUBBLE', 'LOCOMOTION_CURRICULUM_TILE', 'WAREHOUSE_BAY', 'OPEN_PLAN_OFFICE', 'GO2_OBSTACLE_YARD' ]:
+              cam_yaw = self._camera_yaw + 90  # Rotate 90 degrees right
+              cam_target = current_init_pos    # Look exactly where the robot spawns
+
+      # 3. Apply the camera update
       self._pybullet_client.resetDebugVisualizerCamera(self._camera_dist,
-                                                       self._camera_yaw,
+                                                       cam_yaw,
                                                        self._camera_pitch,
-                                                       [0, 0, 0])
+                                                       cam_target)
+    # if reset_visualization_camera:
+    #   self._pybullet_client.resetDebugVisualizerCamera(self._camera_dist,
+    #                                                    self._camera_yaw,
+    #                                                    self._camera_pitch,
+    #                                                    [0, 0, 0])
     self._last_action = np.zeros(self.action_space.shape)
 
     if self._is_render:

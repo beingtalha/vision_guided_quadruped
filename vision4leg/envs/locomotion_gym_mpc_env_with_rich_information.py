@@ -263,7 +263,7 @@ class LocomotionGymEnv(gym.Env):
 
     if hasattr(self, '_env_randomizers') and self._env_randomizers and hasattr(self._env_randomizers[-1], '_terrain_type'):
             terrain_name = self._env_randomizers[-1]._terrain_type.name
-            if terrain_name in ['NARROW_CORRIDOR', 'WAVY_TRAINING_PAD', 'HILLSIDE_WITH_STREAM', 'DEMOLITION_YARD_RUBBLE', 'LOCOMOTION_CURRICULUM_TILE', 'WAREHOUSE_BAY', 'OPEN_PLAN_OFFICE' ]:
+            if terrain_name in ['NARROW_CORRIDOR', 'WAVY_TRAINING_PAD', 'HILLSIDE_WITH_STREAM', 'DEMOLITION_YARD_RUBBLE', 'LOCOMOTION_CURRICULUM_TILE', 'WAREHOUSE_BAY', 'OPEN_PLAN_OFFICE' , 'GO2_OBSTACLE_YARD']:
                 self._camera_yaw += 90
 
     # Construct the observation space from the list of sensors. Note that we
@@ -451,6 +451,10 @@ class LocomotionGymEnv(gym.Env):
         elif terrain_name == 'OPEN_PLAN_OFFICE':
             current_init_pos = [-2.5, -7.1, 0.6]
             current_init_ori = [0.0, 0.0, 0.7071, 0.7071]  # 90 degrees Left
+            
+        elif terrain_name == 'GO2_OBSTACLE_YARD':
+            current_init_pos = [1.25, -9.25, 0.35]
+            current_init_ori = [0, 0, 0.7071, 0.7071]  # 90 degrees Left
 
 
     # 3. Apply the random noise to X and Y
@@ -492,7 +496,7 @@ class LocomotionGymEnv(gym.Env):
       # 2. Check if we are using our custom environments
       if self._env_randomizers and hasattr(self._env_randomizers[-1], '_terrain_type'):
           terrain_name = self._env_randomizers[-1]._terrain_type.name
-          if terrain_name in ['NARROW_CORRIDOR', 'WAVY_TRAINING_PAD', 'HILLSIDE_WITH_STREAM', 'DEMOLITION_YARD_RUBBLE', 'LOCOMOTION_CURRICULUM_TILE', 'WAREHOUSE_BAY', 'OPEN_PLAN_OFFICE' ]:
+          if terrain_name in ['NARROW_CORRIDOR', 'WAVY_TRAINING_PAD', 'HILLSIDE_WITH_STREAM', 'DEMOLITION_YARD_RUBBLE', 'LOCOMOTION_CURRICULUM_TILE', 'WAREHOUSE_BAY', 'OPEN_PLAN_OFFICE', 'GO2_OBSTACLE_YARD' ]:
               cam_yaw = self._camera_yaw + 90  # Rotate 90 degrees right
               cam_target = current_init_pos    # Look exactly where the robot spawns
 
@@ -563,7 +567,12 @@ class LocomotionGymEnv(gym.Env):
     for _ in range(self._policy_freq):
       self.controller.update()
       action, _ = self.controller.get_action()
+
+      if hasattr(self, 'yard'):
+          self.yard.step()
+        
       self._robot.Step(action)
+      
 
     if self._task and hasattr(self._task, 'update'):
       self._task.update(self)
