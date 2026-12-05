@@ -228,11 +228,6 @@ for ep in range(5):
     count = 0
     morpho_action_weights = []
 
-    env.seed(args.env_seed)
-    random.seed(args.env_seed)
-    torch.manual_seed(args.env_seed)
-    np.random.seed(args.env_seed)
-
     ####################################################
 
     current_seed = args.env_seed + ep
@@ -260,9 +255,6 @@ for ep in range(5):
     epi_reward = 0
     epi_moving = 0
 
-    env.seed(0)
-    random.seed(0)
-    np.random.seed(0)
     obs = env.reset()
 
     while True:

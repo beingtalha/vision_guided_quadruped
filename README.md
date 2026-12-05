@@ -9,6 +9,11 @@ pip install -e .
 pip install -r requirements.txt
 ```
 
+or with **Conda**
+```
+conda env create -f environment.yml
+```
+
 ## Configuration for enviornments
 
 #### RL training
@@ -102,7 +107,7 @@ Baseline Model Trained on Simple Environment: **0.508 m**
 
 Model Trained on the Environment: **2.799 m**
 
-**3. Locomotion Curriculum Tile**
+**3. Warehouse Bay**
 
 Baseline Model Trained on Simple Environment: **8.539 m**
 
