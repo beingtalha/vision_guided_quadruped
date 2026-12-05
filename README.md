@@ -94,6 +94,11 @@ Finally create a new `.json` file with the same name as that of env in MPC or RL
 Vision-Based Obstacle Avoidance – Results
 All distances are measured in meters (m).
 
+Model trained on the Environment refers to model trained on 'Go2 Obstacle Yard', while Baseline model refers to model trained on 'ThinWide'. 
+
+[`Weights[weights/one4all/A1MoveGroundMPC/0/model]`](weights/one4all/A1MoveGroundMPC/0/model) refers to the model trained on the Go2 Obstacle Yard environment, while [`Weights[weights/baseline/A1MoveGroundMPC/0/model]`](weights/baseline/A1MoveGroundMPC/0/model) refers to the baseline model trained on the ThinWide environment.
+
+
 **1. Demolition Yard**
 
 Baseline Model Trained on Simple Environment: **1.0342 m**

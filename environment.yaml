@@ -276,4 +276,4 @@ dependencies:
       - wsproto==1.2.0
       - youtube-dl==2021.12.17
       - zipp==3.23.1
-prefix: /home/tab7/miniconda3/envs/vision4leg-3.9
+prefix: /home/localuser/miniconda3/envs/vision4leg-3.9
