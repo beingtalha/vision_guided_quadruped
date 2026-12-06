@@ -14,7 +14,7 @@ Distance travelled before the episode ends: the robot falls, stops against an ob
 |---|---:|---:|---:|
 | Demolition Yard | 1.034 | 2.028 | 2.0× |
 | Go2 Obstacle Yard | 0.508 | 2.799 | 5.5× |
-| Locomotion Curriculum Tile | 8.539 | 38.805 | 4.5× |
+| Warehouse-Bay | 8.539 | 38.805 | 4.5× |
 | Wavy Training Pad | 1.089 | 7.308 | 6.7× |
 | Narrow Corridor | 0.385 | 1.729 | 4.5× |
 | Open-Plan Office | 1.010 | 5.360 | 5.3× |
