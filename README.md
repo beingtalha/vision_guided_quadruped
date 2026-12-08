@@ -48,7 +48,7 @@ pip install -e .
 
 or with **Conda**
 ```
-conda env create -f environment.yml
+conda env create -f environment.yaml
 ```
 
 ## Training
@@ -88,7 +88,7 @@ The script runs five episodes. It writes a video (the simulator view beside the 
 
 `weights/one4all` contains a policy trained in one of the environments. To evaluate it, use `--log_dir weights --id one4all`.
 
-[`Weights (one4all)`](weights/one4all/A1MoveGroundMPC/0/model) refers to the model trained on the Go2 Obstacle Yard environment, while [`Weights (baseline)`](weights/baseline/A1MoveGroundMPC/0/model) refers to the baseline model trained on the ThinWide environment.
+[`Weights (one4all)`](weights/one4all/A1MoveGroundMPC/0/model) refers to the model trained on the Go2 Obstacle Yard environment, while [`Weights (baseline)`](weights/baseline/A1MoveGroundMPC/0/model) refers to the baseline model trained on the ThinWide environment. The baseline is the snapshot from the end of training, so evaluate it with `--id baseline --snap_check finish`.
 
 ## Adding an environment
 

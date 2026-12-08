@@ -18,6 +18,9 @@ import struct
 from array import array
 from pathlib import Path
 
+# Exported scene folders, resolved from this file so they load from any working directory.
+NEW_ASSETS_DIR = Path(__file__).resolve().parents[2] / "assets" / "new_assets"
+
 
 currentdir = os.path.dirname(os.path.abspath(
   inspect.getfile(inspect.currentframe())))
@@ -1229,7 +1232,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
     import os
     from pathlib import Path
     
-    yard_dir = os.path.expanduser("vision4leg/assets/new_assets/New folder/08-go2-obst-yard")
+    yard_dir = str(NEW_ASSETS_DIR / "08-obst-yard")
     
     # Temporarily add the yard directory to sys.path so we can import its native motion handler
     if yard_dir not in sys.path:
@@ -1280,7 +1283,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/07-narrow-corridor"))
+    directory = NEW_ASSETS_DIR / "07-narrow-corridor"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1331,7 +1334,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point directly to the new wavy environment folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/01-wavy-training-pad"))
+    directory = NEW_ASSETS_DIR / "01-wavy-training-pad"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1384,7 +1387,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/02-hillside-with-stream"))
+    directory = NEW_ASSETS_DIR / "02-hillside-with-stream"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1432,7 +1435,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/03-demolition-yard-rubble"))
+    directory = NEW_ASSETS_DIR / "03-demolition-yard-rubble"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1481,7 +1484,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/04-locomotion-curriculum-tile"))
+    directory = NEW_ASSETS_DIR / "04-locomotion-curriculum-tile"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1531,7 +1534,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/assets/new_assets/New folder/05-warehouse-bay"))
+    directory = NEW_ASSETS_DIR / "05-warehouse-bay"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:
@@ -1581,7 +1584,7 @@ class TerrainRandomizer(env_randomizer_base.EnvRandomizerBase):
       env.pybullet_client.removeBody(env.ground_id)
 
     # Point this to your exported folder
-    directory = Path(os.path.expanduser("vision4leg/vision4leg/assets/new_assets/New folder/06-open-plan-office"))
+    directory = NEW_ASSETS_DIR / "06-open-plan-office"
     config_path = directory / "pybullet_scene.json"
     
     with open(config_path, "r") as f:

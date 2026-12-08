@@ -80,3 +80,5 @@ test/
 *.zip
 *.npy
 *.csv
+# Keep the dependency list (other *.txt files are ignored above)
+!requirements.txt

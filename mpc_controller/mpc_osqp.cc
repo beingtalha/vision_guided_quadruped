@@ -13,6 +13,7 @@
 // limitations under the License.
 
 #include <assert.h>
+#include <cstdint>  // std::uint16_t for the bundled pybind11 headers; GCC 13 no longer includes it implicitly
 #include <pybind11/operators.h>
 #include <pybind11/pybind11.h>
 #include <pybind11/stl.h>

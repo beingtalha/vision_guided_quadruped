@@ -1,0 +1,23 @@
+# Python 3.9. Install PyTorch for your CUDA version first if pip's default build does not match it.
+numpy>=2.0,<2.1     # the saved policy files in weights/ were pickled with NumPy 2
+scipy
+torch
+gym==0.23.1         # pybullet_envs fails to import with gym 0.26
+pybullet
+protobuf<=3.20.3    # pybullet_envs ships protobuf files that newer protobuf rejects
+setuptools<81       # pybullet_envs imports pkg_resources
+opencv-python
+matplotlib
+seaborn
+Pillow
+absl-py
+attrs
+toolz
+tabulate
+tensorboard
+tensorboardX
+quadprog
+posix_ipc
+vidgear<0.3         # the eval script uses WriteGear(output_filename=...), renamed in 0.3
+wandb
+tensorflow-cpu==2.18.*  # imported by vision4leg/envs/utilities/controllable_env_randomizer_from_config.py; 2.19 breaks PyBullet's EGL renderer
